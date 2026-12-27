@@ -7,8 +7,8 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "the means of connection between things linked in series",
-			"zh": "n. 環, 連結物, 連結, 火把"
+			"def": "make a logical or causal connection",
+			"zh": "vt. 連結, 聯合, 挽住"
 		},
 		{
 			"word": "INK",
@@ -31,8 +31,8 @@
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "United States sculptor and architect whose public works include the memorial to veterans of the Vietnam War in Washington (born in 1959)",
-			"zh": "n. 林"
+			"def": "a waterfall, or the pool below it",
+			"zh": "n. 瀑布；瀑布下的水潭"
 		}
 	],
 	"bonus": ["ILK", "NIL", "KILN"]

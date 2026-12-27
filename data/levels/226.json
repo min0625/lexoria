@@ -7,8 +7,8 @@
 			"row": 3,
 			"col": 0,
 			"dir": "across",
-			"def": "pleasant or pleasing or agreeable in nature or appearance; - George Meredith",
-			"zh": "最美好的, 最令人愉快的（nice的最高階）"
+			"def": "pleasant or pleasing or agreeable in nature or appearance",
+			"zh": "a. 美好的, 和藹的, 正派的, 做得好的, 精密的, 細微的, 挑剔的, 謹慎的（nice的最高級）"
 		},
 		{
 			"word": "SITE",
@@ -23,15 +23,15 @@
 			"row": 5,
 			"col": 0,
 			"dir": "across",
-			"def": "100 senti equal 1 kroon in Estonia",
-			"zh": "send的過去式和過去分詞"
+			"def": "cause to go somewhere",
+			"zh": "vt. 傳送, 使進入, 寄, 派遣, 發射, 使陷於（send的過去式和過去分詞）"
 		},
 		{
 			"word": "NICE",
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "a city in southeastern France on the Mediterranean; the leading resort on the French Riviera",
+			"def": "pleasant or pleasing or agreeable in nature or appearance",
 			"zh": "a. 美好的, 和藹的, 正派的, 做得好的, 精密的, 細微的, 挑剔的, 謹慎的"
 		},
 		{
@@ -39,15 +39,15 @@
 			"row": 1,
 			"col": 5,
 			"dir": "down",
-			"def": "a group of things of the same kind that belong together and are so used",
-			"zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+			"def": "put into a certain place or abstract location",
+			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
 		},
 		{
 			"word": "ITS",
 			"row": 1,
 			"col": 3,
 			"dir": "across",
-			"def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+			"def": "of or belonging to it",
 			"zh": "pron. 它的"
 		}
 	],

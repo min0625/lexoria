@@ -7,7 +7,7 @@
 			"row": 0,
 			"col": 0,
 			"dir": "across",
-			"def": "a gully that is shallower than a ravine",
+			"def": "cause to move by pulling",
 			"zh": "vi. 拉, 拖, 拔劍"
 		},
 		{
@@ -23,8 +23,8 @@
 			"row": 0,
 			"col": 1,
 			"dir": "down",
-			"def": "informal terms for nakedness",
-			"zh": "n. 擦傷處, 半成品"
+			"def": "(used especially of commodities) being unprocessed or manufactured using only simple or minimal processes",
+			"zh": "a. 生的, 未加工的, 生疏的, 不成熟的, 陰冷的, 刺痛的, 擦掉皮的"
 		},
 		{
 			"word": "WAR",

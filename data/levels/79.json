@@ -15,16 +15,16 @@
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "a state of decay usually accompanied by an offensive odor",
-			"zh": "n. 腐爛, 腐蝕, 敗壞"
+			"def": "break down",
+			"zh": "vi. 腐爛, 爛, 墮落, 憔悴"
 		},
 		{
 			"word": "OUT",
 			"row": 0,
 			"col": 1,
 			"dir": "down",
-			"def": "(baseball) a failure by a batter or runner to reach a base safely in baseball",
-			"zh": "a. 外面的, 熄滅的, 結束的"
+			"def": "away from home",
+			"zh": "adv. 在外, 熄滅, 出現"
 		}
 	],
 	"bonus": ["ORT", "OUR", "RUT", "TOR", "ROUT"]

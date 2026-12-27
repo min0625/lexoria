@@ -8,23 +8,23 @@
 			"col": 0,
 			"dir": "across",
 			"def": "invest with regal power; enthrone",
-			"zh": "a. 戴王冠的, 象戴著王冠的, 有...帽頂的"
+			"zh": "vt. 使成王, 加冕, 居...之頂（crown的過去式和過去分詞）"
 		},
 		{
 			"word": "DOWN",
 			"row": 1,
 			"col": 2,
 			"dir": "down",
-			"def": "soft fine feathers",
-			"zh": "a. 向下的"
+			"def": "spatially or metaphorically from a higher to a lower level or position",
+			"zh": "adv. 下, 下去, 降下"
 		},
 		{
 			"word": "END",
 			"row": 0,
 			"col": 6,
 			"dir": "down",
-			"def": "either extremity of something that has length",
-			"zh": "n. 結束, 終點, 目標, 末端, 梢, 死亡, 殘餘"
+			"def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+			"zh": "v. 結束, 終結, 終止"
 		},
 		{
 			"word": "NEW",
@@ -39,7 +39,7 @@
 			"row": 4,
 			"col": 2,
 			"dir": "across",
-			"def": "the momentary present",
+			"def": "at the present moment",
 			"zh": "adv. 現在, 剛才, 目前"
 		},
 		{
@@ -48,15 +48,15 @@
 			"col": 4,
 			"dir": "across",
 			"def": "the smallest whole number or a numeral representing this number",
-			"zh": "n. 一(個)"
+			"zh": "num. 一, 一個"
 		},
 		{
 			"word": "OWN",
 			"row": 4,
 			"col": 3,
 			"dir": "down",
-			"def": "have ownership or possession of",
-			"zh": "n. 自己的"
+			"def": "belonging to or on behalf of a specified person (especially yourself); preceded by a possessive",
+			"zh": "a. 自己的, 嫡親的, 同胞的"
 		}
 	],
 	"bonus": [

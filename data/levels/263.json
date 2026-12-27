@@ -15,8 +15,8 @@
 			"row": 0,
 			"col": 6,
 			"dir": "down",
-			"def": "the emotion of intense dislike; a feeling of dislike so strong that it demands action",
-			"zh": "n. 憎恨, 恨, 厭惡"
+			"def": "dislike intensely; feel antipathy or aversion towards",
+			"zh": "vt. 憎恨, 憎惡"
 		},
 		{
 			"word": "LATE",
@@ -47,7 +47,7 @@
 			"row": 4,
 			"col": 0,
 			"dir": "across",
-			"def": "a brutal terrorist group active in Kashmir; fights against India with the goal of restoring Islamic rule of India",
+			"def": "make it possible through a specific action or lack of action for something to happen",
 			"zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
 		}
 	],

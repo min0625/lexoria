@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "a person's partner in marriage",
-			"zh": "n. 配偶, 夫或妻( spouse的複數形式 )"
+			"zh": "n. 配偶（spouse的複數）"
 		},
 		{
 			"word": "SPOUSE",
@@ -31,23 +31,23 @@
 			"row": 3,
 			"col": 2,
 			"dir": "down",
-			"def": "affected manners intended to impress others",
-			"zh": "n. 姿勢, 姿態, 裝模作樣, 偽裝"
+			"def": "assume a posture as for artistic purposes",
+			"zh": "vi. 擺姿勢, 裝模作樣, 假裝"
 		},
 		{
 			"word": "USE",
 			"row": 0,
 			"col": 3,
 			"dir": "across",
-			"def": "the act of using",
-			"zh": "n. 使用, 習慣, 使用價值, 用法, 使用權"
+			"def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+			"zh": "vt. 使用, 利用, 運用, 耗費"
 		},
 		{
 			"word": "SUE",
 			"row": 6,
 			"col": 0,
 			"dir": "across",
-			"def": "French writer whose novels described the sordid side of city life (1804-1857)",
+			"def": "institute legal proceedings against; file a suit against",
 			"zh": "vt. 控告, 起訴, 請求"
 		},
 		{
@@ -56,7 +56,7 @@
 			"col": 0,
 			"dir": "down",
 			"def": "raise",
-			"zh": "不間斷電源"
+			"zh": "vt. 提高, 增加（up的第三人稱單數）"
 		}
 	],
 	"bonus": [

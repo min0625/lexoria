@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "a fully developed person from maturity onward",
-			"zh": "n. 成年人（adult的複數形式）"
+			"zh": "n. 成人, 成蟲（adult的複數）"
 		},
 		{
 			"word": "ADULT",
@@ -23,7 +23,7 @@
 			"row": 0,
 			"col": 2,
 			"dir": "across",
-			"def": "the temporal end; the concluding time",
+			"def": "immediately past",
 			"zh": "a. 最後的, 末尾的, 最近的"
 		},
 		{
@@ -39,15 +39,15 @@
 			"row": 6,
 			"col": 3,
 			"dir": "across",
-			"def": "the seventh and last day of the week; observed as the Sabbath by Jews and some Christians",
-			"zh": "n. 飽和度"
+			"def": "be seated",
+			"zh": "vi. 坐, 就座, 坐落（sit的過去式和過去分詞）"
 		},
 		{
 			"word": "SAD",
 			"row": 1,
 			"col": 1,
 			"dir": "down",
-			"def": "experiencing or showing sorrow or unhappiness; ; - Christina Rossetti",
+			"def": "experiencing or showing sorrow or unhappiness",
 			"zh": "a. 憂愁的, 悲哀的"
 		}
 	],

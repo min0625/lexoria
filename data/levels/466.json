@@ -8,14 +8,14 @@
 			"col": 0,
 			"dir": "across",
 			"def": "a line of approach",
-			"zh": "n. 林陰道( avenue的複數形式 ); 大街; 途徑; 手段"
+			"zh": "n. 大街, 途徑, 林蔭路（avenue的複數）"
 		},
 		{
 			"word": "SEVEN",
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "the cardinal number that is the sum of six and one",
+			"def": "being one more than six",
 			"zh": "num. 七, 七個"
 		},
 		{
@@ -23,16 +23,16 @@
 			"row": 2,
 			"col": 1,
 			"dir": "down",
-			"def": "(sports) the act of preventing the opposition from scoring",
-			"zh": "n. 救球"
+			"def": "save from ruin, destruction, or harm",
+			"zh": "vt. 解救, 挽救, 儲蓄, 儲存, 節省, 保留"
 		},
 		{
 			"word": "EVEN",
 			"row": 1,
 			"col": 3,
 			"dir": "across",
-			"def": "the latter part of the day (the period of decreasing daylight from late afternoon until nightfall)",
-			"zh": "a. 平坦的, 相等的, 連貫的, 均等的, 公平的, 偶數的, 平均的, 平衡的, 恰好的"
+			"def": "used as an intensive especially to indicate something unexpected",
+			"zh": "adv. 甚至, 實際上, 完全, 十分"
 		},
 		{
 			"word": "SEEN",
@@ -40,15 +40,15 @@
 			"col": 6,
 			"dir": "down",
 			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "see的過去分詞"
+			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去分詞）"
 		},
 		{
 			"word": "USE",
 			"row": 4,
 			"col": 4,
 			"dir": "down",
-			"def": "the act of using",
-			"zh": "n. 使用, 習慣, 使用價值, 用法, 使用權"
+			"def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+			"zh": "vt. 使用, 利用, 運用, 耗費"
 		},
 		{
 			"word": "SEA",
@@ -63,7 +63,7 @@
 			"row": 6,
 			"col": 2,
 			"dir": "across",
-			"def": "the seat within a bishop's diocese where his cathedral is located",
+			"def": "perceive by sight or have the power to perceive by sight",
 			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
 		}
 	],

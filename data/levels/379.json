@@ -7,15 +7,15 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "(comparative of `few' used with count nouns) quantifier meaning a smaller number of",
-			"zh": "a. 較少的"
+			"def": "a quantifier that can be used with count nouns and is often preceded by `a'; a small but indefinite number",
+			"zh": "a. 很少的, 不多的, 少數的（few的變化形）"
 		},
 		{
 			"word": "FREE",
 			"row": 0,
 			"col": 1,
 			"dir": "down",
-			"def": "people who are free",
+			"def": "able to act at will; not hampered; not under compulsion or restraint",
 			"zh": "a. 自由的, 享受政治權力的, 允許的, 免費的, 豐富的"
 		},
 		{
@@ -24,14 +24,14 @@
 			"col": 3,
 			"dir": "down",
 			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "be的過去式"
+			"zh": "v. 是, 表示, 在（be的變化形）"
 		},
 		{
 			"word": "FEW",
 			"row": 4,
 			"col": 2,
 			"dir": "across",
-			"def": "a small elite group",
+			"def": "a quantifier that can be used with count nouns and is often preceded by `a'; a small but indefinite number",
 			"zh": "a. 很少的, 不多的, 少數的"
 		}
 	],

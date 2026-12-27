@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "not of long duration; having just (or relatively recently) come into being or been made or acquired or discovered",
-			"zh": "最新"
+			"zh": "a. 新的, 陌生的, 最近的, 不熟悉的（new的最高級）"
 		},
 		{
 			"word": "SEEN",
@@ -16,14 +16,14 @@
 			"col": 3,
 			"dir": "down",
 			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "see的過去分詞"
+			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去分詞）"
 		},
 		{
 			"word": "SEE",
 			"row": 0,
 			"col": 1,
 			"dir": "down",
-			"def": "the seat within a bishop's diocese where his cathedral is located",
+			"def": "perceive by sight or have the power to perceive by sight",
 			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
 		},
 		{
@@ -39,8 +39,8 @@
 			"row": 0,
 			"col": 3,
 			"dir": "across",
-			"def": "a group of things of the same kind that belong together and are so used",
-			"zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+			"def": "put into a certain place or abstract location",
+			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
 		}
 	],
 	"bonus": [

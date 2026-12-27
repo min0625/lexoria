@@ -8,15 +8,15 @@
 			"col": 0,
 			"dir": "across",
 			"def": "prepare a hot meal",
-			"zh": "a. 精疲力竭的, 被揍得昏厥的, 未達到目的就完蛋的, 喝醉了的"
+			"zh": "vt. 烹調, 煮飯, 加熱（cook的過去式和過去分詞）"
 		},
 		{
 			"word": "COOK",
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "someone who cooks food",
-			"zh": "n. 廚子, 廚師"
+			"def": "prepare a hot meal",
+			"zh": "vt. 烹調, 煮飯, 加熱"
 		},
 		{
 			"word": "CODE",
@@ -40,7 +40,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "a licensed medical practitioner",
-			"zh": "[計] 通訊部, 數字輸出控制, 文件"
+			"zh": "n. 醫生（doctor的口語）"
 		}
 	],
 	"bonus": [

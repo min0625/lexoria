@@ -31,16 +31,16 @@
 			"row": 4,
 			"col": 1,
 			"dir": "across",
-			"def": "neckwear consisting of a long narrow piece of material worn (mostly by men) under a collar and tied in knot at the front",
-			"zh": "n. 帶子, 線, 鞋帶, 領帶, 領結, 關係, 束縛, 平局, 不分勝負"
+			"def": "fasten or secure with a rope, string, or cord",
+			"zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
 		},
 		{
 			"word": "WET",
 			"row": 0,
 			"col": 0,
 			"dir": "down",
-			"def": "wetness caused by water",
-			"zh": "n. 溼氣, 潮溼, 水分, 雨天"
+			"def": "covered or soaked with a liquid such as water",
+			"zh": "a. 溼的, 潮的, 搞錯的, 下雨的, 反對禁酒的"
 		}
 	],
 	"bonus": ["TEW", "TIC", "CITE", "ETIC", "WITE"]

@@ -16,15 +16,15 @@
 			"col": 3,
 			"dir": "down",
 			"def": "cause to die; put to death, usually intentionally or knowingly",
-			"zh": "a. 被殺死的, 被屠宰的, 鎮靜的"
+			"zh": "vt. 殺, 破壞, 消滅, 使終止, 抵消, 否決（kill的過去式和過去分詞）"
 		},
 		{
 			"word": "KILL",
 			"row": 5,
 			"col": 1,
 			"dir": "down",
-			"def": "the act of terminating a life",
-			"zh": "n. 殺, 殺戮, 小河"
+			"def": "cause to die; put to death, usually intentionally or knowingly",
+			"zh": "vt. 殺, 破壞, 消滅, 使終止, 抵消, 否決"
 		},
 		{
 			"word": "KIDS",
@@ -32,15 +32,15 @@
 			"col": 0,
 			"dir": "down",
 			"def": "a young person of either sex",
-			"zh": "n. 小山羊；兒童（kid的複數）"
+			"zh": "n. 小山羊, 小山羊肉, 小孩, 欺騙（kid的複數）"
 		},
 		{
 			"word": "LIKE",
 			"row": 3,
 			"col": 2,
 			"dir": "across",
-			"def": "a similar kind; ,",
-			"zh": "a. 相似的, 同樣的"
+			"def": "prefer or wish to do something",
+			"zh": "vt. 喜歡, 願意, 想"
 		},
 		{
 			"word": "SIDE",
@@ -55,8 +55,8 @@
 			"row": 7,
 			"col": 1,
 			"dir": "across",
-			"def": "diode such that light emitted at a p-n junction is proportional to the bias current; color depends on the material used",
-			"zh": "lead的過去式和過去分詞"
+			"def": "take somebody somewhere",
+			"zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包（lead的過去式和過去分詞）"
 		}
 	],
 	"bonus": [

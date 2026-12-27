@@ -7,7 +7,7 @@
 			"row": 3,
 			"col": 0,
 			"dir": "across",
-			"def": "a special situation",
+			"def": "a separate and self-contained entity",
 			"zh": "n. 事物, 東西, 物, 用品, 事, 事件, 情況, 行為, 特徵"
 		},
 		{
@@ -23,7 +23,7 @@
 			"row": 5,
 			"col": 1,
 			"dir": "across",
-			"def": "lose thickness; become thin or thinner",
+			"def": "of relatively small extent from one surface to the opposite or in cross section",
 			"zh": "a. 薄的, 細的, 瘦的, 稀疏的, 稀薄的, 淡的, 弱的, 空洞的"
 		},
 		{
@@ -31,16 +31,16 @@
 			"row": 0,
 			"col": 0,
 			"dir": "down",
-			"def": "an indirect suggestion",
-			"zh": "n. 暗示, 提示"
+			"def": "drop a hint; intimate by a hint",
+			"zh": "v. 暗示, 示意"
 		},
 		{
 			"word": "HIT",
 			"row": 0,
 			"col": 0,
 			"dir": "across",
-			"def": "(baseball) a successful stroke in an athletic contest (especially in baseball)",
-			"zh": "n. 打擊, 打, 衝撞, 諷刺"
+			"def": "cause to move by striking",
+			"zh": "vt. 打, 打擊, 碰撞, 打中, 襲擊, 偶然碰上"
 		}
 	],
 	"bonus": ["GHI", "GIN", "GIT", "HIN", "NIT", "NTH", "TIN", "NIGH", "TING"]

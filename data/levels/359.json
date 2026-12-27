@@ -23,23 +23,23 @@
 			"row": 2,
 			"col": 2,
 			"dir": "down",
-			"def": "100 senti equal 1 kroon in Estonia",
-			"zh": "send的過去式和過去分詞"
+			"def": "cause to go somewhere",
+			"zh": "vt. 傳送, 使進入, 寄, 派遣, 發射, 使陷於（send的過去式和過去分詞）"
 		},
 		{
 			"word": "SET",
 			"row": 3,
 			"col": 0,
 			"dir": "down",
-			"def": "a group of things of the same kind that belong together and are so used",
-			"zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+			"def": "put into a certain place or abstract location",
+			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
 		},
 		{
 			"word": "TEN",
 			"row": 5,
 			"col": 2,
 			"dir": "across",
-			"def": "the cardinal number that is the sum of nine and one; the base of the decimal system",
+			"def": "being one more than nine",
 			"zh": "num. 十, 十個"
 		}
 	],

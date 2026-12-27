@@ -15,7 +15,7 @@
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "United States rock star singer and pianist (born in 1935)",
+			"def": "a device that grips heavy blocks of stone so that they can be lifted",
 			"zh": "n. 吊楔"
 		},
 		{
@@ -23,15 +23,15 @@
 			"row": 3,
 			"col": 4,
 			"dir": "across",
-			"def": "a statement that deviates from or perverts the truth",
-			"zh": "v. 躺臥（lie的第三人稱單數形式）"
+			"def": "be located or situated somewhere; occupy a certain position",
+			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊（lie的第三人稱單數）"
 		},
 		{
 			"word": "WISE",
 			"row": 1,
 			"col": 2,
 			"dir": "down",
-			"def": "a way of doing or being",
+			"def": "having or prompted by wisdom or discernment",
 			"zh": "a. 明智的, 慎慮的, 聰明的, 博學的, 狡猾的, 機靈的"
 		},
 		{
@@ -40,15 +40,15 @@
 			"col": 7,
 			"dir": "down",
 			"def": "an affirmative",
-			"zh": "adv. 是"
+			"zh": "n. 是, 同意"
 		},
 		{
 			"word": "LIE",
 			"row": 4,
 			"col": 0,
 			"dir": "across",
-			"def": "a statement that deviates from or perverts the truth",
-			"zh": "n. 謊言, 假象, 位置"
+			"def": "be located or situated somewhere; occupy a certain position",
+			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
 		}
 	],
 	"bonus": [

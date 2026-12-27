@@ -7,8 +7,8 @@
 			"row": 1,
 			"col": 2,
 			"dir": "across",
-			"def": "an announcement containing information about an event; ; ; \"a notice of sale",
-			"zh": "n. 注意, 佈告, 通知, 預告, 短評"
+			"def": "discover or determine the existence, presence, or fact of",
+			"zh": "vt. 注意, 通知, 評論, 提及, 關注"
 		},
 		{
 			"word": "ONCE",
@@ -23,7 +23,7 @@
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "a city in southeastern France on the Mediterranean; the leading resort on the French Riviera",
+			"def": "pleasant or pleasing or agreeable in nature or appearance",
 			"zh": "a. 美好的, 和藹的, 正派的, 做得好的, 精密的, 細微的, 挑剔的, 謹慎的"
 		},
 		{
@@ -32,7 +32,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "the smallest whole number or a numeral representing this number",
-			"zh": "n. 一(個)"
+			"zh": "num. 一, 一個"
 		},
 		{
 			"word": "NOT",
@@ -47,7 +47,7 @@
 			"row": 0,
 			"col": 7,
 			"dir": "down",
-			"def": "the cardinal number that is the sum of nine and one; the base of the decimal system",
+			"def": "being one more than nine",
 			"zh": "num. 十, 十個"
 		}
 	],

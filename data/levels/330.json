@@ -23,7 +23,7 @@
 			"row": 2,
 			"col": 5,
 			"dir": "down",
-			"def": "an intuitive awareness;  or",
+			"def": "undergo an emotional sensation or be in a particular state of mind",
 			"zh": "vt. 感覺, 覺得, 觸控, 以為"
 		},
 		{
@@ -32,22 +32,22 @@
 			"col": 2,
 			"dir": "across",
 			"def": "a set of related records (either written or electronic) kept together",
-			"zh": "n. 檔案, 公文箱, 資料夾, 檔案, 卷宗, 銼刀"
+			"zh": "n. 檔案, 資料夾, 卷宗；銼刀"
 		},
 		{
 			"word": "LIE",
 			"row": 5,
 			"col": 0,
 			"dir": "across",
-			"def": "a statement that deviates from or perverts the truth",
-			"zh": "n. 謊言, 假象, 位置"
+			"def": "be located or situated somewhere; occupy a certain position",
+			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
 		},
 		{
 			"word": "LEE",
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "United States filmmaker whose works explore the richness of black culture in America (born in 1957)",
+			"def": "the side of something that is sheltered from the wind",
 			"zh": "n. 背風處, 避風處, 下風處, 保護, 庇護"
 		}
 	],

@@ -7,16 +7,16 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "the act of excusing a mistake or offense",
-			"zh": "n. 原諒, 赦免"
+			"def": "accept an excuse for",
+			"zh": "vt. 寬恕, 原諒"
 		},
 		{
 			"word": "DROP",
 			"row": 2,
 			"col": 3,
 			"dir": "down",
-			"def": "a shape that is spherical and small",
-			"zh": "n. 滴, 微量, 落下, 空投"
+			"def": "let fall to the ground",
+			"zh": "vi. 放下, 掉下, 下降"
 		},
 		{
 			"word": "ROAD",
@@ -32,7 +32,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "an athlete who plays for pay",
-			"zh": "adv. 正面地"
+			"zh": "n. 職業選手, 專家（professional的口語）"
 		},
 		{
 			"word": "RAN",
@@ -40,15 +40,15 @@
 			"col": 5,
 			"dir": "down",
 			"def": "move fast by using one's feet, with one foot off the ground at any given time",
-			"zh": "run的過去式"
+			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延（run的過去式）"
 		},
 		{
 			"word": "DON",
 			"row": 4,
 			"col": 2,
 			"dir": "across",
-			"def": "a Spanish gentleman or nobleman",
-			"zh": "n. 西班牙貴族(或紳士), 先生, 閣下"
+			"def": "put clothing on one's body",
+			"zh": "vt. 穿上"
 		}
 	],
 	"bonus": [

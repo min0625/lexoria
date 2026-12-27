@@ -15,7 +15,7 @@
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "(cricket) the division of play during which six balls are bowled at the batsman by one player from the other team from the same end of the pitch",
+			"def": "at or to a point across intervening space etc.",
 			"zh": "adv. 結束, 越過, 從頭到尾"
 		},
 		{
@@ -24,7 +24,7 @@
 			"col": 1,
 			"dir": "down",
 			"def": "change location; move, travel, or proceed, also metaphorically",
-			"zh": "a. 離去的, 死去的, 用完的"
+			"zh": "vi. 去, 走, 達到, 運轉, 查閱, 消失, 結束, 放棄, 花費, 流傳, 趨於, 打算, 剩下（go的過去分詞）"
 		},
 		{
 			"word": "GEN",
@@ -39,8 +39,8 @@
 			"row": 3,
 			"col": 3,
 			"dir": "across",
-			"def": "rate of revolution of a motor",
-			"zh": "n. 一次迴轉"
+			"def": "increase the number of rotations per minute",
+			"zh": "v. 加快轉速"
 		},
 		{
 			"word": "ONE",
@@ -48,7 +48,7 @@
 			"col": 6,
 			"dir": "down",
 			"def": "the smallest whole number or a numeral representing this number",
-			"zh": "n. 一(個)"
+			"zh": "num. 一, 一個"
 		}
 	],
 	"bonus": [

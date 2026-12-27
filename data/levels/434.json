@@ -7,16 +7,16 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "a republic in southern South America on the western slopes of the Andes on the south Pacific coast",
-			"zh": "n. 智利"
+			"def": "very hot and finely tapering pepper of special pungency",
+			"zh": "n. 辣椒（同chili）"
 		},
 		{
 			"word": "LIE",
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "a statement that deviates from or perverts the truth",
-			"zh": "n. 謊言, 假象, 位置"
+			"def": "be located or situated somewhere; occupy a certain position",
+			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
 		},
 		{
 			"word": "ICE",
@@ -31,7 +31,7 @@
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "the circulating life energy that in Chinese philosophy is thought to be inherent in all things; in traditional Chinese medicine the balance of negative and positive forms in the body is believed to be essential for good health",
+			"def": "the 22nd letter of the Greek alphabet",
 			"zh": "n. 希臘語的第22個字母"
 		}
 	],

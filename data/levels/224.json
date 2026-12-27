@@ -16,7 +16,7 @@
 			"col": 4,
 			"dir": "down",
 			"def": "a principle or condition that customarily governs behavior",
-			"zh": "n. 規則；條例（rule的複數形式）"
+			"zh": "n. 規則, 統治, 控制, 支配, 規律, 標準, 章程, 破折號, 鉛線（rule的複數）"
 		},
 		{
 			"word": "SURE",
@@ -32,15 +32,15 @@
 			"col": 0,
 			"dir": "down",
 			"def": "an affirmative",
-			"zh": "adv. 是"
+			"zh": "n. 是, 同意"
 		},
 		{
 			"word": "USE",
 			"row": 4,
 			"col": 3,
 			"dir": "across",
-			"def": "the act of using",
-			"zh": "n. 使用, 習慣, 使用價值, 用法, 使用權"
+			"def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+			"zh": "vt. 使用, 利用, 運用, 耗費"
 		}
 	],
 	"bonus": [

@@ -8,15 +8,15 @@
 			"col": 0,
 			"dir": "across",
 			"def": "cut short",
-			"zh": "a. 裁切不正的"
+			"zh": "vt. 收割, 修剪, 種植（crop的過去式和過去分詞）"
 		},
 		{
 			"word": "DROP",
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "a shape that is spherical and small",
-			"zh": "n. 滴, 微量, 落下, 空投"
+			"def": "let fall to the ground",
+			"zh": "vi. 放下, 掉下, 下降"
 		},
 		{
 			"word": "CORE",
@@ -40,14 +40,14 @@
 			"col": 3,
 			"dir": "down",
 			"def": "an athlete who plays for pay",
-			"zh": "adv. 正面地"
+			"zh": "n. 職業選手, 專家（professional的口語）"
 		},
 		{
 			"word": "RED",
 			"row": 0,
 			"col": 2,
 			"dir": "across",
-			"def": "red color or pigment; the chromatic color resembling the hue of blood",
+			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
 			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
 		},
 		{
@@ -55,8 +55,8 @@
 			"row": 5,
 			"col": 2,
 			"dir": "across",
-			"def": "an informal term for a father; probably derived from baby talk",
-			"zh": "n. 砰然聲, 槍擊, 含氣飲料, 流行音樂, 通俗藝術"
+			"def": "make a sharp explosive noise",
+			"zh": "vt. 使發出爆裂聲, 開槍打, 突然伸出"
 		}
 	],
 	"bonus": [

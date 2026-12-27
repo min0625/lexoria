@@ -23,7 +23,7 @@
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "move towards",
+			"def": "not far distant in time or space or degree or circumstances",
 			"zh": "a. 近的, 近親的, 近似的"
 		},
 		{
@@ -39,8 +39,8 @@
 			"row": 1,
 			"col": 2,
 			"dir": "across",
-			"def": "a unit of surface area equal to 100 square meters",
-			"zh": "be的現在時複數或第二人稱單數"
+			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+			"zh": "v. 是, 表示, 在（be的變化形）"
 		}
 	],
 	"bonus": [

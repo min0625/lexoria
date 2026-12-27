@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "arrange in a container",
-			"zh": "a. 充滿...的, 滿座的, 擠得滿滿的, 壓堅實的, 塞滿了...的, 擠滿了人的, 擁擠的"
+			"zh": "vt. 包裝, 捆紮, 塞滿, 壓緊, 挑選（pack的過去式和過去分詞）"
 		},
 		{
 			"word": "CAKE",
@@ -23,8 +23,8 @@
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "a large indefinite number",
-			"zh": "n. 包裹, 一夥, 一副, 背包, 包裝"
+			"def": "arrange in a container",
+			"zh": "vt. 包裝, 捆紮, 塞滿, 壓緊, 挑選"
 		},
 		{
 			"word": "PEAK",

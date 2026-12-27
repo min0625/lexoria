@@ -7,8 +7,8 @@
 			"row": 2,
 			"col": 2,
 			"dir": "across",
-			"def": "a rude expression intended to offend or hurt",
-			"zh": "n. 侮辱, 無禮, 損害"
+			"def": "treat, mention, or speak to rudely",
+			"zh": "vt. 損害, 侮辱, 攻擊"
 		},
 		{
 			"word": "UNIT",
@@ -47,7 +47,7 @@
 			"row": 1,
 			"col": 7,
 			"dir": "down",
-			"def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+			"def": "of or belonging to it",
 			"zh": "pron. 它的"
 		}
 	],

@@ -8,22 +8,22 @@
 			"col": 0,
 			"dir": "across",
 			"def": "destroy by fire",
-			"zh": "burn的過去式和過去分詞"
+			"zh": "vt. 燒, 燒燬, 燒傷（burn的過去分詞）"
 		},
 		{
 			"word": "TURN",
 			"row": 2,
 			"col": 4,
 			"dir": "down",
-			"def": "a circular segment of a curve",
-			"zh": "n. 轉彎, 轉動, 旋轉, 翻轉, 一圈, 順次, 改動, 變化, 性格, 特色, 形狀, 轉折"
+			"def": "change orientation or direction, also in the abstract sense",
+			"zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通"
 		},
 		{
 			"word": "BURN",
 			"row": 5,
 			"col": 1,
 			"dir": "across",
-			"def": "pain that feels hot as if it were on fire",
+			"def": "destroy by fire",
 			"zh": "vt. 燒, 燒燬, 燒傷"
 		},
 		{
@@ -31,16 +31,16 @@
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "a score in baseball made by a runner touching all four bases safely",
-			"zh": "n. 跑, 賽跑, 奔跑, 奔跑的路程, 趨向, 流出, 運轉時間, 連續"
+			"def": "move fast by using one's feet, with one foot off the ground at any given time",
+			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
 		},
 		{
 			"word": "BUT",
 			"row": 2,
 			"col": 0,
 			"dir": "down",
-			"def": "and nothing more",
-			"zh": "prep. 除了"
+			"def": "used to introduce something that contrasts with what has just been said",
+			"zh": "conj. 但是, 然而"
 		}
 	],
 	"bonus": [

@@ -31,7 +31,7 @@
 			"row": 1,
 			"col": 0,
 			"dir": "across",
-			"def": "proper alignment; the property possessed by something that is in correct or proper alignment",
+			"def": "consistent with fact or reality; not false",
 			"zh": "a. 真實的, 正確的, 忠誠的, 可靠的, 純粹的, 正式的"
 		},
 		{
@@ -47,15 +47,15 @@
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "a share of the profits",
-			"zh": "n. 切口, 割傷, 降低, 切, 割, 砍, 削, 傷口, 削減, 縮短, 刪節, 通路"
+			"def": "separate with or as if with an instrument",
+			"zh": "vt. 切, 割, 減少, 刺痛, 開闢, 雕刻, 刪節, 縮短, 停止, 排斥, 切斷, 關, 顯出"
 		},
 		{
 			"word": "PUT",
 			"row": 3,
 			"col": 4,
 			"dir": "down",
-			"def": "the option to sell a given stock (or stock index or commodity future) at a given price before a given date",
+			"def": "put into a certain place or abstract location",
 			"zh": "vt. 放, 擺, 安置, 移動, 發射, 投擲, 寫上, 表達, 使從事, 使受到, 驅使, 賦予"
 		},
 		{

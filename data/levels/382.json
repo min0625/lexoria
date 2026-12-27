@@ -16,14 +16,14 @@
 			"col": 2,
 			"dir": "down",
 			"def": "the waging of armed conflict against an enemy",
-			"zh": "n. 戰爭（war的複數形式）"
+			"zh": "n. 戰爭, 戰爭狀態, 戰術, 軍事, 衝突, 鬥爭, 競爭（war的複數）"
 		},
 		{
 			"word": "DRAW",
 			"row": 2,
 			"col": 5,
 			"dir": "down",
-			"def": "a gully that is shallower than a ravine",
+			"def": "cause to move by pulling",
 			"zh": "vi. 拉, 拖, 拔劍"
 		},
 		{
@@ -39,15 +39,15 @@
 			"row": 5,
 			"col": 0,
 			"dir": "across",
-			"def": "a state in northwestern United States on the Pacific",
-			"zh": "be的過去式"
+			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+			"zh": "v. 是, 表示, 在（be的過去式）"
 		},
 		{
 			"word": "SAD",
 			"row": 4,
 			"col": 4,
 			"dir": "across",
-			"def": "experiencing or showing sorrow or unhappiness; ; - Christina Rossetti",
+			"def": "experiencing or showing sorrow or unhappiness",
 			"zh": "a. 憂愁的, 悲哀的"
 		},
 		{
@@ -55,8 +55,8 @@
 			"row": 0,
 			"col": 2,
 			"dir": "across",
-			"def": "a condensed but memorable saying embodying some important fact of experience that is taken as true by many people",
-			"zh": "n. 鋸子, 諺語"
+			"def": "perceive by sight or have the power to perceive by sight",
+			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去式）"
 		}
 	],
 	"bonus": [

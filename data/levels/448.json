@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "a discussion in which reasons are advanced for and against some proposition or proposal",
-			"zh": "n. 討論( debate的名詞複數 ); 辯論; （各自發表不同意見的）爭論; 辯論"
+			"zh": "n. 辯論, 討論（debate的複數）"
 		},
 		{
 			"word": "BASED",
@@ -16,15 +16,15 @@
 			"col": 3,
 			"dir": "down",
 			"def": "use as a basis for; found on",
-			"zh": "v. 立基於, 以…為基礎（base的過去式和過去分詞）"
+			"zh": "vt. 以...作基礎（base的過去式和過去分詞）"
 		},
 		{
 			"word": "EAST",
 			"row": 5,
 			"col": 3,
 			"dir": "across",
-			"def": "the cardinal compass point that is at 90 degrees",
-			"zh": "n. 東方, 東"
+			"def": "situated in or facing or moving toward the east",
+			"zh": "a. 東方的, 向東的"
 		},
 		{
 			"word": "DATE",
@@ -39,15 +39,15 @@
 			"row": 2,
 			"col": 1,
 			"dir": "down",
-			"def": "the supreme effort one can make",
-			"zh": "a. 最好的"
+			"def": "having desirable or positive qualities especially those suitable for a thing specified",
+			"zh": "a. 好的, 優良的, 上等的, 愉快的, 有益的, 好心的, 慈善的, 虔誠的（good的最高級）"
 		},
 		{
 			"word": "BAD",
 			"row": 0,
 			"col": 3,
 			"dir": "across",
-			"def": "that which is below standard or expectations as of ethics or decency",
+			"def": "having undesirable or negative qualities",
 			"zh": "a. 壞的"
 		},
 		{
@@ -55,7 +55,7 @@
 			"row": 5,
 			"col": 5,
 			"dir": "down",
-			"def": "the seat within a bishop's diocese where his cathedral is located",
+			"def": "perceive by sight or have the power to perceive by sight",
 			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
 		},
 		{
@@ -63,8 +63,8 @@
 			"row": 3,
 			"col": 6,
 			"dir": "down",
-			"def": "a group of things of the same kind that belong together and are so used",
-			"zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+			"def": "put into a certain place or abstract location",
+			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
 		}
 	],
 	"bonus": [

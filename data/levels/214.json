@@ -8,7 +8,7 @@
 			"col": 1,
 			"dir": "across",
 			"def": "wanting in physical strength",
-			"zh": "[經] 下跌"
+			"zh": "a. 不牢固的, 弱的, 虛弱的, 軟弱的, 無力的, 無權力的, (論據等)不充分的（weak的比較級）"
 		},
 		{
 			"word": "WEEK",
@@ -24,15 +24,15 @@
 			"col": 2,
 			"dir": "down",
 			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "be的過去式"
+			"zh": "v. 是, 表示, 在（be的變化形）"
 		},
 		{
 			"word": "ARE",
 			"row": 1,
 			"col": 0,
 			"dir": "across",
-			"def": "a unit of surface area equal to 100 square meters",
-			"zh": "be的現在時複數或第二人稱單數"
+			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+			"zh": "v. 是, 表示, 在（be的變化形）"
 		},
 		{
 			"word": "WAR",

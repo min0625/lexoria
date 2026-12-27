@@ -24,7 +24,7 @@
 			"col": 7,
 			"dir": "down",
 			"def": "express in words",
-			"zh": "a. 上述的"
+			"zh": "vt. 說, 講, 念, 說明, 指明（say的過去式和過去分詞）"
 		},
 		{
 			"word": "IDEA",
@@ -39,23 +39,23 @@
 			"row": 4,
 			"col": 5,
 			"dir": "across",
-			"def": "either extremity of something that has length",
-			"zh": "n. 結束, 終點, 目標, 末端, 梢, 死亡, 殘餘"
+			"def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+			"zh": "v. 結束, 終結, 終止"
 		},
 		{
 			"word": "SET",
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "a group of things of the same kind that belong together and are so used",
-			"zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+			"def": "put into a certain place or abstract location",
+			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
 		},
 		{
 			"word": "ITS",
 			"row": 1,
 			"col": 0,
 			"dir": "across",
-			"def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+			"def": "of or belonging to it",
 			"zh": "pron. 它的"
 		}
 	],

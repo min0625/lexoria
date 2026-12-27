@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "(genetics) a segment of DNA that is involved in producing a polypeptide chain; it can include regions preceding and following the coding DNA as well as introns between the exons; it is considered a unit of heredity",
-			"zh": "n. 基因（gene的複數形式）"
+			"zh": "n. 基因（gene的複數）"
 		},
 		{
 			"word": "SEEN",
@@ -16,7 +16,7 @@
 			"col": 2,
 			"dir": "down",
 			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "see的過去分詞"
+			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去分詞）"
 		},
 		{
 			"word": "GENE",
@@ -31,7 +31,7 @@
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "the seat within a bishop's diocese where his cathedral is located",
+			"def": "perceive by sight or have the power to perceive by sight",
 			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
 		}
 	],

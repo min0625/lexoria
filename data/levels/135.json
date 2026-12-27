@@ -7,15 +7,15 @@
 			"row": 4,
 			"col": 0,
 			"dir": "across",
-			"def": "an indefinite quantity of something having a specified value",
-			"zh": "n. 價值, 財產"
+			"def": "worthy of being treated in a particular way; ;  (often used ironically)",
+			"zh": "a. 值...的, 值得的"
 		},
 		{
 			"word": "THROW",
 			"row": 1,
 			"col": 1,
 			"dir": "down",
-			"def": "the act of throwing (propelling something with a rapid movement of the arm and wrist)",
+			"def": "propel through the air",
 			"zh": "vt. 投, 擲, 拋, 發射, 摔下, 匆匆穿上(或脫下), 拋棄, 擺脫"
 		},
 		{
@@ -23,7 +23,7 @@
 			"row": 1,
 			"col": 1,
 			"dir": "across",
-			"def": "the cardinal number that is the sum of one and one or a numeral representing this number",
+			"def": "being one more than one",
 			"zh": "num. 二, 二個"
 		},
 		{
@@ -31,7 +31,7 @@
 			"row": 3,
 			"col": 4,
 			"dir": "down",
-			"def": "a United Nations agency to coordinate international health activities and to help governments improve health services",
+			"def": "what or which person or people",
 			"zh": "pron. 誰"
 		},
 		{

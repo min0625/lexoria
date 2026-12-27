@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "express greetings upon meeting someone",
-			"zh": "v. 歡迎( greet的過去式和過去分詞 ); 迎接; 致意; （以某種方式）對…作出反應"
+			"zh": "vt. 問候, 致敬, 歡迎, 映入眼簾（greet的過去式和過去分詞）"
 		},
 		{
 			"word": "DEGREE",
@@ -39,7 +39,7 @@
 			"row": 4,
 			"col": 1,
 			"dir": "down",
-			"def": "a return on a shot that seemed impossible to reach and would normally have resulted in a point for the opponent",
+			"def": "come into the possession of something concrete or abstract",
 			"zh": "vt. 得到, 獲得, 變成, 使得, 收穫, 接通, 抓住, 染上"
 		},
 		{
@@ -47,7 +47,7 @@
 			"row": 0,
 			"col": 6,
 			"dir": "down",
-			"def": "red color or pigment; the chromatic color resembling the hue of blood",
+			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
 			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
 		}
 	],

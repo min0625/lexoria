@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "a fractional monetary unit of Ireland and the United Kingdom; equal to one hundredth of a pound",
-			"zh": "pl. (非正式)copper便士, (美)分, 分幣"
+			"zh": "n. 便士, 一分, 小錢, 點滴（penny的複數）"
 		},
 		{
 			"word": "SEEN",
@@ -16,22 +16,22 @@
 			"col": 6,
 			"dir": "down",
 			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "see的過去分詞"
+			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去分詞）"
 		},
 		{
 			"word": "SPIN",
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "a swift whirling motion (usually of a missile)",
-			"zh": "n. 旋轉, 自旋, 疾馳, 情緒低落"
+			"def": "revolve quickly and repeatedly around one's own axis",
+			"zh": "vt. 紡織, 紡, 使旋轉, 編造"
 		},
 		{
 			"word": "NINE",
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "the cardinal number that is the sum of eight and one",
+			"def": "denoting a quantity consisting of one more than eight and one less than ten",
 			"zh": "num. 九, 九個"
 		},
 		{
@@ -47,7 +47,7 @@
 			"row": 0,
 			"col": 4,
 			"dir": "across",
-			"def": "the seat within a bishop's diocese where his cathedral is located",
+			"def": "perceive by sight or have the power to perceive by sight",
 			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
 		},
 		{

@@ -7,7 +7,7 @@
 			"row": 0,
 			"col": 0,
 			"dir": "across",
-			"def": "the temporal end; the concluding time",
+			"def": "immediately past",
 			"zh": "a. 最後的, 末尾的, 最近的"
 		},
 		{
@@ -24,15 +24,15 @@
 			"col": 0,
 			"dir": "across",
 			"def": "angular distance above the horizon (especially of a celestial object)",
-			"zh": "n. 高音調"
+			"zh": "n. 高度, 海拔（altitude的縮寫）"
 		},
 		{
 			"word": "SAT",
 			"row": 2,
 			"col": 0,
 			"dir": "down",
-			"def": "the seventh and last day of the week; observed as the Sabbath by Jews and some Christians",
-			"zh": "n. 飽和度"
+			"def": "be seated",
+			"zh": "vi. 坐, 就座, 坐落（sit的過去式和過去分詞）"
 		}
 	],
 	"bonus": ["ALS", "LAS", "LAT", "SAL", "TAS", "ALTS", "LATS", "SLAT"]

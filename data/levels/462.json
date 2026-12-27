@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "(virology) ultramicroscopic infectious agent that replicates itself only within cells of living hosts; many are pathogenic; a piece of nucleic acid (DNA or RNA) wrapped in a thin coat of protein",
-			"zh": "n. 病毒；病黴（virus的複數）"
+			"zh": "n. 病毒, 濾過性病毒, 毒害（virus的複數）"
 		},
 		{
 			"word": "ISSUE",
@@ -24,15 +24,15 @@
 			"col": 2,
 			"dir": "across",
 			"def": "a person who makes use of a thing; someone who uses or employs something",
-			"zh": "n. 使用者；受限使用者（user的複數）"
+			"zh": "n. 使用者（user的複數）"
 		},
 		{
 			"word": "RISE",
 			"row": 0,
 			"col": 1,
 			"dir": "down",
-			"def": "a growth in strength or number or importance",
-			"zh": "n. 上升, 增加, 上漲, 高地, 升高, 出現"
+			"def": "move upward",
+			"zh": "vi. 升起, 起身, 起立, 上升, 上漲, 增長, 高聳, 起義, 浮現"
 		},
 		{
 			"word": "SURE",
@@ -55,8 +55,8 @@
 			"row": 5,
 			"col": 1,
 			"dir": "down",
-			"def": "the act of using",
-			"zh": "n. 使用, 習慣, 使用價值, 用法, 使用權"
+			"def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+			"zh": "vt. 使用, 利用, 運用, 耗費"
 		}
 	],
 	"bonus": [

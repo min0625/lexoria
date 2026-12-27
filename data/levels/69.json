@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "change location; move, travel, or proceed, also metaphorically",
-			"zh": "go的過去式"
+			"zh": "vi. 去, 走, 達到, 運轉, 查閱, 消失, 結束, 放棄, 花費, 流傳, 趨於, 打算, 剩下（go的過去式）"
 		},
 		{
 			"word": "NEW",
@@ -23,15 +23,15 @@
 			"row": 0,
 			"col": 0,
 			"dir": "across",
-			"def": "a computer network consisting of a worldwide network of computer networks that use the TCP/IP network protocols to facilitate data transmission and exchange",
-			"zh": "n. 網, 網狀物, 羅網, 淨利, 淨價"
+			"def": "remaining after all deductions",
+			"zh": "a. 淨的, 最終的"
 		},
 		{
 			"word": "TEN",
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "the cardinal number that is the sum of nine and one; the base of the decimal system",
+			"def": "being one more than nine",
 			"zh": "num. 十, 十個"
 		}
 	],

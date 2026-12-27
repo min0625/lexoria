@@ -7,8 +7,8 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "bulge outward",
-			"zh": "a. [美俚]被警察局拘押的；被逮捕的"
+			"def": "make a sharp explosive noise",
+			"zh": "vt. 使發出爆裂聲, 開槍打, 突然伸出（pop的過去式和過去分詞）"
 		},
 		{
 			"word": "POPE",
@@ -31,8 +31,8 @@
 			"row": 2,
 			"col": 0,
 			"dir": "down",
-			"def": "an informal term for a father; probably derived from baby talk",
-			"zh": "n. 砰然聲, 槍擊, 含氣飲料, 流行音樂, 通俗藝術"
+			"def": "make a sharp explosive noise",
+			"zh": "vt. 使發出爆裂聲, 開槍打, 突然伸出"
 		},
 		{
 			"word": "POD",
@@ -47,7 +47,7 @@
 			"row": 2,
 			"col": 5,
 			"dir": "down",
-			"def": "the federal department responsible for maintaining a national energy policy of the United States; created in 1977",
+			"def": "mature female of mammals of which the male is called `buck'",
 			"zh": "n. 母鹿, 雌兔"
 		}
 	],

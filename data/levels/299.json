@@ -15,7 +15,7 @@
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "a productive insight",
+			"def": "come upon, as if by accident; meet with",
 			"zh": "vt. 發現, 感到, 找到, 認為, 得到"
 		},
 		{
@@ -31,23 +31,23 @@
 			"row": 4,
 			"col": 0,
 			"dir": "across",
-			"def": "money extracted as a penalty",
-			"zh": "n. 罰款, 罰金, 晴天, 精細"
+			"def": "being satisfactory or in satisfactory condition",
+			"zh": "a. 好的, 晴朗的, 健康的, 細小的, 精細的"
 		},
 		{
 			"word": "END",
 			"row": 0,
 			"col": 7,
 			"dir": "down",
-			"def": "either extremity of something that has length",
-			"zh": "n. 結束, 終點, 目標, 末端, 梢, 死亡, 殘餘"
+			"def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+			"zh": "v. 結束, 終結, 終止"
 		},
 		{
 			"word": "RED",
 			"row": 3,
 			"col": 3,
 			"dir": "across",
-			"def": "red color or pigment; the chromatic color resembling the hue of blood",
+			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
 			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
 		}
 	],

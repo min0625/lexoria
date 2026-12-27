@@ -7,7 +7,7 @@
 			"row": 0,
 			"col": 0,
 			"dir": "across",
-			"def": "cause to be more favorably inclined; gain the good will of",
+			"def": "soft and mild; not harsh or stern or severe",
 			"zh": "a. 溫和的, 文雅的"
 		},
 		{
@@ -15,15 +15,15 @@
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "a computer network consisting of a worldwide network of computer networks that use the TCP/IP network protocols to facilitate data transmission and exchange",
-			"zh": "n. 網, 網狀物, 羅網, 淨利, 淨價"
+			"def": "remaining after all deductions",
+			"zh": "a. 淨的, 最終的"
 		},
 		{
 			"word": "LET",
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "a brutal terrorist group active in Kashmir; fights against India with the goal of restoring Islamic rule of India",
+			"def": "make it possible through a specific action or lack of action for something to happen",
 			"zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
 		},
 		{
@@ -31,7 +31,7 @@
 			"row": 2,
 			"col": 4,
 			"dir": "across",
-			"def": "the cardinal number that is the sum of nine and one; the base of the decimal system",
+			"def": "being one more than nine",
 			"zh": "num. 十, 十個"
 		},
 		{
@@ -39,7 +39,7 @@
 			"row": 0,
 			"col": 0,
 			"dir": "down",
-			"def": "a return on a shot that seemed impossible to reach and would normally have resulted in a point for the opponent",
+			"def": "come into the possession of something concrete or abstract",
 			"zh": "vt. 得到, 獲得, 變成, 使得, 收穫, 接通, 抓住, 染上"
 		}
 	],

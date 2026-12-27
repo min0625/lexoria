@@ -7,7 +7,7 @@
 			"row": 0,
 			"col": 0,
 			"dir": "across",
-			"def": "a river in southern Scotland that flows eastward to the Firth of Forth",
+			"def": "from a particular thing or place or position (`forth' is obsolete)",
 			"zh": "adv. 往前, 以後, 向外"
 		},
 		{
@@ -31,8 +31,8 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "a state of decay usually accompanied by an offensive odor",
-			"zh": "n. 腐爛, 腐蝕, 敗壞"
+			"def": "break down",
+			"zh": "vi. 腐爛, 爛, 墮落, 憔悴"
 		}
 	],
 	"bonus": [

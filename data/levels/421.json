@@ -7,7 +7,7 @@
 			"row": 3,
 			"col": 0,
 			"dir": "across",
-			"def": "excessive freedom; lack of due restraint; - Will Durant; - Edmund Burke",
+			"def": "a legal document giving official permission to do something",
 			"zh": "n. 執照, 許可證, 特許"
 		},
 		{
@@ -23,7 +23,7 @@
 			"row": 3,
 			"col": 4,
 			"dir": "down",
-			"def": "a city in southeastern France on the Mediterranean; the leading resort on the French Riviera",
+			"def": "pleasant or pleasing or agreeable in nature or appearance",
 			"zh": "a. 美好的, 和藹的, 正派的, 做得好的, 精密的, 細微的, 挑剔的, 謹慎的"
 		},
 		{
@@ -39,15 +39,15 @@
 			"row": 6,
 			"col": 2,
 			"dir": "across",
-			"def": "a statement that deviates from or perverts the truth",
-			"zh": "n. 謊言, 假象, 位置"
+			"def": "be located or situated somewhere; occupy a certain position",
+			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
 		},
 		{
 			"word": "LEE",
 			"row": 6,
 			"col": 2,
 			"dir": "down",
-			"def": "United States filmmaker whose works explore the richness of black culture in America (born in 1957)",
+			"def": "the side of something that is sheltered from the wind",
 			"zh": "n. 背風處, 避風處, 下風處, 保護, 庇護"
 		},
 		{
@@ -55,8 +55,8 @@
 			"row": 1,
 			"col": 1,
 			"dir": "across",
-			"def": "United States sculptor and architect whose public works include the memorial to veterans of the Vietnam War in Washington (born in 1959)",
-			"zh": "n. 林"
+			"def": "a waterfall, or the pool below it",
+			"zh": "n. 瀑布；瀑布下的水潭"
 		},
 		{
 			"word": "ICE",

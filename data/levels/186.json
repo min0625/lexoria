@@ -7,31 +7,31 @@
 			"row": 3,
 			"col": 0,
 			"dir": "across",
-			"def": "the act of delivering a blow with the foot",
-			"zh": "n. 踢球；腿法；衝擊力（kick的複數）"
+			"def": "drive or propel with the foot",
+			"zh": "vi. 踢, 反抗, 反衝（kick的第三人稱單數）"
 		},
 		{
 			"word": "KICK",
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "the act of delivering a blow with the foot",
-			"zh": "n. 踢, 反衝, 後座力, 凹底"
+			"def": "drive or propel with the foot",
+			"zh": "vi. 踢, 反抗, 反衝"
 		},
 		{
 			"word": "SICK",
 			"row": 2,
 			"col": 1,
 			"dir": "down",
-			"def": "people who are sick",
-			"zh": "n. 病人"
+			"def": "affected by an impairment of normal physical or mental function",
+			"zh": "a. 不舒服, 有病的, 噁心的, 厭惡的, 渴望的, 病態的"
 		},
 		{
 			"word": "SIC",
 			"row": 3,
 			"col": 4,
 			"dir": "down",
-			"def": "urge to attack someone",
+			"def": "intentionally so written (used after a printed word or phrase)",
 			"zh": "adv. 原文如此"
 		},
 		{

@@ -7,7 +7,7 @@
 			"row": 1,
 			"col": 0,
 			"dir": "across",
-			"def": "the slender part of the back",
+			"def": "limited or below average in number or quantity or magnitude or extent",
 			"zh": "a. 小的, 少的, 小型的, 低微的, 小氣的, 細微的"
 		},
 		{
@@ -23,8 +23,8 @@
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "winning all or all but one of the tricks in bridge",
-			"zh": "n. 砰然聲, 猛然, 猛烈的抨擊"
+			"def": "close violently",
+			"zh": "vt. 猛然關上, 砰地關上, 猛烈抨擊"
 		},
 		{
 			"word": "ALL",

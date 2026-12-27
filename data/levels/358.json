@@ -8,15 +8,15 @@
 			"col": 0,
 			"dir": "across",
 			"def": "a person who has died and has been declared a saint by canonization",
-			"zh": "n. 聖人；聖徒（saint的複數）"
+			"zh": "n. 聖徒, 聖人（saint的複數）"
 		},
 		{
 			"word": "ANTI",
 			"row": 1,
 			"col": 3,
 			"dir": "down",
-			"def": "a person who is opposed (to an action or policy or practice etc.)",
-			"zh": "n. 反對者, 反對論者"
+			"def": "not in favor of (an action or proposal etc.)",
+			"zh": "a. 反對的"
 		},
 		{
 			"word": "SIT",
@@ -29,18 +29,18 @@
 		{
 			"word": "ITS",
 			"row": 0,
-			"col": 0,
+			"col": 5,
 			"dir": "down",
-			"def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+			"def": "of or belonging to it",
 			"zh": "pron. 它的"
 		},
 		{
-			"word": "ASS",
+			"word": "SAT",
 			"row": 1,
-			"col": 5,
+			"col": 1,
 			"dir": "down",
-			"def": "the fleshy part of the human body that you sit on",
-			"zh": "n. 驢, 傻瓜, 笨蛋, 屁股"
+			"def": "be seated",
+			"zh": "vi. 坐, 就座, 坐落（sit的過去式和過去分詞）"
 		}
 	],
 	"bonus": [
@@ -49,9 +49,9 @@
 		"AIT",
 		"ANI",
 		"ANT",
+		"ASS",
 		"INS",
 		"NIT",
-		"SAT",
 		"SIN",
 		"SIS",
 		"TAN",

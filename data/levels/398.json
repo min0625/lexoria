@@ -8,14 +8,14 @@
 			"col": 0,
 			"dir": "across",
 			"def": "a period of 10 years",
-			"zh": "n. 十年, 十年間( decade的複數形式 )"
+			"zh": "n. 十年, 十（decade的複數）"
 		},
 		{
 			"word": "DEAD",
 			"row": 2,
 			"col": 4,
 			"dir": "down",
-			"def": "people who are no longer living",
+			"def": "no longer having or seeming to have or expecting to have life",
 			"zh": "a. 死的, 不活潑的, 麻木的, 熄滅的"
 		},
 		{
@@ -31,7 +31,7 @@
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "the seat within a bishop's diocese where his cathedral is located",
+			"def": "perceive by sight or have the power to perceive by sight",
 			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
 		},
 		{
@@ -47,7 +47,7 @@
 			"row": 0,
 			"col": 0,
 			"dir": "down",
-			"def": "a condition (mostly in boys) characterized by behavioral and learning disorders",
+			"def": "make an addition (to); join or combine or unite with others; increase the quality, quantity, size or scope of",
 			"zh": "vt. 增加, 新增, 附帶說明, 計算...總和"
 		},
 		{

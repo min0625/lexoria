@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "give a certain impression or have a certain outward aspect",
-			"zh": "v. 出現；呈現；看上去好像（appear的三單形式）"
+			"zh": "vi. 出現, 顯得, 來到（appear的第三人稱單數）"
 		},
 		{
 			"word": "APPEAR",
@@ -24,7 +24,7 @@
 			"col": 4,
 			"dir": "down",
 			"def": "a particular geographical region of indefinite boundary (usually serving some special purpose or distinguished by its people or culture or geography)",
-			"zh": "n. 區域, 領域；面積（area的複數形式）"
+			"zh": "n. 區域, 面積, 範圍, 空地（area的複數）"
 		},
 		{
 			"word": "PAPER",
@@ -47,8 +47,8 @@
 			"row": 6,
 			"col": 0,
 			"dir": "across",
-			"def": "a unit of surface area equal to 100 square meters",
-			"zh": "be的現在時複數或第二人稱單數"
+			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+			"zh": "v. 是, 表示, 在（be的變化形）"
 		},
 		{
 			"word": "ERA",

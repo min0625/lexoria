@@ -8,23 +8,23 @@
 			"col": 0,
 			"dir": "across",
 			"def": "the pairing of people or things as for comparison or competition",
-			"zh": "n. 火柴, 比賽, 競賽, 匹配, (足球, 捧球, 藍球)比賽"
+			"zh": "n. 對決, 比賽, 配對"
 		},
 		{
 			"word": "MATCH",
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "lighter consisting of a thin piece of wood or cardboard tipped with combustible chemical; ignites with friction",
-			"zh": "n. 比賽, 火柴, 對手"
+			"def": "be compatible, similar or consistent; coincide in their characteristics",
+			"zh": "vt. 使相配, 使比賽, 與...競爭"
 		},
 		{
 			"word": "MUCH",
 			"row": 4,
 			"col": 0,
 			"dir": "down",
-			"def": "a great amount or extent",
-			"zh": "n. 大量, 許多, 重要的事"
+			"def": "(quantifier used with mass nouns) great in quantity or degree or extent",
+			"zh": "a. 很多的, 重要的"
 		},
 		{
 			"word": "CAMP",
@@ -47,8 +47,8 @@
 			"row": 2,
 			"col": 2,
 			"dir": "across",
-			"def": "a share of the profits",
-			"zh": "n. 切口, 割傷, 降低, 切, 割, 砍, 削, 傷口, 削減, 縮短, 刪節, 通路"
+			"def": "separate with or as if with an instrument",
+			"zh": "vt. 切, 割, 減少, 刺痛, 開闢, 雕刻, 刪節, 縮短, 停止, 排斥, 切斷, 關, 顯出"
 		},
 		{
 			"word": "CUP",
@@ -63,7 +63,7 @@
 			"row": 4,
 			"col": 6,
 			"dir": "down",
-			"def": "the option to sell a given stock (or stock index or commodity future) at a given price before a given date",
+			"def": "put into a certain place or abstract location",
 			"zh": "vt. 放, 擺, 安置, 移動, 發射, 投擲, 寫上, 表達, 使從事, 使受到, 驅使, 賦予"
 		}
 	],

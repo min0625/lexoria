@@ -16,7 +16,7 @@
 			"col": 0,
 			"dir": "down",
 			"def": "informal abbreviation of `representative'",
-			"zh": "n. 稜紋平布, 浪蕩子, 名聲"
+			"zh": "n. 代表, 業務代表（representative的口語）"
 		},
 		{
 			"word": "PRO",
@@ -24,7 +24,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "an athlete who plays for pay",
-			"zh": "adv. 正面地"
+			"zh": "n. 職業選手, 專家（professional的口語）"
 		}
 	],
 	"bonus": ["OPE", "ORE", "PER", "ROE", "PORE", "REPO"]

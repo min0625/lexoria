@@ -8,15 +8,15 @@
 			"col": 0,
 			"dir": "across",
 			"def": "engage in",
-			"zh": "a. 完成了的, 好了的"
+			"zh": "v. 做, 進行, 完成（do的過去分詞）"
 		},
 		{
 			"word": "END",
 			"row": 2,
 			"col": 3,
 			"dir": "down",
-			"def": "either extremity of something that has length",
-			"zh": "n. 結束, 終點, 目標, 末端, 梢, 死亡, 殘餘"
+			"def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+			"zh": "v. 結束, 終結, 終止"
 		},
 		{
 			"word": "ONE",
@@ -24,15 +24,15 @@
 			"col": 1,
 			"dir": "down",
 			"def": "the smallest whole number or a numeral representing this number",
-			"zh": "n. 一(個)"
+			"zh": "num. 一, 一個"
 		},
 		{
 			"word": "DON",
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "a Spanish gentleman or nobleman",
-			"zh": "n. 西班牙貴族(或紳士), 先生, 閣下"
+			"def": "put clothing on one's body",
+			"zh": "vt. 穿上"
 		}
 	],
 	"bonus": ["DEN", "DOE", "EON", "NOD", "ODE", "NODE"]

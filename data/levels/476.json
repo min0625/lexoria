@@ -7,16 +7,16 @@
 			"row": 5,
 			"col": 0,
 			"dir": "across",
-			"def": "the force used in pushing",
-			"zh": "n. 插, 戳, 刺, 猛推, 口頭攻擊, 推力"
+			"def": "push forcefully",
+			"zh": "vt. 插入, 猛推, 刺, 戳, 強加, 延伸"
 		},
 		{
 			"word": "TRUST",
 			"row": 3,
 			"col": 3,
 			"dir": "down",
-			"def": "something (as property) held by one party (the trustee) for the benefit of another (the beneficiary)",
-			"zh": "n. 信任, 信賴, 相信, 受託, 職責, 信心, 托拉斯"
+			"def": "have confidence or faith in",
+			"zh": "vt. 信賴, 信任, 相信, 盼望, 賒賣給"
 		},
 		{
 			"word": "TRUTH",
@@ -31,7 +31,7 @@
 			"row": 5,
 			"col": 0,
 			"dir": "down",
-			"def": "an aromatic gum resin obtained from various Arabian or East African trees; formerly valued for worship and for embalming and fumigation",
+			"def": "(used to introduce a logical conclusion) from that fact or reason or as a result",
 			"zh": "adv. 如此, 因此, 到如此程度"
 		},
 		{
@@ -40,15 +40,15 @@
 			"col": 0,
 			"dir": "down",
 			"def": "move so that an opening or passage is obstructed; make shut",
-			"zh": "n. 關閉"
+			"zh": "vt. 關上, 閉起, 幽禁, 合攏, 軋住"
 		},
 		{
 			"word": "HURT",
 			"row": 1,
 			"col": 0,
 			"dir": "across",
-			"def": "any physical damage to the body caused by violence or accident or fracture etc.",
-			"zh": "n. 傷害, 創傷, 損害"
+			"def": "be the source of pain",
+			"zh": "v. 傷害, (使)傷心, 危害, 刺痛"
 		}
 	],
 	"bonus": [

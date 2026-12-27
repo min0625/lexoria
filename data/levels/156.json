@@ -12,36 +12,36 @@
 		},
 		{
 			"word": "SCUM",
-			"row": 0,
-			"col": 1,
+			"row": 2,
+			"col": 2,
 			"dir": "down",
 			"def": "worthless people",
 			"zh": "n. 浮渣, 糟粕, 浮藻, 熔渣, 不起好作用的人"
 		},
 		{
-			"word": "CUM",
-			"row": 2,
-			"col": 4,
-			"dir": "down",
-			"def": "the thick white fluid containing spermatozoa that is ejaculated by the male genital tract",
-			"zh": "prep. 和, 附有, 與"
-		},
-		{
 			"word": "SIC",
 			"row": 0,
-			"col": 1,
-			"dir": "across",
-			"def": "urge to attack someone",
+			"col": 4,
+			"dir": "down",
+			"def": "intentionally so written (used after a printed word or phrase)",
 			"zh": "adv. 原文如此"
 		},
 		{
-			"word": "SUM",
-			"row": 4,
+			"word": "MIS",
+			"row": 5,
 			"col": 2,
 			"dir": "across",
+			"def": "the syllable naming the third (mediant) note of any major scale in solmization",
+			"zh": "n. 全音階的第三音（mi的複數）"
+		},
+		{
+			"word": "SUM",
+			"row": 0,
+			"col": 0,
+			"dir": "down",
 			"def": "a quantity of money",
 			"zh": "n. 總數, 總和, 金額, 概要, 頂點"
 		}
 	],
-	"bonus": ["CIS", "ISM", "MIS", "MUS", "SIM"]
+	"bonus": ["CIS", "CUM", "ISM", "MUS", "SIM"]
 }

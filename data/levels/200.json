@@ -15,8 +15,8 @@
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "a circular segment of a curve",
-			"zh": "n. 轉彎, 轉動, 旋轉, 翻轉, 一圈, 順次, 改動, 變化, 性格, 特色, 形狀, 轉折"
+			"def": "change orientation or direction, also in the abstract sense",
+			"zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通"
 		},
 		{
 			"word": "NUT",
@@ -31,8 +31,8 @@
 			"row": 1,
 			"col": 2,
 			"dir": "across",
-			"def": "a score in baseball made by a runner touching all four bases safely",
-			"zh": "n. 跑, 賽跑, 奔跑, 奔跑的路程, 趨向, 流出, 運轉時間, 連續"
+			"def": "move fast by using one's feet, with one foot off the ground at any given time",
+			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
 		}
 	],
 	"bonus": ["RUT", "TUN", "URN", "KNUR", "RUNT", "TURK"]

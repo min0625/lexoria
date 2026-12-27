@@ -4,56 +4,55 @@
 	"words": [
 		{
 			"word": "HARPER",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "someone who plays the harp",
-			"zh": "n. 哈珀（英語姓氏）"
-		},
-		{
-			"word": "RAPE",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "Eurasian plant cultivated for its seed and as a forage crop",
-			"zh": "n. 搶奪, 掠奪, 強姦, 葡萄渣, 蕓薹"
-		},
-		{
-			"word": "HEAR",
 			"row": 3,
 			"col": 0,
 			"dir": "across",
+			"def": "someone who plays the harp",
+			"zh": "n. 豎琴手"
+		},
+		{
+			"word": "HEAR",
+			"row": 0,
+			"col": 2,
+			"dir": "down",
 			"def": "perceive (sound) via the auditory sense",
 			"zh": "vt. 聽到, 傾聽, 聽說, 審理"
 		},
 		{
 			"word": "RARE",
-			"row": 3,
-			"col": 3,
+			"row": 0,
+			"col": 4,
 			"dir": "down",
 			"def": "not widely known; especially valued for its uncommonness",
 			"zh": "a. 稀罕的, 罕有的, 珍奇的, 稀薄的, 半熟的, 非常好的"
 		},
 		{
-			"word": "ARE",
-			"row": 4,
-			"col": 3,
-			"dir": "across",
-			"def": "a unit of surface area equal to 100 square meters",
-			"zh": "be的現在時複數或第二人稱單數"
-		},
-		{
 			"word": "ERA",
-			"row": 4,
-			"col": 5,
-			"dir": "down",
+			"row": 1,
+			"col": 2,
+			"dir": "across",
 			"def": "a period marked by distinctive character or reckoned from a fixed point or event",
 			"zh": "n. 時代, 紀元, 時期"
+		},
+		{
+			"word": "ARE",
+			"row": 3,
+			"col": 1,
+			"dir": "down",
+			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+			"zh": "v. 是, 表示, 在（be的變化形）"
+		},
+		{
+			"word": "EAR",
+			"row": 5,
+			"col": 1,
+			"dir": "across",
+			"def": "the sense organ for hearing and equilibrium",
+			"zh": "n. 耳朵, 傾聽, 聽覺, 穗"
 		}
 	],
 	"bonus": [
 		"APE",
-		"EAR",
 		"ERR",
 		"HAE",
 		"HAP",
@@ -75,6 +74,7 @@
 		"PARE",
 		"PARR",
 		"PEAR",
+		"RAPE",
 		"REAP",
 		"REAR",
 		"RHEA",

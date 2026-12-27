@@ -16,7 +16,7 @@
 			"col": 1,
 			"dir": "down",
 			"def": "an artifact designed to be played with",
-			"zh": "n. 玩具（toy的複數）"
+			"zh": "n. 玩具, 小玩藝兒, 小型的東西, 消遣（toy的複數）"
 		},
 		{
 			"word": "SORT",
@@ -31,8 +31,8 @@
 			"row": 3,
 			"col": 4,
 			"dir": "down",
-			"def": "earnest and conscientious activity intended to do or accomplish something",
-			"zh": "n. 嘗試, 試驗, 審理, 審判"
+			"def": "make an effort or attempt",
+			"zh": "vt. 試, 嘗試, 試驗, 考驗, 審問, 提煉"
 		},
 		{
 			"word": "TOY",

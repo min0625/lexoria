@@ -15,8 +15,8 @@
 			"row": 3,
 			"col": 2,
 			"dir": "down",
-			"def": "a vigorous blow",
-			"zh": "n. 重擊, 突然巨響, 劉海"
+			"def": "strike violently",
+			"zh": "v. 發巨響, 重擊"
 		},
 		{
 			"word": "BANK",
@@ -47,7 +47,7 @@
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "gone by; or in the past",
+			"def": "in the past",
 			"zh": "adv. 以前"
 		},
 		{
@@ -55,8 +55,8 @@
 			"row": 5,
 			"col": 0,
 			"dir": "down",
-			"def": "a decree that prohibits something",
-			"zh": "n. 禁令"
+			"def": "forbid the public distribution of ( a movie or a newspaper)",
+			"zh": "vt. 禁止, 取締"
 		},
 		{
 			"word": "BAG",

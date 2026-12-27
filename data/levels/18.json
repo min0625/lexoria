@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "be的過去分詞"
+			"zh": "v. 是, 表示, 在（be的過去分詞）"
 		},
 		{
 			"word": "BEE",
@@ -24,7 +24,7 @@
 			"col": 1,
 			"dir": "across",
 			"def": "a mountain or tall hill",
-			"zh": "n. 內室"
+			"zh": "n. 山峰（蘇格蘭用語）"
 		}
 	],
 	"bonus": ["NEB", "NEE", "BENE"]

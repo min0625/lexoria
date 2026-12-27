@@ -1,39 +1,31 @@
 {
 	"id": 453,
-	"letters": ["A", "P", "R", "C"],
+	"letters": ["A", "M", "E", "C"],
 	"words": [
 		{
-			"word": "CRAP",
+			"word": "CAME",
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "obscene terms for feces",
-			"zh": "n. 廢物, 廢話"
+			"def": "move toward, travel toward something or somebody or approach something or somebody",
+			"zh": "vi. 過來, 來, 到達, 出現, 開始（come的過去式）"
 		},
 		{
-			"word": "CAR",
+			"word": "ACE",
 			"row": 0,
-			"col": 1,
+			"col": 3,
 			"dir": "down",
-			"def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
-			"zh": "n. 汽車, 客車"
+			"def": "the smallest whole number or a numeral representing this number",
+			"zh": "n. 么點, 好手, 少許, 發球得分"
 		},
 		{
-			"word": "ARC",
-			"row": 2,
-			"col": 2,
-			"dir": "down",
-			"def": "electrical conduction through a gas in an applied electric field",
-			"zh": "n. 弧, 弧形, 弓形, 弧光"
-		},
-		{
-			"word": "CAP",
+			"word": "MAC",
 			"row": 0,
-			"col": 1,
-			"dir": "across",
-			"def": "a tight-fitting headdress",
-			"zh": "n. 蓋子, 帽子"
+			"col": 0,
+			"dir": "down",
+			"def": "a waterproof raincoat made of rubberized fabric",
+			"zh": "n. 防水膠布, (英)雨衣, 老兄, 老弟"
 		}
 	],
-	"bonus": ["PAC", "PAR", "RAP", "CARP"]
+	"bonus": ["CAM", "MAE", "ACME", "MACE"]
 }

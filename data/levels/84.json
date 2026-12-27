@@ -7,16 +7,16 @@
 			"row": 1,
 			"col": 0,
 			"dir": "across",
-			"def": "impairment resulting from long use",
-			"zh": "n. 穿著, 戴, 使用, 耗損, 服裝, 耐久性"
+			"def": "be dressed in",
+			"zh": "vt. 穿著, 戴, 留(須、發等), 呈現, 磨損, 磨成, 耗損, 使疲乏, 消磨"
 		},
 		{
 			"word": "ARE",
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "a unit of surface area equal to 100 square meters",
-			"zh": "be的現在時複數或第二人稱單數"
+			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+			"zh": "v. 是, 表示, 在（be的變化形）"
 		},
 		{
 			"word": "ERA",

@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "any creature of exceptional size",
-			"zh": "n. 巨人（giant的複數形式）；癸幹忒斯；巨人族（希臘神話中常與天上諸神作戰的種族）"
+			"zh": "n. 巨人, 大力士, 巨大怪物（giant的複數）"
 		},
 		{
 			"word": "SIGN",
@@ -23,15 +23,15 @@
 			"row": 3,
 			"col": 2,
 			"dir": "down",
-			"def": "a person who is opposed (to an action or policy or practice etc.)",
-			"zh": "n. 反對者, 反對論者"
+			"def": "not in favor of (an action or proposal etc.)",
+			"zh": "a. 反對的"
 		},
 		{
 			"word": "ITS",
 			"row": 1,
 			"col": 5,
 			"dir": "down",
-			"def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+			"def": "of or belonging to it",
 			"zh": "pron. 它的"
 		},
 		{

@@ -15,23 +15,23 @@
 			"row": 1,
 			"col": 1,
 			"dir": "down",
-			"def": "time during which some action is awaited",
-			"zh": "n. 等待, 等候"
+			"def": "stay in one place and anticipate or expect something",
+			"zh": "vt. 等候, 期待, 延緩, 伺候, 推遲"
 		},
 		{
 			"word": "WAS",
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "a state in northwestern United States on the Pacific",
-			"zh": "be的過去式"
+			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+			"zh": "v. 是, 表示, 在（be的過去式）"
 		},
 		{
 			"word": "ITS",
 			"row": 4,
 			"col": 0,
 			"dir": "across",
-			"def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+			"def": "of or belonging to it",
 			"zh": "pron. 它的"
 		}
 	],

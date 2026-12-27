@@ -7,7 +7,7 @@
 			"row": 3,
 			"col": 3,
 			"dir": "across",
-			"def": "a football play is changed orally after both teams have assumed their positions at the line of scrimmage",
+			"def": "heard or perceptible by the ear",
 			"zh": "a. 聽得見的"
 		},
 		{
@@ -23,16 +23,16 @@
 			"row": 0,
 			"col": 8,
 			"dir": "down",
-			"def": "a particular instance of buying or selling",
-			"zh": "n. 交易, 協定, 數量, 買賣, 松木板"
+			"def": "take action with respect to (someone or something)",
+			"zh": "vi. 處理, 應付, 做生意"
 		},
 		{
 			"word": "LEAD",
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "an advantage held by a competitor in a race",
-			"zh": "n. 鉛, 鉛條, 領導, 超前量, 領引, 榜樣, 主角, 導線"
+			"def": "take somebody somewhere",
+			"zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包"
 		},
 		{
 			"word": "ABLE",
@@ -47,15 +47,15 @@
 			"row": 1,
 			"col": 3,
 			"dir": "across",
-			"def": "that which is deserved or owed",
-			"zh": "n. 應得的東西, 應付款"
+			"def": "owed and payable immediately or on demand",
+			"zh": "a. 到期的, 應得的, 應付的, 約定的"
 		},
 		{
 			"word": "BAD",
 			"row": 2,
 			"col": 1,
 			"dir": "down",
-			"def": "that which is below standard or expectations as of ethics or decency",
+			"def": "having undesirable or negative qualities",
 			"zh": "a. 壞的"
 		}
 	],

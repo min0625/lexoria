@@ -8,31 +8,31 @@
 			"col": 0,
 			"dir": "across",
 			"def": "an active and efficient cause; capable of producing a certain effect",
-			"zh": "n. 間諜；代理人；代理商；特工人員（agent的複數形式）"
+			"zh": "n. 代理商, 政府代表, 動原, 媒介（agent的複數）"
 		},
 		{
 			"word": "SENT",
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "100 senti equal 1 kroon in Estonia",
-			"zh": "send的過去式和過去分詞"
+			"def": "cause to go somewhere",
+			"zh": "vt. 傳送, 使進入, 寄, 派遣, 發射, 使陷於（send的過去式和過去分詞）"
 		},
 		{
 			"word": "EAST",
 			"row": 0,
 			"col": 2,
 			"dir": "across",
-			"def": "the cardinal compass point that is at 90 degrees",
-			"zh": "n. 東方, 東"
+			"def": "situated in or facing or moving toward the east",
+			"zh": "a. 東方的, 向東的"
 		},
 		{
 			"word": "SET",
 			"row": 3,
 			"col": 5,
 			"dir": "down",
-			"def": "a group of things of the same kind that belong together and are so used",
-			"zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+			"def": "put into a certain place or abstract location",
+			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
 		},
 		{
 			"word": "AGE",
@@ -47,7 +47,7 @@
 			"row": 5,
 			"col": 3,
 			"dir": "across",
-			"def": "a return on a shot that seemed impossible to reach and would normally have resulted in a point for the opponent",
+			"def": "come into the possession of something concrete or abstract",
 			"zh": "vt. 得到, 獲得, 變成, 使得, 收穫, 接通, 抓住, 染上"
 		}
 	],

@@ -7,8 +7,8 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "a sudden intense burst of radiant energy",
-			"zh": "n. 閃光, 閃現, 一瞬間"
+			"def": "gleam or glow intermittently",
+			"zh": "vi. 閃光, 閃現, 反射"
 		},
 		{
 			"word": "HALF",
@@ -31,8 +31,8 @@
 			"row": 0,
 			"col": 3,
 			"dir": "across",
-			"def": "(astronomy) the angular distance of a celestial point measured westward along the celestial equator from the zenith crossing; the right ascension for an observer at a particular location and time of day",
-			"zh": "have的第三人稱單數現在式"
+			"def": "have or possess, either in a concrete or an abstract sense",
+			"zh": "vt. 有, 懷有, 拿, 進行（have的第三人稱單數）"
 		}
 	],
 	"bonus": ["ALS", "FAS", "LAS", "SAL", "SHA", "FASH", "LASH"]

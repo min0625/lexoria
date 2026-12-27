@@ -7,15 +7,15 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "an athletic competition that involves diving into water",
-			"zh": "n. 潛水, 跳水"
+			"def": "drop steeply",
+			"zh": "vi. 跳水, 俯衝, 猛衝（dive的現在分詞）"
 		},
 		{
 			"word": "DING",
 			"row": 1,
 			"col": 3,
 			"dir": "down",
-			"def": "a ringing sound",
+			"def": "go `ding dong', like a bell",
 			"zh": "vi. 響, 連響, 反覆告誡"
 		},
 		{
@@ -39,7 +39,7 @@
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "the site of an archeological exploration",
+			"def": "turn up, loosen, or remove earth",
 			"zh": "vt. 挖, 翻土, 發掘"
 		}
 	],

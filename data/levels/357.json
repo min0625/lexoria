@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "be shown or be found to be",
-			"zh": "prove的過去式和過去分詞"
+			"zh": "vt. 證明, 查驗, 檢驗, 勘探, 顯示（prove的過去式和過去分詞）"
 		},
 		{
 			"word": "PROVE",
@@ -23,7 +23,7 @@
 			"row": 2,
 			"col": 4,
 			"dir": "across",
-			"def": "(cricket) the division of play during which six balls are bowled at the batsman by one player from the other team from the same end of the pitch",
+			"def": "at or to a point across intervening space etc.",
 			"zh": "adv. 結束, 越過, 從頭到尾"
 		},
 		{
@@ -31,8 +31,8 @@
 			"row": 1,
 			"col": 0,
 			"dir": "down",
-			"def": "a shape that is spherical and small",
-			"zh": "n. 滴, 微量, 落下, 空投"
+			"def": "let fall to the ground",
+			"zh": "vi. 放下, 掉下, 下降"
 		},
 		{
 			"word": "PRO",
@@ -40,14 +40,14 @@
 			"col": 4,
 			"dir": "across",
 			"def": "an athlete who plays for pay",
-			"zh": "adv. 正面地"
+			"zh": "n. 職業選手, 專家（professional的口語）"
 		},
 		{
 			"word": "RED",
 			"row": 2,
 			"col": 7,
 			"dir": "down",
-			"def": "red color or pigment; the chromatic color resembling the hue of blood",
+			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
 			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
 		}
 	],

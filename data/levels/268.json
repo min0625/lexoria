@@ -4,49 +4,49 @@
 	"words": [
 		{
 			"word": "PICKED",
-			"row": 2,
-			"col": 0,
+			"row": 1,
+			"col": 2,
 			"dir": "across",
 			"def": "select carefully from a group",
-			"zh": "a. 精選的, 採摘的, 已收穫的, 截出的, 已清除的, 有尖頭的, 多刺的"
-		},
-		{
-			"word": "DICK",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "someone who is a detective",
-			"zh": "n. 傢伙, 詞典, 誓言(書)"
+			"zh": "v. 摘, 掘, 鑿, 挖, 挑選（pick的過去式和過去分詞）"
 		},
 		{
 			"word": "PICK",
-			"row": 2,
-			"col": 0,
+			"row": 0,
+			"col": 3,
 			"dir": "down",
-			"def": "the person or thing chosen or selected",
-			"zh": "n. 精選, 選擇, 掘, 精華, 牙籤, 鶴嘴鋤"
+			"def": "select carefully from a group",
+			"zh": "v. 摘, 掘, 鑿, 挖, 挑選"
+		},
+		{
+			"word": "DECK",
+			"row": 3,
+			"col": 0,
+			"dir": "across",
+			"def": "any of various platforms built into a vessel",
+			"zh": "n. 甲板, (汽車後部的)行李倉"
 		},
 		{
 			"word": "DIE",
-			"row": 2,
-			"col": 5,
+			"row": 1,
+			"col": 7,
 			"dir": "down",
-			"def": "a small cube with 1 to 6 spots on the six faces; used in gambling to generate random numbers",
+			"def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
 			"zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
 		},
 		{
 			"word": "ICE",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
+			"row": 3,
+			"col": 5,
+			"dir": "across",
 			"def": "water frozen in the solid state",
 			"zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
 		},
 		{
 			"word": "KID",
-			"row": 5,
+			"row": 1,
 			"col": 0,
-			"dir": "across",
+			"dir": "down",
 			"def": "a young person of either sex",
 			"zh": "n. 小山羊, 小山羊肉, 小孩, 欺騙"
 		}
@@ -62,8 +62,8 @@
 		"PIC",
 		"PIE",
 		"CEDI",
-		"DECK",
 		"DICE",
+		"DICK",
 		"DIKE",
 		"EPIC",
 		"ICED",

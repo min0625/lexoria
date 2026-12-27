@@ -7,7 +7,7 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "a garment size for a large person",
+			"def": "above average in size or number or quantity or magnitude or extent",
 			"zh": "a. 大的, 大量的, 寬大的, 廣博的"
 		},
 		{
@@ -15,7 +15,7 @@
 			"row": 0,
 			"col": 1,
 			"dir": "down",
-			"def": "any rational or irrational number",
+			"def": "being or occurring in fact or actuality; having verified existence; not illusory",
 			"zh": "a. 真的, 真實的, 實際的, 實在的, 不動(產)的, 實數的"
 		},
 		{
@@ -31,8 +31,8 @@
 			"row": 0,
 			"col": 0,
 			"dir": "across",
-			"def": "a unit of surface area equal to 100 square meters",
-			"zh": "be的現在時複數或第二人稱單數"
+			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+			"zh": "v. 是, 表示, 在（be的變化形）"
 		}
 	],
 	"bonus": [

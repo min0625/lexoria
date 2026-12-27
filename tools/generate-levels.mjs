@@ -70,6 +70,14 @@ function subwords(base) {
 	return [...found];
 }
 
+// 不能當目標字的字（粗俗、性、歧視、毒品，§5 步驟 3）：關卡是線性解鎖，目標字等於「不拼出來就過不了關」，
+// 答對還會大聲唸出來（§6.1）。只擋目標字，照樣留在 bonus——玩家想得到的字判無效是另一種差評（§5）。
+const BLOCKED = new Set(
+	JSON.parse(
+		readFileSync(new URL("./blocked-targets.json", import.meta.url), "utf8"),
+	),
+);
+
 // ---- 確定性亂數 ----
 
 const mulberry32 = (seed) => () => {
@@ -218,7 +226,13 @@ function bestLayout(words, levelId) {
 function buildLevel(id, base, band, rng) {
 	const subs = subwords(base);
 	const cands = subs
-		.filter((w) => w !== base && wordinfo[w] && wordinfo[w].z >= band.zipf)
+		.filter(
+			(w) =>
+				w !== base &&
+				!BLOCKED.has(w) &&
+				wordinfo[w] &&
+				wordinfo[w].z >= band.zipf,
+		)
 		.sort((a, b) => wordinfo[b].z - wordinfo[a].z); // 常見優先
 	const nTargets =
 		band.targets[0] +
@@ -321,6 +335,8 @@ function validate(level) {
 	}
 	if (reached.size !== targets.length) fail("格局不連通");
 
+	for (const w of targets)
+		if (BLOCKED.has(w.toLowerCase())) fail(`${w} 不能當目標字`);
 	for (const w of level.words) if (!w.def) fail(`${w.word} 缺釋義`);
 	for (const w of level.words) if (!w.zh) fail(`${w.word} 缺中文釋義`);
 }
@@ -344,13 +360,23 @@ for (let id = 1; id <= N_LEVELS; id++) {
 	const rng = mulberry32(id);
 	const bi = bandFor(id, rng);
 	let level = null;
+	let fromTail = false;
 	while (!level) {
 		if (bandCursor[bi] >= bandCands[bi].length)
 			throw new Error(`level ${id}: 基底字候選用罄`);
-		const base = bandCands[bi][bandCursor[bi]++];
+		const base = fromTail
+			? bandCands[bi].pop()
+			: bandCands[bi][bandCursor[bi]++];
 		if (usedAlpha.has(alphagram(base))) continue;
 		level = buildLevel(id, base, BANDS[bi], rng);
-		if (level) usedAlpha.add(alphagram(base));
+		if (!level) continue;
+		usedAlpha.add(alphagram(base));
+		// 選中不能當目標字的基底字 → 丟掉這一版，改從候選清單「尾端」補。先照常組完再換、而且不順延到下一個，
+		// 都是為了只動這一關：提前濾掉或順延會讓同一帶後面的關卡全部移位，玩家手上那一關變成另一道題。
+		if (BLOCKED.has(base)) {
+			level = null;
+			fromTail = true;
+		}
 	}
 	validate(level); // 任何一關失敗 → 整批失敗
 	levels.push(level);

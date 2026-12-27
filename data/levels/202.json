@@ -5,45 +5,46 @@
 		{
 			"word": "OFFICE",
 			"row": 2,
-			"col": 1,
+			"col": 0,
 			"dir": "across",
 			"def": "place of business where professional or clerical duties are performed",
 			"zh": "n. 辦公室, 部, 公職, 職責"
 		},
 		{
-			"word": "FOE",
-			"row": 0,
-			"col": 6,
-			"dir": "down",
-			"def": "an armed adversary (especially a member of an opposing military force)",
-			"zh": "n. 仇敵, 反對者, 敵人, 對手"
-		},
-		{
-			"word": "EFF",
+			"word": "FIFE",
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "have sexual intercourse with",
-			"zh": "vt. [俚]弄糟"
+			"def": "a small high-pitched flute similar to a piccolo; has a shrill tone and is used chiefly to accompany drums in a marching band",
+			"zh": "n. 橫笛, 吹橫笛"
 		},
 		{
 			"word": "ICE",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
+			"row": 1,
+			"col": 4,
+			"dir": "down",
 			"def": "water frozen in the solid state",
 			"zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
 		},
 		{
 			"word": "OFF",
 			"row": 0,
-			"col": 4,
+			"col": 1,
 			"dir": "across",
-			"def": "kill intentionally and with premeditation",
-			"zh": "a. 關著的, 不再生效的, 處於...境況的, 休假的, 空閒的"
+			"def": "from a particular thing or place or position (`forth' is obsolete)",
+			"zh": "adv. 走開, ...掉, ...下, 休息, 出發, 隔斷"
+		},
+		{
+			"word": "FOE",
+			"row": 1,
+			"col": 0,
+			"dir": "down",
+			"def": "an armed adversary (especially a member of an opposing military force)",
+			"zh": "n. 仇敵, 反對者, 敵人, 對手"
 		}
 	],
 	"bonus": [
+		"EFF",
 		"FIE",
 		"IFF",
 		"COFF",
@@ -51,7 +52,6 @@
 		"FICE",
 		"FICO",
 		"FIEF",
-		"FIFE",
 		"FOCI",
 		"COIFFE"
 	]

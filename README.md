@@ -33,7 +33,10 @@ bun run gen         # 重新產生 data/levels/ 並套上 Biome 格式（以關�
 
 前端啟動時只抓 `index.json`（僅關卡數）與當前那一關（兩者並行），其餘關卡在切換過去時才按需 `fetch`，首次載入不必等 500 關資料下載完。
 
-難度曲線與字頻門檻在 [tools/generate-levels.mjs](tools/generate-levels.mjs) 的 `BANDS`。
+難度曲線與字頻門檻在 [tools/generate-levels.mjs](tools/generate-levels.mjs) 的 `BANDS`。兩份人工維護的清單：
+
+- [tools/blocked-targets.json](tools/blocked-targets.json)：不能當目標字的粗俗字（仍可當 bonus）。改完跑 `bun run gen`。
+- [tools/gloss-overrides.json](tools/gloss-overrides.json)：釋義不對的字在這裡覆寫。改完要先跑 `bun run fetch-data`（下載過的檔案會跳過，只重建釋義）再跑 `bun run gen`。
 
 ## 專案結構
 

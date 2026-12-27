@@ -7,7 +7,7 @@
 			"row": 4,
 			"col": 0,
 			"dir": "across",
-			"def": "that which is contrary to the principles of justice or law",
+			"def": "not correct; not in conformity with fact or truth",
 			"zh": "a. 錯誤的, 不正當的, 失常的"
 		},
 		{
@@ -23,15 +23,15 @@
 			"row": 2,
 			"col": 3,
 			"dir": "down",
-			"def": "have ownership or possession of",
-			"zh": "n. 自己的"
+			"def": "belonging to or on behalf of a specified person (especially yourself); preceded by a possessive",
+			"zh": "a. 自己的, 嫡親的, 同胞的"
 		},
 		{
 			"word": "NOW",
 			"row": 2,
 			"col": 2,
 			"dir": "across",
-			"def": "the momentary present",
+			"def": "at the present moment",
 			"zh": "adv. 現在, 剛才, 目前"
 		},
 		{
@@ -39,8 +39,8 @@
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "the basic unit of money in South Korea",
-			"zh": "win的過去式和過去分詞"
+			"def": "be the winner in a contest or competition; be victorious",
+			"zh": "vt. 贏得, 打勝, 成功（win的過去式和過去分詞）"
 		}
 	],
 	"bonus": ["GOR", "NOG", "NOR", "ROW", "WOG", "GOWN", "WORN", "GROWN"]

@@ -16,14 +16,14 @@
 			"col": 1,
 			"dir": "down",
 			"def": "be suspended or hanging",
-			"zh": "hang的過去式和過去分詞"
+			"zh": "vt. 懸掛, 附著, 裝飾, 垂下, 躊躇, 絞死, 使懸而未決（hang的過去式和過去分詞）"
 		},
 		{
 			"word": "HUGE",
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge",
+			"def": "unusually great in size or amount or degree or especially extent or scope",
 			"zh": "a. 極大的, 巨大的, 無限的"
 		},
 		{
@@ -31,8 +31,8 @@
 			"row": 1,
 			"col": 3,
 			"dir": "across",
-			"def": "a score in baseball made by a runner touching all four bases safely",
-			"zh": "n. 跑, 賽跑, 奔跑, 奔跑的路程, 趨向, 流出, 運轉時間, 連續"
+			"def": "move fast by using one's feet, with one foot off the ground at any given time",
+			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
 		},
 		{
 			"word": "GEN",

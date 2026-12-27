@@ -7,8 +7,8 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "making bread or cake or pastry etc.",
-			"zh": "n. 烘焙, 一次烘焙的量"
+			"def": "cook and make edible by putting in a hot oven",
+			"zh": "vt. 烘焙, 烤（bake的現在分詞）"
 		},
 		{
 			"word": "BANK",
@@ -31,8 +31,8 @@
 			"row": 4,
 			"col": 3,
 			"dir": "across",
-			"def": "a quantity that is added",
-			"zh": "n. 增益, 獲得, 利潤, 收穫, 增加"
+			"def": "obtain",
+			"zh": "vt. 得到, 增進, 賺到"
 		},
 		{
 			"word": "BIG",

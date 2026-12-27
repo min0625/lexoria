@@ -8,7 +8,7 @@
 			"col": 1,
 			"dir": "across",
 			"def": "strips of potato fried in deep fat",
-			"zh": "n. 炸薯條（French fries）"
+			"zh": "n. 炸薯條"
 		},
 		{
 			"word": "FIRES",
@@ -16,15 +16,15 @@
 			"col": 3,
 			"dir": "down",
 			"def": "the event of something burning (often destructive)",
-			"zh": "n. 火災, 點火；火力"
+			"zh": "n. 火, 爐火, 電爐, 火災, 閃光體, 炮火, 熱情（fire的複數）"
 		},
 		{
 			"word": "RISE",
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "a growth in strength or number or importance",
-			"zh": "n. 上升, 增加, 上漲, 高地, 升高, 出現"
+			"def": "move upward",
+			"zh": "vi. 升起, 起身, 起立, 上升, 上漲, 增長, 高聳, 起義, 浮現"
 		},
 		{
 			"word": "FIRE",

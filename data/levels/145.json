@@ -23,16 +23,16 @@
 			"row": 0,
 			"col": 4,
 			"dir": "down",
-			"def": "the act of using",
-			"zh": "n. 使用, 習慣, 使用價值, 用法, 使用權"
+			"def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+			"zh": "vt. 使用, 利用, 運用, 耗費"
 		},
 		{
 			"word": "RUN",
 			"row": 0,
 			"col": 3,
 			"dir": "across",
-			"def": "a score in baseball made by a runner touching all four bases safely",
-			"zh": "n. 跑, 賽跑, 奔跑, 奔跑的路程, 趨向, 流出, 運轉時間, 連續"
+			"def": "move fast by using one's feet, with one foot off the ground at any given time",
+			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
 		},
 		{
 			"word": "SUN",

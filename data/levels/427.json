@@ -16,15 +16,15 @@
 			"col": 2,
 			"dir": "down",
 			"def": "a set of related records (either written or electronic) kept together",
-			"zh": "n. 檔案, 公文箱, 資料夾, 檔案, 卷宗, 銼刀"
+			"zh": "n. 檔案, 資料夾, 卷宗；銼刀"
 		},
 		{
 			"word": "LIE",
 			"row": 0,
 			"col": 0,
 			"dir": "down",
-			"def": "a statement that deviates from or perverts the truth",
-			"zh": "n. 謊言, 假象, 位置"
+			"def": "be located or situated somewhere; occupy a certain position",
+			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
 		}
 	],
 	"bonus": ["ELF", "FIE", "FIL", "LEI", "LIEF"]

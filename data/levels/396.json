@@ -8,7 +8,7 @@
 			"col": 0,
 			"dir": "across",
 			"def": "where you live at a particular time",
-			"zh": "n. 房屋；家庭（home的複數形式）"
+			"zh": "n. 家, 避難所, 故鄉（home的複數）"
 		},
 		{
 			"word": "SHOE",
@@ -24,15 +24,15 @@
 			"col": 2,
 			"dir": "down",
 			"def": "quantifier; used with either mass nouns or plural count nouns to indicate an unspecified number or quantity",
-			"zh": "pron. 一些, 一部分, 若干"
+			"zh": "a. 一些的, 少許的, 某一的"
 		},
 		{
 			"word": "HOME",
 			"row": 5,
 			"col": 1,
 			"dir": "across",
-			"def": "where you live at a particular time",
-			"zh": "n. 家, 避難所, 故鄉"
+			"def": "at or to or in the direction of one's home or family",
+			"zh": "adv. 在家, 在本國, 打中目標地"
 		}
 	],
 	"bonus": [

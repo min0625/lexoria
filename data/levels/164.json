@@ -7,16 +7,16 @@
 			"row": 1,
 			"col": 0,
 			"dir": "across",
-			"def": "an area that includes places where several people can sit",
-			"zh": "n. 座椅, 座位（seat的複數形式）"
+			"def": "a space reserved for sitting (as in a theater or on a train or airplane)",
+			"zh": "n. 座, 座位, 位子, 席位, 所在地（seat的複數）"
 		},
 		{
 			"word": "EAST",
 			"row": 0,
 			"col": 2,
 			"dir": "down",
-			"def": "the cardinal compass point that is at 90 degrees",
-			"zh": "n. 東方, 東"
+			"def": "situated in or facing or moving toward the east",
+			"zh": "a. 東方的, 向東的"
 		},
 		{
 			"word": "EAT",
@@ -31,8 +31,8 @@
 			"row": 1,
 			"col": 4,
 			"dir": "down",
-			"def": "a group of things of the same kind that belong together and are so used",
-			"zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+			"def": "put into a certain place or abstract location",
+			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
 		}
 	],
 	"bonus": [

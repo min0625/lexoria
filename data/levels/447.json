@@ -7,7 +7,7 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "become an ally or associate, as by a treaty or marriage",
+			"def": "related by common characteristics or ancestry",
 			"zh": "a. 聯盟的, 聯姻的, 聯絡起來的"
 		},
 		{
@@ -15,8 +15,8 @@
 			"row": 2,
 			"col": 1,
 			"dir": "down",
-			"def": "an advantage held by a competitor in a race",
-			"zh": "n. 鉛, 鉛條, 領導, 超前量, 領引, 榜樣, 主角, 導線"
+			"def": "take somebody somewhere",
+			"zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包"
 		},
 		{
 			"word": "IDEA",
@@ -31,16 +31,16 @@
 			"row": 5,
 			"col": 1,
 			"dir": "across",
-			"def": "a particular instance of buying or selling",
-			"zh": "n. 交易, 協定, 數量, 買賣, 松木板"
+			"def": "take action with respect to (someone or something)",
+			"zh": "vi. 處理, 應付, 做生意"
 		},
 		{
 			"word": "LED",
 			"row": 0,
 			"col": 5,
 			"dir": "down",
-			"def": "diode such that light emitted at a p-n junction is proportional to the bias current; color depends on the material used",
-			"zh": "lead的過去式和過去分詞"
+			"def": "take somebody somewhere",
+			"zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包（lead的過去式和過去分詞）"
 		},
 		{
 			"word": "ALL",

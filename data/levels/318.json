@@ -16,7 +16,7 @@
 			"col": 2,
 			"dir": "down",
 			"def": "engage in",
-			"zh": "a. 人工製成的, 成功的, 創造的"
+			"zh": "vt. 製造, 安排, 創造, 構成, 使得, 產生, 造成, 整理, 佈置, 引起, 到達, 進行（make的過去式和過去分詞）"
 		},
 		{
 			"word": "DAM",
@@ -31,7 +31,7 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "roused to anger; - Mark Twain",
+			"def": "roused to anger",
 			"zh": "a. 瘋狂的, 發瘋的, 生氣的, 愚蠢的, 狂歡的"
 		}
 	],

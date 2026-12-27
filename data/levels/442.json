@@ -7,7 +7,7 @@
 			"row": 2,
 			"col": 0,
 			"dir": "across",
-			"def": "a workplace that serves as a telecommunications facility where lines from telephones can be connected together to permit communication",
+			"def": "serving as an essential component",
 			"zh": "a. 中央的, 重要的"
 		},
 		{
@@ -15,15 +15,15 @@
 			"row": 1,
 			"col": 5,
 			"dir": "down",
-			"def": "the work of providing treatment for or attending to someone or something",
-			"zh": "n. 小心, 照料, 憂慮"
+			"def": "feel concern or interest",
+			"zh": "vi. 關心, 介意"
 		},
 		{
 			"word": "REAL",
 			"row": 4,
 			"col": 4,
 			"dir": "across",
-			"def": "any rational or irrational number",
+			"def": "being or occurring in fact or actuality; having verified existence; not illusory",
 			"zh": "a. 真的, 真實的, 實際的, 實在的, 不動(產)的, 實數的"
 		},
 		{
@@ -31,15 +31,15 @@
 			"row": 0,
 			"col": 1,
 			"dir": "down",
-			"def": "a unit of surface area equal to 100 square meters",
-			"zh": "be的現在時複數或第二人稱單數"
+			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+			"zh": "v. 是, 表示, 在（be的變化形）"
 		},
 		{
 			"word": "LET",
 			"row": 0,
 			"col": 3,
 			"dir": "down",
-			"def": "a brutal terrorist group active in Kashmir; fights against India with the goal of restoring Islamic rule of India",
+			"def": "make it possible through a specific action or lack of action for something to happen",
 			"zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
 		},
 		{
@@ -47,8 +47,8 @@
 			"row": 2,
 			"col": 0,
 			"dir": "down",
-			"def": "airtight sealed metal container for food or drink or paint etc.",
-			"zh": "vt. 裝罐"
+			"def": "be able to; have the permission to",
+			"zh": "aux. 能, 會, 可以；n. 罐頭"
 		}
 	],
 	"bonus": [

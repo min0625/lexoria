@@ -8,23 +8,23 @@
 			"col": 1,
 			"dir": "across",
 			"def": "become different in some particular way, without permanently losing one's or its former characteristics or essence",
-			"zh": "[計] 改變"
+			"zh": "vt. 改變, 使多樣化（vary的現在分詞）"
 		},
 		{
 			"word": "RING",
 			"row": 2,
 			"col": 3,
 			"dir": "down",
-			"def": "a characteristic sound",
-			"zh": "n. 環, 環形物, 拳擊場, 戒指, 角逐, 小集團, 鈴聲, 鐘聲, 聲調"
+			"def": "sound loudly and sonorously",
+			"zh": "vt. 包圍, 套住, 按鈴, 敲鐘"
 		},
 		{
 			"word": "GAIN",
 			"row": 4,
 			"col": 0,
 			"dir": "across",
-			"def": "a quantity that is added",
-			"zh": "n. 增益, 獲得, 利潤, 收穫, 增加"
+			"def": "obtain",
+			"zh": "vt. 得到, 增進, 賺到"
 		},
 		{
 			"word": "RAN",
@@ -32,7 +32,7 @@
 			"col": 6,
 			"dir": "down",
 			"def": "move fast by using one's feet, with one foot off the ground at any given time",
-			"zh": "run的過去式"
+			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延（run的過去式）"
 		},
 		{
 			"word": "AIR",
@@ -47,7 +47,7 @@
 			"row": 4,
 			"col": 0,
 			"dir": "down",
-			"def": "someone who practices homosexuality; having a sexual attraction to persons of the same sex",
+			"def": "bright and pleasant; promoting a feeling of cheer",
 			"zh": "a. 歡快的, 豔麗的, 快樂的, 放蕩的"
 		},
 		{
