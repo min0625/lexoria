@@ -1,31 +1,31 @@
 {
-	"id": 79,
-	"letters": ["O", "T", "U", "R"],
-	"words": [
-		{
-			"word": "TOUR",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "a journey or route all the way around a particular place or area",
-			"zh": "n. 旅遊, 觀光旅行, 任期"
-		},
-		{
-			"word": "ROT",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "break down",
-			"zh": "vi. 腐爛, 爛, 墮落, 憔悴"
-		},
-		{
-			"word": "OUT",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "away from home",
-			"zh": "adv. 在外, 熄滅, 出現"
-		}
-	],
-	"bonus": ["ORT", "OUR", "RUT", "TOR", "ROUT"]
+  "id": 79,
+  "letters": ["O", "T", "U", "R"],
+  "words": [
+    {
+      "word": "TOUR",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "a journey or route all the way around a particular place or area",
+      "zh": "n. 旅遊, 觀光旅行, 任期"
+    },
+    {
+      "word": "ROT",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "break down",
+      "zh": "vi. 腐爛, 爛, 墮落, 憔悴"
+    },
+    {
+      "word": "OUT",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "away from home",
+      "zh": "adv. 在外, 熄滅, 出現"
+    }
+  ],
+  "bonus": ["ORT", "OUR", "RUT", "TOR", "ROUT"]
 }

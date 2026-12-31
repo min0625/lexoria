@@ -1,83 +1,83 @@
 {
-	"id": 421,
-	"letters": ["L", "C", "N", "E", "E", "C", "I"],
-	"words": [
-		{
-			"word": "LICENCE",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "a legal document giving official permission to do something",
-			"zh": "n. 執照, 許可證, 特許"
-		},
-		{
-			"word": "NIECE",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "a daughter of your brother or sister",
-			"zh": "n. 侄女, 甥女"
-		},
-		{
-			"word": "NICE",
-			"row": 3,
-			"col": 4,
-			"dir": "down",
-			"def": "pleasant or pleasing or agreeable in nature or appearance",
-			"zh": "a. 美好的, 和藹的, 正派的, 做得好的, 精密的, 細微的, 挑剔的, 謹慎的"
-		},
-		{
-			"word": "LINE",
-			"row": 0,
-			"col": 6,
-			"dir": "down",
-			"def": "a formation of people or things one beside another",
-			"zh": "n. 列, 線, 繩, 電線, 線路, 路線, 航線, 作業線, 界線, 戰線, 外形, 排, 家系"
-		},
-		{
-			"word": "LIE",
-			"row": 6,
-			"col": 2,
-			"dir": "across",
-			"def": "be located or situated somewhere; occupy a certain position",
-			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
-		},
-		{
-			"word": "LEE",
-			"row": 6,
-			"col": 2,
-			"dir": "down",
-			"def": "the side of something that is sheltered from the wind",
-			"zh": "n. 背風處, 避風處, 下風處, 保護, 庇護"
-		},
-		{
-			"word": "LIN",
-			"row": 1,
-			"col": 1,
-			"dir": "across",
-			"def": "a waterfall, or the pool below it",
-			"zh": "n. 瀑布；瀑布下的水潭"
-		},
-		{
-			"word": "ICE",
-			"row": 8,
-			"col": 0,
-			"dir": "across",
-			"def": "water frozen in the solid state",
-			"zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
-		}
-	],
-	"bonus": [
-		"CEE",
-		"CEL",
-		"EEL",
-		"LEI",
-		"NEE",
-		"NIL",
-		"CEIL",
-		"CINE",
-		"LICE",
-		"LIEN",
-		"CLINE"
-	]
+  "id": 421,
+  "letters": ["L", "C", "N", "E", "E", "C", "I"],
+  "words": [
+    {
+      "word": "LICENCE",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "a legal document giving official permission to do something",
+      "zh": "n. 執照, 許可證, 特許"
+    },
+    {
+      "word": "NIECE",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "a daughter of your brother or sister",
+      "zh": "n. 侄女, 甥女"
+    },
+    {
+      "word": "NICE",
+      "row": 3,
+      "col": 4,
+      "dir": "down",
+      "def": "pleasant or pleasing or agreeable in nature or appearance",
+      "zh": "a. 美好的, 和藹的, 正派的, 做得好的, 精密的, 細微的, 挑剔的, 謹慎的"
+    },
+    {
+      "word": "LINE",
+      "row": 0,
+      "col": 6,
+      "dir": "down",
+      "def": "a formation of people or things one beside another",
+      "zh": "n. 列, 線, 繩, 電線, 線路, 路線, 航線, 作業線, 界線, 戰線, 外形, 排, 家系"
+    },
+    {
+      "word": "LIE",
+      "row": 6,
+      "col": 2,
+      "dir": "across",
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
+    },
+    {
+      "word": "LEE",
+      "row": 6,
+      "col": 2,
+      "dir": "down",
+      "def": "the side of something that is sheltered from the wind",
+      "zh": "n. 背風處, 避風處, 下風處, 保護, 庇護"
+    },
+    {
+      "word": "LIN",
+      "row": 1,
+      "col": 1,
+      "dir": "across",
+      "def": "a waterfall, or the pool below it",
+      "zh": "n. 瀑布；瀑布下的水潭"
+    },
+    {
+      "word": "ICE",
+      "row": 8,
+      "col": 0,
+      "dir": "across",
+      "def": "water frozen in the solid state",
+      "zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
+    }
+  ],
+  "bonus": [
+    "CEE",
+    "CEL",
+    "EEL",
+    "LEI",
+    "NEE",
+    "NIL",
+    "CEIL",
+    "CINE",
+    "LICE",
+    "LIEN",
+    "CLINE"
+  ]
 }

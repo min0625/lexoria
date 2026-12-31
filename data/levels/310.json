@@ -1,89 +1,89 @@
 {
-	"id": 310,
-	"letters": ["E", "I", "T", "B", "H", "R", "R"],
-	"words": [
-		{
-			"word": "REBIRTH",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "after death the soul begins a new cycle of existence in another human body",
-			"zh": "n. 再生, 復活, 新生"
-		},
-		{
-			"word": "BIRTH",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "the time when something begins (especially life)",
-			"zh": "n. 出生, 起源"
-		},
-		{
-			"word": "TIE",
-			"row": 1,
-			"col": 3,
-			"dir": "down",
-			"def": "fasten or secure with a rope, string, or cord",
-			"zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
-		},
-		{
-			"word": "HIT",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "cause to move by striking",
-			"zh": "vt. 打, 打擊, 碰撞, 打中, 襲擊, 偶然碰上"
-		},
-		{
-			"word": "BIT",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "a small piece or quantity of something",
-			"zh": "n. 少量, 馬嚼子, 輔幣"
-		},
-		{
-			"word": "BET",
-			"row": 0,
-			"col": 5,
-			"dir": "across",
-			"def": "maintain with or as if with a bet",
-			"zh": "v. 打賭"
-		}
-	],
-	"bonus": [
-		"BRR",
-		"ERR",
-		"ETH",
-		"HER",
-		"HET",
-		"HIE",
-		"IRE",
-		"REB",
-		"REI",
-		"RET",
-		"RIB",
-		"THE",
-		"BETH",
-		"BIER",
-		"BIRR",
-		"BITE",
-		"BRIE",
-		"BRIT",
-		"HEIR",
-		"HERB",
-		"HIRE",
-		"RITE",
-		"THIR",
-		"TIER",
-		"TIRE",
-		"BERTH",
-		"BITER",
-		"BRIER",
-		"HIRER",
-		"ITHER",
-		"THEIR",
-		"TRIBE",
-		"TRIER"
-	]
+  "id": 310,
+  "letters": ["E", "I", "T", "B", "H", "R", "R"],
+  "words": [
+    {
+      "word": "REBIRTH",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "after death the soul begins a new cycle of existence in another human body",
+      "zh": "n. 再生, 復活, 新生"
+    },
+    {
+      "word": "BIRTH",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "the time when something begins (especially life)",
+      "zh": "n. 出生, 起源"
+    },
+    {
+      "word": "TIE",
+      "row": 1,
+      "col": 3,
+      "dir": "down",
+      "def": "fasten or secure with a rope, string, or cord",
+      "zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
+    },
+    {
+      "word": "HIT",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "cause to move by striking",
+      "zh": "vt. 打, 打擊, 碰撞, 打中, 襲擊, 偶然碰上"
+    },
+    {
+      "word": "BIT",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "a small piece or quantity of something",
+      "zh": "n. 少量, 馬嚼子, 輔幣"
+    },
+    {
+      "word": "BET",
+      "row": 0,
+      "col": 5,
+      "dir": "across",
+      "def": "maintain with or as if with a bet",
+      "zh": "v. 打賭"
+    }
+  ],
+  "bonus": [
+    "BRR",
+    "ERR",
+    "ETH",
+    "HER",
+    "HET",
+    "HIE",
+    "IRE",
+    "REB",
+    "REI",
+    "RET",
+    "RIB",
+    "THE",
+    "BETH",
+    "BIER",
+    "BIRR",
+    "BITE",
+    "BRIE",
+    "BRIT",
+    "HEIR",
+    "HERB",
+    "HIRE",
+    "RITE",
+    "THIR",
+    "TIER",
+    "TIRE",
+    "BERTH",
+    "BITER",
+    "BRIER",
+    "HIRER",
+    "ITHER",
+    "THEIR",
+    "TRIBE",
+    "TRIER"
+  ]
 }

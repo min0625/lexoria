@@ -1,102 +1,102 @@
 {
-	"id": 415,
-	"letters": ["S", "S", "U", "E", "S", "O", "P"],
-	"words": [
-		{
-			"word": "SPOUSES",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "a person's partner in marriage",
-			"zh": "n. 配偶（spouse的複數）"
-		},
-		{
-			"word": "SPOUSE",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "a person's partner in marriage",
-			"zh": "n. 配偶"
-		},
-		{
-			"word": "SOUP",
-			"row": 2,
-			"col": 3,
-			"dir": "across",
-			"def": "liquid food especially of meat or fish or vegetable stock often containing pieces of solid food",
-			"zh": "n. 湯, 馬力"
-		},
-		{
-			"word": "POSE",
-			"row": 3,
-			"col": 2,
-			"dir": "down",
-			"def": "assume a posture as for artistic purposes",
-			"zh": "vi. 擺姿勢, 裝模作樣, 假裝"
-		},
-		{
-			"word": "USE",
-			"row": 0,
-			"col": 3,
-			"dir": "across",
-			"def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
-			"zh": "vt. 使用, 利用, 運用, 耗費"
-		},
-		{
-			"word": "SUE",
-			"row": 6,
-			"col": 0,
-			"dir": "across",
-			"def": "institute legal proceedings against; file a suit against",
-			"zh": "vt. 控告, 起訴, 請求"
-		},
-		{
-			"word": "UPS",
-			"row": 2,
-			"col": 0,
-			"dir": "down",
-			"def": "raise",
-			"zh": "vt. 提高, 增加（up的第三人稱單數）"
-		}
-	],
-	"bonus": [
-		"ESS",
-		"OES",
-		"OPE",
-		"OPS",
-		"OSE",
-		"PES",
-		"PUS",
-		"SOP",
-		"SOS",
-		"SOU",
-		"SUP",
-		"UPO",
-		"EPOS",
-		"OPES",
-		"OPUS",
-		"OSES",
-		"PESO",
-		"PUSS",
-		"SOPS",
-		"SOUS",
-		"SPUE",
-		"SUES",
-		"SUPE",
-		"SUPS",
-		"SUSS",
-		"USES",
-		"PESOS",
-		"POSES",
-		"POSSE",
-		"PUSES",
-		"SOUPS",
-		"SOUSE",
-		"SPUES",
-		"SUPES",
-		"OPUSES",
-		"POSSES",
-		"PUSSES",
-		"SOUSES"
-	]
+  "id": 415,
+  "letters": ["S", "S", "U", "E", "S", "O", "P"],
+  "words": [
+    {
+      "word": "SPOUSES",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "a person's partner in marriage",
+      "zh": "n. 配偶（spouse的複數）"
+    },
+    {
+      "word": "SPOUSE",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "a person's partner in marriage",
+      "zh": "n. 配偶"
+    },
+    {
+      "word": "SOUP",
+      "row": 2,
+      "col": 3,
+      "dir": "across",
+      "def": "liquid food especially of meat or fish or vegetable stock often containing pieces of solid food",
+      "zh": "n. 湯, 馬力"
+    },
+    {
+      "word": "POSE",
+      "row": 3,
+      "col": 2,
+      "dir": "down",
+      "def": "assume a posture as for artistic purposes",
+      "zh": "vi. 擺姿勢, 裝模作樣, 假裝"
+    },
+    {
+      "word": "USE",
+      "row": 0,
+      "col": 3,
+      "dir": "across",
+      "def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+      "zh": "vt. 使用, 利用, 運用, 耗費"
+    },
+    {
+      "word": "SUE",
+      "row": 6,
+      "col": 0,
+      "dir": "across",
+      "def": "institute legal proceedings against; file a suit against",
+      "zh": "vt. 控告, 起訴, 請求"
+    },
+    {
+      "word": "UPS",
+      "row": 2,
+      "col": 0,
+      "dir": "down",
+      "def": "raise",
+      "zh": "vt. 提高, 增加（up的第三人稱單數）"
+    }
+  ],
+  "bonus": [
+    "ESS",
+    "OES",
+    "OPE",
+    "OPS",
+    "OSE",
+    "PES",
+    "PUS",
+    "SOP",
+    "SOS",
+    "SOU",
+    "SUP",
+    "UPO",
+    "EPOS",
+    "OPES",
+    "OPUS",
+    "OSES",
+    "PESO",
+    "PUSS",
+    "SOPS",
+    "SOUS",
+    "SPUE",
+    "SUES",
+    "SUPE",
+    "SUPS",
+    "SUSS",
+    "USES",
+    "PESOS",
+    "POSES",
+    "POSSE",
+    "PUSES",
+    "SOUPS",
+    "SOUSE",
+    "SPUES",
+    "SUPES",
+    "OPUSES",
+    "POSSES",
+    "PUSSES",
+    "SOUSES"
+  ]
 }

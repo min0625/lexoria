@@ -1,63 +1,63 @@
 {
-	"id": 482,
-	"letters": ["T", "I", "S", "W", "A"],
-	"words": [
-		{
-			"word": "WAIST",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "the narrowing of the body between the ribs and hips",
-			"zh": "n. 腰部, 腰"
-		},
-		{
-			"word": "WAIT",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "stay in one place and anticipate or expect something",
-			"zh": "vt. 等候, 期待, 延緩, 伺候, 推遲"
-		},
-		{
-			"word": "WAS",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的過去式）"
-		},
-		{
-			"word": "ITS",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "of or belonging to it",
-			"zh": "pron. 它的"
-		}
-	],
-	"bonus": [
-		"AIS",
-		"AIT",
-		"SAT",
-		"SAW",
-		"SIT",
-		"TAS",
-		"TAW",
-		"TIS",
-		"TWA",
-		"WAT",
-		"WIS",
-		"WIT",
-		"AITS",
-		"SATI",
-		"STAW",
-		"SWAT",
-		"TAWS",
-		"TWAS",
-		"WAST",
-		"WATS",
-		"WIST",
-		"WITS",
-		"WAITS"
-	]
+  "id": 482,
+  "letters": ["T", "I", "S", "W", "A"],
+  "words": [
+    {
+      "word": "WAIST",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "the narrowing of the body between the ribs and hips",
+      "zh": "n. 腰部, 腰"
+    },
+    {
+      "word": "WAIT",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "stay in one place and anticipate or expect something",
+      "zh": "vt. 等候, 期待, 延緩, 伺候, 推遲"
+    },
+    {
+      "word": "WAS",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的過去式）"
+    },
+    {
+      "word": "ITS",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "of or belonging to it",
+      "zh": "pron. 它的"
+    }
+  ],
+  "bonus": [
+    "AIS",
+    "AIT",
+    "SAT",
+    "SAW",
+    "SIT",
+    "TAS",
+    "TAW",
+    "TIS",
+    "TWA",
+    "WAT",
+    "WIS",
+    "WIT",
+    "AITS",
+    "SATI",
+    "STAW",
+    "SWAT",
+    "TAWS",
+    "TWAS",
+    "WAST",
+    "WATS",
+    "WIST",
+    "WITS",
+    "WAITS"
+  ]
 }

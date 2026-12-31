@@ -1,60 +1,60 @@
 {
-	"id": 190,
-	"letters": ["N", "B", "E", "G", "I"],
-	"words": [
-		{
-			"word": "BEING",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的現在分詞）"
-		},
-		{
-			"word": "BEGIN",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "take the first step or steps in carrying out an action",
-			"zh": "v. 開始"
-		},
-		{
-			"word": "GEN",
-			"row": 3,
-			"col": 4,
-			"dir": "down",
-			"def": "informal term for information",
-			"zh": "n. 訊息, 真相, 情報"
-		},
-		{
-			"word": "BIG",
-			"row": 3,
-			"col": 0,
-			"dir": "down",
-			"def": "above average in size or number or quantity or magnitude or extent",
-			"zh": "a. 大的, 重要的"
-		},
-		{
-			"word": "BEN",
-			"row": 1,
-			"col": 1,
-			"dir": "across",
-			"def": "a mountain or tall hill",
-			"zh": "n. 山峰（蘇格蘭用語）"
-		}
-	],
-	"bonus": [
-		"BEG",
-		"BIN",
-		"ENG",
-		"GIB",
-		"GIE",
-		"GIN",
-		"NEB",
-		"NIB",
-		"BINE",
-		"GIBE",
-		"GIEN",
-		"BINGE"
-	]
+  "id": 190,
+  "letters": ["N", "B", "E", "G", "I"],
+  "words": [
+    {
+      "word": "BEING",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的現在分詞）"
+    },
+    {
+      "word": "BEGIN",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "take the first step or steps in carrying out an action",
+      "zh": "v. 開始"
+    },
+    {
+      "word": "GEN",
+      "row": 3,
+      "col": 4,
+      "dir": "down",
+      "def": "informal term for information",
+      "zh": "n. 訊息, 真相, 情報"
+    },
+    {
+      "word": "BIG",
+      "row": 3,
+      "col": 0,
+      "dir": "down",
+      "def": "above average in size or number or quantity or magnitude or extent",
+      "zh": "a. 大的, 重要的"
+    },
+    {
+      "word": "BEN",
+      "row": 1,
+      "col": 1,
+      "dir": "across",
+      "def": "a mountain or tall hill",
+      "zh": "n. 山峰（蘇格蘭用語）"
+    }
+  ],
+  "bonus": [
+    "BEG",
+    "BIN",
+    "ENG",
+    "GIB",
+    "GIE",
+    "GIN",
+    "NEB",
+    "NIB",
+    "BINE",
+    "GIBE",
+    "GIEN",
+    "BINGE"
+  ]
 }

@@ -1,64 +1,64 @@
 {
-	"id": 157,
-	"letters": ["C", "S", "R", "A", "P"],
-	"words": [
-		{
-			"word": "SCRAP",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "a small fragment of something broken off from the whole",
-			"zh": "n. 碎片, 殘餘物, 些微, 片斷, 鐵屑, 吵架"
-		},
-		{
-			"word": "CAP",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "a tight-fitting headdress",
-			"zh": "n. 蓋子, 帽子"
-		},
-		{
-			"word": "CAR",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
-			"zh": "n. 汽車, 客車"
-		},
-		{
-			"word": "ARC",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "a continuous portion of a circle; something curved in shape",
-			"zh": "n. 弧, 弧形, 弓形, 弧光"
-		}
-	],
-	"bonus": [
-		"ARS",
-		"ASP",
-		"PAC",
-		"PAR",
-		"PAS",
-		"RAP",
-		"RAS",
-		"SAC",
-		"SAP",
-		"SPA",
-		"ARCS",
-		"CAPS",
-		"CARP",
-		"CARS",
-		"CRAP",
-		"PACS",
-		"PARS",
-		"RAPS",
-		"RASP",
-		"SCAR",
-		"SPAR",
-		"CARPS",
-		"CRAPS",
-		"SCARP"
-	]
+  "id": 157,
+  "letters": ["C", "S", "R", "A", "P"],
+  "words": [
+    {
+      "word": "SCRAP",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "a small fragment of something broken off from the whole",
+      "zh": "n. 碎片, 殘餘物, 些微, 片斷, 鐵屑, 吵架"
+    },
+    {
+      "word": "CAP",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "a tight-fitting headdress",
+      "zh": "n. 蓋子, 帽子"
+    },
+    {
+      "word": "CAR",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
+      "zh": "n. 汽車, 客車"
+    },
+    {
+      "word": "ARC",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "a continuous portion of a circle; something curved in shape",
+      "zh": "n. 弧, 弧形, 弓形, 弧光"
+    }
+  ],
+  "bonus": [
+    "ARS",
+    "ASP",
+    "PAC",
+    "PAR",
+    "PAS",
+    "RAP",
+    "RAS",
+    "SAC",
+    "SAP",
+    "SPA",
+    "ARCS",
+    "CAPS",
+    "CARP",
+    "CARS",
+    "CRAP",
+    "PACS",
+    "PARS",
+    "RAPS",
+    "RASP",
+    "SCAR",
+    "SPAR",
+    "CARPS",
+    "CRAPS",
+    "SCARP"
+  ]
 }

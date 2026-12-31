@@ -1,60 +1,60 @@
 {
-	"id": 281,
-	"letters": ["U", "A", "L", "A", "N", "N"],
-	"words": [
-		{
-			"word": "ANNUAL",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "completing its life cycle within a year",
-			"zh": "a. 每年的, 一年一次的, 全年的, 一年生的"
-		},
-		{
-			"word": "LUNA",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "(Roman mythology) the goddess of the Moon; counterpart of Greek Selene",
-			"zh": "n. 盧娜(月神), 月"
-		},
-		{
-			"word": "ANNA",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "a former copper coin of Pakistan and India",
-			"zh": "n. 安那（印度、巴基斯坦的舊輔幣）"
-		},
-		{
-			"word": "NUN",
-			"row": 3,
-			"col": 1,
-			"dir": "down",
-			"def": "a woman religious",
-			"zh": "n. 修女, 尼姑"
-		},
-		{
-			"word": "ANA",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "a collection of anecdotes about a person or place",
-			"zh": "n. 言論集, 語錄, 軼事"
-		}
-	],
-	"bonus": [
-		"AAL",
-		"ALA",
-		"NAN",
-		"ALAN",
-		"ANAL",
-		"NAAN",
-		"NANA",
-		"ULAN",
-		"ULNA",
-		"ANNAL",
-		"ANNUL",
-		"LAUAN"
-	]
+  "id": 281,
+  "letters": ["U", "A", "L", "A", "N", "N"],
+  "words": [
+    {
+      "word": "ANNUAL",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "completing its life cycle within a year",
+      "zh": "a. 每年的, 一年一次的, 全年的, 一年生的"
+    },
+    {
+      "word": "LUNA",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "(Roman mythology) the goddess of the Moon; counterpart of Greek Selene",
+      "zh": "n. 盧娜(月神), 月"
+    },
+    {
+      "word": "ANNA",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "a former copper coin of Pakistan and India",
+      "zh": "n. 安那（印度、巴基斯坦的舊輔幣）"
+    },
+    {
+      "word": "NUN",
+      "row": 3,
+      "col": 1,
+      "dir": "down",
+      "def": "a woman religious",
+      "zh": "n. 修女, 尼姑"
+    },
+    {
+      "word": "ANA",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "a collection of anecdotes about a person or place",
+      "zh": "n. 言論集, 語錄, 軼事"
+    }
+  ],
+  "bonus": [
+    "AAL",
+    "ALA",
+    "NAN",
+    "ALAN",
+    "ANAL",
+    "NAAN",
+    "NANA",
+    "ULAN",
+    "ULNA",
+    "ANNAL",
+    "ANNUL",
+    "LAUAN"
+  ]
 }

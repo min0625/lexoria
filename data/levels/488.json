@@ -1,67 +1,67 @@
 {
-	"id": 488,
-	"letters": ["N", "I", "W", "D", "W", "O"],
-	"words": [
-		{
-			"word": "WINDOW",
-			"row": 1,
-			"col": 2,
-			"dir": "across",
-			"def": "a framework of wood or metal that contains a glass windowpane and is built into a wall or roof to admit light or air",
-			"zh": "n. 窗戶, 窗子, 視窗"
-		},
-		{
-			"word": "DOWN",
-			"row": 0,
-			"col": 6,
-			"dir": "down",
-			"def": "spatially or metaphorically from a higher to a lower level or position",
-			"zh": "adv. 下, 下去, 降下"
-		},
-		{
-			"word": "NOW",
-			"row": 1,
-			"col": 4,
-			"dir": "down",
-			"def": "at the present moment",
-			"zh": "adv. 現在, 剛才, 目前"
-		},
-		{
-			"word": "WIN",
-			"row": 3,
-			"col": 4,
-			"dir": "across",
-			"def": "be the winner in a contest or competition; be victorious",
-			"zh": "vt. 贏得, 打勝, 成功"
-		},
-		{
-			"word": "WON",
-			"row": 1,
-			"col": 2,
-			"dir": "down",
-			"def": "be the winner in a contest or competition; be victorious",
-			"zh": "vt. 贏得, 打勝, 成功（win的過去式和過去分詞）"
-		},
-		{
-			"word": "OWN",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "belonging to or on behalf of a specified person (especially yourself); preceded by a possessive",
-			"zh": "a. 自己的, 嫡親的, 同胞的"
-		}
-	],
-	"bonus": [
-		"DIN",
-		"DON",
-		"DOW",
-		"ION",
-		"NOD",
-		"WOW",
-		"NODI",
-		"WIND",
-		"WINO",
-		"INDOW",
-		"WIDOW"
-	]
+  "id": 488,
+  "letters": ["N", "I", "W", "D", "W", "O"],
+  "words": [
+    {
+      "word": "WINDOW",
+      "row": 1,
+      "col": 2,
+      "dir": "across",
+      "def": "a framework of wood or metal that contains a glass windowpane and is built into a wall or roof to admit light or air",
+      "zh": "n. 窗戶, 窗子, 視窗"
+    },
+    {
+      "word": "DOWN",
+      "row": 0,
+      "col": 6,
+      "dir": "down",
+      "def": "spatially or metaphorically from a higher to a lower level or position",
+      "zh": "adv. 下, 下去, 降下"
+    },
+    {
+      "word": "NOW",
+      "row": 1,
+      "col": 4,
+      "dir": "down",
+      "def": "at the present moment",
+      "zh": "adv. 現在, 剛才, 目前"
+    },
+    {
+      "word": "WIN",
+      "row": 3,
+      "col": 4,
+      "dir": "across",
+      "def": "be the winner in a contest or competition; be victorious",
+      "zh": "vt. 贏得, 打勝, 成功"
+    },
+    {
+      "word": "WON",
+      "row": 1,
+      "col": 2,
+      "dir": "down",
+      "def": "be the winner in a contest or competition; be victorious",
+      "zh": "vt. 贏得, 打勝, 成功（win的過去式和過去分詞）"
+    },
+    {
+      "word": "OWN",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "belonging to or on behalf of a specified person (especially yourself); preceded by a possessive",
+      "zh": "a. 自己的, 嫡親的, 同胞的"
+    }
+  ],
+  "bonus": [
+    "DIN",
+    "DON",
+    "DOW",
+    "ION",
+    "NOD",
+    "WOW",
+    "NODI",
+    "WIND",
+    "WINO",
+    "INDOW",
+    "WIDOW"
+  ]
 }

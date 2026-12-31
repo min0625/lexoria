@@ -1,78 +1,78 @@
 {
-	"id": 243,
-	"letters": ["I", "R", "S", "K", "N", "H"],
-	"words": [
-		{
-			"word": "SHRINK",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "wither, as with a loss of moisture",
-			"zh": "vi. 收縮, 退縮, 萎縮, 縮小, 迴避"
-		},
-		{
-			"word": "SKIN",
-			"row": 1,
-			"col": 5,
-			"dir": "down",
-			"def": "a natural protective body covering and site of the sense of touch",
-			"zh": "n. 皮膚, 皮"
-		},
-		{
-			"word": "RISK",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "expose to a chance of loss or damage",
-			"zh": "vt. 冒...的危險, 冒險幹"
-		},
-		{
-			"word": "SIN",
-			"row": 4,
-			"col": 3,
-			"dir": "across",
-			"def": "estrangement from god",
-			"zh": "n. 罪, 犯罪, 過失, 失禮"
-		},
-		{
-			"word": "SIR",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "term of address for a man",
-			"zh": "n. 先生, 閣下"
-		}
-	],
-	"bonus": [
-		"HIN",
-		"HIS",
-		"INK",
-		"INS",
-		"IRK",
-		"KHI",
-		"KIN",
-		"KIR",
-		"RIN",
-		"SKI",
-		"SRI",
-		"HINS",
-		"HISN",
-		"INKS",
-		"IRKS",
-		"KHIS",
-		"KINS",
-		"KIRN",
-		"KIRS",
-		"KRIS",
-		"RINK",
-		"RINS",
-		"SHIN",
-		"SHRI",
-		"SINH",
-		"SINK",
-		"KIRNS",
-		"KNISH",
-		"RINKS",
-		"SHIRK"
-	]
+  "id": 243,
+  "letters": ["I", "R", "S", "K", "N", "H"],
+  "words": [
+    {
+      "word": "SHRINK",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "wither, as with a loss of moisture",
+      "zh": "vi. 收縮, 退縮, 萎縮, 縮小, 迴避"
+    },
+    {
+      "word": "SKIN",
+      "row": 1,
+      "col": 5,
+      "dir": "down",
+      "def": "a natural protective body covering and site of the sense of touch",
+      "zh": "n. 皮膚, 皮"
+    },
+    {
+      "word": "RISK",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "expose to a chance of loss or damage",
+      "zh": "vt. 冒...的危險, 冒險幹"
+    },
+    {
+      "word": "SIN",
+      "row": 4,
+      "col": 3,
+      "dir": "across",
+      "def": "estrangement from god",
+      "zh": "n. 罪, 犯罪, 過失, 失禮"
+    },
+    {
+      "word": "SIR",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "term of address for a man",
+      "zh": "n. 先生, 閣下"
+    }
+  ],
+  "bonus": [
+    "HIN",
+    "HIS",
+    "INK",
+    "INS",
+    "IRK",
+    "KHI",
+    "KIN",
+    "KIR",
+    "RIN",
+    "SKI",
+    "SRI",
+    "HINS",
+    "HISN",
+    "INKS",
+    "IRKS",
+    "KHIS",
+    "KINS",
+    "KIRN",
+    "KIRS",
+    "KRIS",
+    "RINK",
+    "RINS",
+    "SHIN",
+    "SHRI",
+    "SINH",
+    "SINK",
+    "KIRNS",
+    "KNISH",
+    "RINKS",
+    "SHIRK"
+  ]
 }

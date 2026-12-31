@@ -1,39 +1,39 @@
 {
-	"id": 84,
-	"letters": ["E", "W", "R", "A"],
-	"words": [
-		{
-			"word": "WEAR",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "be dressed in",
-			"zh": "vt. 穿著, 戴, 留(須、發等), 呈現, 磨損, 磨成, 耗損, 使疲乏, 消磨"
-		},
-		{
-			"word": "ARE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "ERA",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "a period marked by distinctive character or reckoned from a fixed point or event",
-			"zh": "n. 時代, 紀元, 時期"
-		},
-		{
-			"word": "WAR",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "the waging of armed conflict against an enemy",
-			"zh": "n. 戰爭, 戰爭狀態, 戰術, 軍事, 衝突, 鬥爭, 競爭"
-		}
-	],
-	"bonus": ["AWE", "EAR", "RAW", "WAE", "WARE"]
+  "id": 84,
+  "letters": ["E", "W", "R", "A"],
+  "words": [
+    {
+      "word": "WEAR",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "be dressed in",
+      "zh": "vt. 穿著, 戴, 留(須、發等), 呈現, 磨損, 磨成, 耗損, 使疲乏, 消磨"
+    },
+    {
+      "word": "ARE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "ERA",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "a period marked by distinctive character or reckoned from a fixed point or event",
+      "zh": "n. 時代, 紀元, 時期"
+    },
+    {
+      "word": "WAR",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "the waging of armed conflict against an enemy",
+      "zh": "n. 戰爭, 戰爭狀態, 戰術, 軍事, 衝突, 鬥爭, 競爭"
+    }
+  ],
+  "bonus": ["AWE", "EAR", "RAW", "WAE", "WARE"]
 }

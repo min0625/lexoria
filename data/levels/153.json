@@ -1,69 +1,69 @@
 {
-	"id": 153,
-	"letters": ["S", "R", "E", "A", "F"],
-	"words": [
-		{
-			"word": "FEARS",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "an emotion experienced in anticipation of some specific pain or danger (usually accompanied by a desire to flee or fight)",
-			"zh": "n. 恐怖, 害怕, 擔心（fear的複數）"
-		},
-		{
-			"word": "SAFE",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "free from danger or the risk of harm",
-			"zh": "a. 安全的, 可靠的, 平安的, 穩健的, 有把握的"
-		},
-		{
-			"word": "ARE",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "FAR",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "to a considerable degree; very much",
-			"zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
-		}
-	],
-	"bonus": [
-		"ARF",
-		"ARS",
-		"EAR",
-		"EFS",
-		"ERA",
-		"ERS",
-		"FAS",
-		"FER",
-		"RAS",
-		"REF",
-		"RES",
-		"SAE",
-		"SEA",
-		"SER",
-		"ARES",
-		"ARFS",
-		"ARSE",
-		"EARS",
-		"ERAS",
-		"FARE",
-		"FEAR",
-		"FRAE",
-		"RASE",
-		"REFS",
-		"SEAR",
-		"SERA",
-		"SERF",
-		"FARES",
-		"SAFER"
-	]
+  "id": 153,
+  "letters": ["S", "R", "E", "A", "F"],
+  "words": [
+    {
+      "word": "FEARS",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "an emotion experienced in anticipation of some specific pain or danger (usually accompanied by a desire to flee or fight)",
+      "zh": "n. 恐怖, 害怕, 擔心（fear的複數）"
+    },
+    {
+      "word": "SAFE",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "free from danger or the risk of harm",
+      "zh": "a. 安全的, 可靠的, 平安的, 穩健的, 有把握的"
+    },
+    {
+      "word": "ARE",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "FAR",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "to a considerable degree; very much",
+      "zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
+    }
+  ],
+  "bonus": [
+    "ARF",
+    "ARS",
+    "EAR",
+    "EFS",
+    "ERA",
+    "ERS",
+    "FAS",
+    "FER",
+    "RAS",
+    "REF",
+    "RES",
+    "SAE",
+    "SEA",
+    "SER",
+    "ARES",
+    "ARFS",
+    "ARSE",
+    "EARS",
+    "ERAS",
+    "FARE",
+    "FEAR",
+    "FRAE",
+    "RASE",
+    "REFS",
+    "SEAR",
+    "SERA",
+    "SERF",
+    "FARES",
+    "SAFER"
+  ]
 }

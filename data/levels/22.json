@@ -1,31 +1,31 @@
 {
-	"id": 22,
-	"letters": ["T", "S", "O", "H"],
-	"words": [
-		{
-			"word": "SHOT",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "hit with a missile from a weapon",
-			"zh": "vt. 射擊, 射中, 損毀, 拍攝, 噴出, 投射, 揮出, 飛速行進, 揮霍, 給...注射（shoot的過去式和過去分詞）"
-		},
-		{
-			"word": "HOST",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "a person who invites guests to a social event (such as a party in his or her own home) and who is responsible for them while they are there",
-			"zh": "n. 主人, 旅館老闆, 節目主持人"
-		},
-		{
-			"word": "HOT",
-			"row": 1,
-			"col": 2,
-			"dir": "down",
-			"def": "used of physical heat; having a high or higher than desirable temperature or giving off heat or feeling or causing a sensation of heat or burning",
-			"zh": "a. 熱的, 熱心的, 辣的, 熱情的, 激動的, 猛烈的, 緊迫的"
-		}
-	],
-	"bonus": ["OHS", "SOT", "THO", "HOTS", "SOTH", "TOSH"]
+  "id": 22,
+  "letters": ["T", "S", "O", "H"],
+  "words": [
+    {
+      "word": "SHOT",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "hit with a missile from a weapon",
+      "zh": "vt. 射擊, 射中, 損毀, 拍攝, 噴出, 投射, 揮出, 飛速行進, 揮霍, 給...注射（shoot的過去式和過去分詞）"
+    },
+    {
+      "word": "HOST",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "a person who invites guests to a social event (such as a party in his or her own home) and who is responsible for them while they are there",
+      "zh": "n. 主人, 旅館老闆, 節目主持人"
+    },
+    {
+      "word": "HOT",
+      "row": 1,
+      "col": 2,
+      "dir": "down",
+      "def": "used of physical heat; having a high or higher than desirable temperature or giving off heat or feeling or causing a sensation of heat or burning",
+      "zh": "a. 熱的, 熱心的, 辣的, 熱情的, 激動的, 猛烈的, 緊迫的"
+    }
+  ],
+  "bonus": ["OHS", "SOT", "THO", "HOTS", "SOTH", "TOSH"]
 }

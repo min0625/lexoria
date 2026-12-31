@@ -1,268 +1,268 @@
 {
-	"abs": {
-		"zh": "n. 腹肌"
-	},
-	"alt": {
-		"zh": "n. 高度, 海拔（altitude的縮寫）"
-	},
-	"anna": {
-		"zh": "n. 安那（印度、巴基斯坦的舊輔幣）"
-	},
-	"arc": {
-		"def": "a continuous portion of a circle; something curved in shape"
-	},
-	"bear": {
-		"def": "put up with something or somebody unpleasant"
-	},
-	"ben": {
-		"zh": "n. 山峰（蘇格蘭用語）"
-	},
-	"bot": {
-		"def": "a computer program that carries out tasks automatically",
-		"zh": "n. 機器人程式；馬蠅的幼蟲"
-	},
-	"break": {
-		"def": "destroy the integrity of; usually by force; cause to separate into pieces or fragments"
-	},
-	"but": {
-		"def": "used to introduce something that contrasts with what has just been said",
-		"zh": "conj. 但是, 然而"
-	},
-	"butt": {
-		"def": "the small unused part of something (especially the end of a cigarette that is left after smoking)"
-	},
-	"bye": {
-		"def": "a farewell remark"
-	},
-	"call": {
-		"def": "utter in a loud voice or announce; get or try to get into communication with (someone) by telephone"
-	},
-	"can": {
-		"def": "be able to; have the permission to",
-		"zh": "aux. 能, 會, 可以；n. 罐頭"
-	},
-	"canal": {
-		"def": "long and narrow strip of water made for boats or for irrigation"
-	},
-	"capita": {
-		"def": "heads (used in `per capita', meaning for each person)",
-		"zh": "n. 頭（caput的複數）；per capita 每人"
-	},
-	"chi": {
-		"def": "the 22nd letter of the Greek alphabet"
-	},
-	"chile": {
-		"zh": "n. 辣椒（同chili）"
-	},
-	"club": {
-		"def": "a formal association of people with similar interests"
-	},
-	"clubs": {
-		"def": "a formal association of people with similar interests"
-	},
-	"con": {
-		"zh": "vt. 欺騙, 詐騙"
-	},
-	"cried": {
-		"def": "shed tears because of sadness, rage, or pain"
-	},
-	"cry": {
-		"def": "shed tears because of sadness, rage, or pain"
-	},
-	"cubs": {
-		"def": "the young of certain carnivorous mammals such as the bear or wolf or lion"
-	},
-	"deal": {
-		"def": "take action with respect to (someone or something)"
-	},
-	"dealt": {
-		"def": "take action with respect to (someone or something)"
-	},
-	"dive": {
-		"def": "a headlong plunge into water"
-	},
-	"doc": {
-		"zh": "n. 醫生（doctor的口語）"
-	},
-	"file": {
-		"def": "a set of related records (either written or electronic) kept together",
-		"zh": "n. 檔案, 資料夾, 卷宗；銼刀"
-	},
-	"fleet": {
-		"def": "group of warships or vehicles operating together under the same ownership or command",
-		"zh": "n. 艦隊, 船隊, 車隊"
-	},
-	"fries": {
-		"def": "strips of potato fried in deep fat",
-		"zh": "n. 炸薯條"
-	},
-	"gal": {
-		"def": "an informal term for a girl or young woman",
-		"zh": "n. 女孩（girl的口語）"
-	},
-	"gee": {
-		"def": "used to express surprise or enthusiasm",
-		"zh": "int. 哇, 哎呀"
-	},
-	"genome": {
-		"zh": "n. 基因組"
-	},
-	"harper": {
-		"zh": "n. 豎琴手"
-	},
-	"its": {
-		"def": "of or belonging to it"
-	},
-	"jungle": {
-		"def": "an impenetrable equatorial forest"
-	},
-	"lay": {
-		"def": "put into a certain place or abstract location",
-		"zh": "vt. 放置, 鋪設, 產（卵）, 平息"
-	},
-	"lewis": {
-		"def": "a device that grips heavy blocks of stone so that they can be lifted"
-	},
-	"licence": {
-		"def": "a legal document giving official permission to do something"
-	},
-	"lin": {
-		"def": "a waterfall, or the pool below it",
-		"zh": "n. 瀑布；瀑布下的水潭"
-	},
-	"matchup": {
-		"zh": "n. 對決, 比賽, 配對"
-	},
-	"mating": {
-		"def": "the act of pairing a male and female for reproductive purposes",
-		"zh": "n. 交配"
-	},
-	"max": {
-		"def": "the greatest possible amount or degree",
-		"zh": "n. 最大值（maximum的縮寫）"
-	},
-	"may": {
-		"def": "used to express possibility or permission",
-		"zh": "aux. 可能, 可以；n. 五月（May）"
-	},
-	"mil": {
-		"def": "a unit of length equal to one thousandth of an inch"
-	},
-	"mis": {
-		"def": "the syllable naming the third (mediant) note of any major scale in solmization",
-		"zh": "n. 全音階的第三音（mi的複數）"
-	},
-	"now": {
-		"def": "at the present moment"
-	},
-	"one": {
-		"def": "the smallest whole number or a numeral representing this number",
-		"zh": "num. 一, 一個"
-	},
-	"ones": {
-		"def": "the smallest whole number or a numeral representing this number",
-		"zh": "n. 一；那些（人或物）（one的複數）"
-	},
-	"pants": {
-		"def": "a garment extending from the waist to the knee or ankle, covering each leg separately",
-		"zh": "n. 褲子, 長褲"
-	},
-	"peacock": {
-		"def": "male peafowl; having a crested head and very large fanlike tail marked with iridescent eyes or spots"
-	},
-	"peter": {
-		"def": "become gradually smaller or weaker and stop (used with `out')",
-		"zh": "vi. 逐漸消失, 逐漸減少"
-	},
-	"pop": {
-		"def": "make a sharp explosive noise"
-	},
-	"popped": {
-		"def": "make a sharp explosive noise"
-	},
-	"pose": {
-		"def": "assume a posture as for artistic purposes"
-	},
-	"pro": {
-		"def": "an athlete who plays for pay",
-		"zh": "n. 職業選手, 專家（professional的口語）"
-	},
-	"rep": {
-		"zh": "n. 代表, 業務代表（representative的口語）"
-	},
-	"res": {
-		"zh": "n. 全音階的第二音（re的複數）"
-	},
-	"sanders": {
-		"zh": "n. 砂光機, 磨砂機（sander的複數）"
-	},
-	"sec": {
-		"zh": "n. 秒（second的口語縮寫）"
-	},
-	"semi": {
-		"zh": "n. 準決賽；半掛式卡車"
-	},
-	"slot": {
-		"def": "a small slit (as for inserting a coin or depositing mail)"
-	},
-	"slots": {
-		"def": "a small slit (as for inserting a coin or depositing mail)"
-	},
-	"soil": {
-		"def": "the part of the earth's surface consisting of humus and disintegrated rock"
-	},
-	"spike": {
-		"def": "a long, thin, sharp-pointed piece of metal or wood"
-	},
-	"spikes": {
-		"def": "a long, thin, sharp-pointed piece of metal or wood"
-	},
-	"stems": {
-		"def": "a slender or elongated structure that supports a plant or fungus or a plant part or plant organ"
-	},
-	"take": {
-		"def": "get into one's hands, take physically"
-	},
-	"takes": {
-		"def": "get into one's hands, take physically"
-	},
-	"tap": {
-		"def": "strike lightly"
-	},
-	"ted": {
-		"def": "spread out newly mown grass to dry"
-	},
-	"theres": {
-		"zh": "n. 那裡（there的複數）"
-	},
-	"thing": {
-		"def": "a separate and self-contained entity"
-	},
-	"things": {
-		"def": "a separate and self-contained entity"
-	},
-	"tie": {
-		"zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
-	},
-	"tied": {
-		"zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手（tie的過去式和過去分詞）"
-	},
-	"ups": {
-		"zh": "vt. 提高, 增加（up的第三人稱單數）"
-	},
-	"van": {
-		"def": "a truck with an enclosed cargo space"
-	},
-	"var": {
-		"zh": "n. 乏（無效功率的單位）"
-	},
-	"weekday": {
-		"zh": "n. 平日（週一至週五）"
-	},
-	"who": {
-		"def": "what or which person or people"
-	},
-	"yay": {
-		"def": "used to express joy or approval"
-	}
+  "abs": {
+    "zh": "n. 腹肌"
+  },
+  "alt": {
+    "zh": "n. 高度, 海拔（altitude的縮寫）"
+  },
+  "anna": {
+    "zh": "n. 安那（印度、巴基斯坦的舊輔幣）"
+  },
+  "arc": {
+    "def": "a continuous portion of a circle; something curved in shape"
+  },
+  "bear": {
+    "def": "put up with something or somebody unpleasant"
+  },
+  "ben": {
+    "zh": "n. 山峰（蘇格蘭用語）"
+  },
+  "bot": {
+    "def": "a computer program that carries out tasks automatically",
+    "zh": "n. 機器人程式；馬蠅的幼蟲"
+  },
+  "break": {
+    "def": "destroy the integrity of; usually by force; cause to separate into pieces or fragments"
+  },
+  "but": {
+    "def": "used to introduce something that contrasts with what has just been said",
+    "zh": "conj. 但是, 然而"
+  },
+  "butt": {
+    "def": "the small unused part of something (especially the end of a cigarette that is left after smoking)"
+  },
+  "bye": {
+    "def": "a farewell remark"
+  },
+  "call": {
+    "def": "utter in a loud voice or announce; get or try to get into communication with (someone) by telephone"
+  },
+  "can": {
+    "def": "be able to; have the permission to",
+    "zh": "aux. 能, 會, 可以；n. 罐頭"
+  },
+  "canal": {
+    "def": "long and narrow strip of water made for boats or for irrigation"
+  },
+  "capita": {
+    "def": "heads (used in `per capita', meaning for each person)",
+    "zh": "n. 頭（caput的複數）；per capita 每人"
+  },
+  "chi": {
+    "def": "the 22nd letter of the Greek alphabet"
+  },
+  "chile": {
+    "zh": "n. 辣椒（同chili）"
+  },
+  "club": {
+    "def": "a formal association of people with similar interests"
+  },
+  "clubs": {
+    "def": "a formal association of people with similar interests"
+  },
+  "con": {
+    "zh": "vt. 欺騙, 詐騙"
+  },
+  "cried": {
+    "def": "shed tears because of sadness, rage, or pain"
+  },
+  "cry": {
+    "def": "shed tears because of sadness, rage, or pain"
+  },
+  "cubs": {
+    "def": "the young of certain carnivorous mammals such as the bear or wolf or lion"
+  },
+  "deal": {
+    "def": "take action with respect to (someone or something)"
+  },
+  "dealt": {
+    "def": "take action with respect to (someone or something)"
+  },
+  "dive": {
+    "def": "a headlong plunge into water"
+  },
+  "doc": {
+    "zh": "n. 醫生（doctor的口語）"
+  },
+  "file": {
+    "def": "a set of related records (either written or electronic) kept together",
+    "zh": "n. 檔案, 資料夾, 卷宗；銼刀"
+  },
+  "fleet": {
+    "def": "group of warships or vehicles operating together under the same ownership or command",
+    "zh": "n. 艦隊, 船隊, 車隊"
+  },
+  "fries": {
+    "def": "strips of potato fried in deep fat",
+    "zh": "n. 炸薯條"
+  },
+  "gal": {
+    "def": "an informal term for a girl or young woman",
+    "zh": "n. 女孩（girl的口語）"
+  },
+  "gee": {
+    "def": "used to express surprise or enthusiasm",
+    "zh": "int. 哇, 哎呀"
+  },
+  "genome": {
+    "zh": "n. 基因組"
+  },
+  "harper": {
+    "zh": "n. 豎琴手"
+  },
+  "its": {
+    "def": "of or belonging to it"
+  },
+  "jungle": {
+    "def": "an impenetrable equatorial forest"
+  },
+  "lay": {
+    "def": "put into a certain place or abstract location",
+    "zh": "vt. 放置, 鋪設, 產（卵）, 平息"
+  },
+  "lewis": {
+    "def": "a device that grips heavy blocks of stone so that they can be lifted"
+  },
+  "licence": {
+    "def": "a legal document giving official permission to do something"
+  },
+  "lin": {
+    "def": "a waterfall, or the pool below it",
+    "zh": "n. 瀑布；瀑布下的水潭"
+  },
+  "matchup": {
+    "zh": "n. 對決, 比賽, 配對"
+  },
+  "mating": {
+    "def": "the act of pairing a male and female for reproductive purposes",
+    "zh": "n. 交配"
+  },
+  "max": {
+    "def": "the greatest possible amount or degree",
+    "zh": "n. 最大值（maximum的縮寫）"
+  },
+  "may": {
+    "def": "used to express possibility or permission",
+    "zh": "aux. 可能, 可以；n. 五月（May）"
+  },
+  "mil": {
+    "def": "a unit of length equal to one thousandth of an inch"
+  },
+  "mis": {
+    "def": "the syllable naming the third (mediant) note of any major scale in solmization",
+    "zh": "n. 全音階的第三音（mi的複數）"
+  },
+  "now": {
+    "def": "at the present moment"
+  },
+  "one": {
+    "def": "the smallest whole number or a numeral representing this number",
+    "zh": "num. 一, 一個"
+  },
+  "ones": {
+    "def": "the smallest whole number or a numeral representing this number",
+    "zh": "n. 一；那些（人或物）（one的複數）"
+  },
+  "pants": {
+    "def": "a garment extending from the waist to the knee or ankle, covering each leg separately",
+    "zh": "n. 褲子, 長褲"
+  },
+  "peacock": {
+    "def": "male peafowl; having a crested head and very large fanlike tail marked with iridescent eyes or spots"
+  },
+  "peter": {
+    "def": "become gradually smaller or weaker and stop (used with `out')",
+    "zh": "vi. 逐漸消失, 逐漸減少"
+  },
+  "pop": {
+    "def": "make a sharp explosive noise"
+  },
+  "popped": {
+    "def": "make a sharp explosive noise"
+  },
+  "pose": {
+    "def": "assume a posture as for artistic purposes"
+  },
+  "pro": {
+    "def": "an athlete who plays for pay",
+    "zh": "n. 職業選手, 專家（professional的口語）"
+  },
+  "rep": {
+    "zh": "n. 代表, 業務代表（representative的口語）"
+  },
+  "res": {
+    "zh": "n. 全音階的第二音（re的複數）"
+  },
+  "sanders": {
+    "zh": "n. 砂光機, 磨砂機（sander的複數）"
+  },
+  "sec": {
+    "zh": "n. 秒（second的口語縮寫）"
+  },
+  "semi": {
+    "zh": "n. 準決賽；半掛式卡車"
+  },
+  "slot": {
+    "def": "a small slit (as for inserting a coin or depositing mail)"
+  },
+  "slots": {
+    "def": "a small slit (as for inserting a coin or depositing mail)"
+  },
+  "soil": {
+    "def": "the part of the earth's surface consisting of humus and disintegrated rock"
+  },
+  "spike": {
+    "def": "a long, thin, sharp-pointed piece of metal or wood"
+  },
+  "spikes": {
+    "def": "a long, thin, sharp-pointed piece of metal or wood"
+  },
+  "stems": {
+    "def": "a slender or elongated structure that supports a plant or fungus or a plant part or plant organ"
+  },
+  "take": {
+    "def": "get into one's hands, take physically"
+  },
+  "takes": {
+    "def": "get into one's hands, take physically"
+  },
+  "tap": {
+    "def": "strike lightly"
+  },
+  "ted": {
+    "def": "spread out newly mown grass to dry"
+  },
+  "theres": {
+    "zh": "n. 那裡（there的複數）"
+  },
+  "thing": {
+    "def": "a separate and self-contained entity"
+  },
+  "things": {
+    "def": "a separate and self-contained entity"
+  },
+  "tie": {
+    "zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
+  },
+  "tied": {
+    "zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手（tie的過去式和過去分詞）"
+  },
+  "ups": {
+    "zh": "vt. 提高, 增加（up的第三人稱單數）"
+  },
+  "van": {
+    "def": "a truck with an enclosed cargo space"
+  },
+  "var": {
+    "zh": "n. 乏（無效功率的單位）"
+  },
+  "weekday": {
+    "zh": "n. 平日（週一至週五）"
+  },
+  "who": {
+    "def": "what or which person or people"
+  },
+  "yay": {
+    "def": "used to express joy or approval"
+  }
 }

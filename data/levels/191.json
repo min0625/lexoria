@@ -1,63 +1,63 @@
 {
-	"id": 191,
-	"letters": ["A", "D", "I", "R", "E"],
-	"words": [
-		{
-			"word": "AIRED",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "expose to fresh air",
-			"zh": "vt. 晾, 使通風, 誇耀（air的過去式和過去分詞）"
-		},
-		{
-			"word": "READ",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "interpret something that is written or printed",
-			"zh": "v. 讀, 閱讀, 理解"
-		},
-		{
-			"word": "ARE",
-			"row": 2,
-			"col": 2,
-			"dir": "across",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "AIR",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "a mixture of gases (especially oxygen) required for breathing; the stuff that the wind consists of",
-			"zh": "n. 空氣, 旋律, 態度"
-		}
-	],
-	"bonus": [
-		"AID",
-		"DIE",
-		"EAR",
-		"ERA",
-		"IRE",
-		"RAD",
-		"RED",
-		"REI",
-		"RIA",
-		"RID",
-		"AIDE",
-		"ARID",
-		"DARE",
-		"DEAR",
-		"DIRE",
-		"IDEA",
-		"IRED",
-		"RAID",
-		"RIDE",
-		"AIDER",
-		"DEAIR",
-		"IRADE",
-		"REDIA"
-	]
+  "id": 191,
+  "letters": ["A", "D", "I", "R", "E"],
+  "words": [
+    {
+      "word": "AIRED",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "expose to fresh air",
+      "zh": "vt. 晾, 使通風, 誇耀（air的過去式和過去分詞）"
+    },
+    {
+      "word": "READ",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "interpret something that is written or printed",
+      "zh": "v. 讀, 閱讀, 理解"
+    },
+    {
+      "word": "ARE",
+      "row": 2,
+      "col": 2,
+      "dir": "across",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "AIR",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "a mixture of gases (especially oxygen) required for breathing; the stuff that the wind consists of",
+      "zh": "n. 空氣, 旋律, 態度"
+    }
+  ],
+  "bonus": [
+    "AID",
+    "DIE",
+    "EAR",
+    "ERA",
+    "IRE",
+    "RAD",
+    "RED",
+    "REI",
+    "RIA",
+    "RID",
+    "AIDE",
+    "ARID",
+    "DARE",
+    "DEAR",
+    "DIRE",
+    "IDEA",
+    "IRED",
+    "RAID",
+    "RIDE",
+    "AIDER",
+    "DEAIR",
+    "IRADE",
+    "REDIA"
+  ]
 }

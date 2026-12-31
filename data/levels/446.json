@@ -1,52 +1,52 @@
 {
-	"id": 446,
-	"letters": ["E", "S", "R", "F", "H"],
-	"words": [
-		{
-			"word": "FRESH",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "recently made, produced, or harvested",
-			"zh": "a. 新鮮的, 新奇的, 另外的, 淡的, 精神飽滿的, 冒失的"
-		},
-		{
-			"word": "REFS",
-			"row": 1,
-			"col": 2,
-			"dir": "down",
-			"def": "(sports) the chief official (as in boxing or American football) who is expected to ensure fair play",
-			"zh": "n. 裁判員（ref的複數）"
-		},
-		{
-			"word": "RES",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "the syllable naming the second (supertonic) note of any major scale in solmization",
-			"zh": "n. 全音階的第二音（re的複數）"
-		},
-		{
-			"word": "REF",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "(sports) the chief official (as in boxing or American football) who is expected to ensure fair play",
-			"zh": "n. 裁判員"
-		}
-	],
-	"bonus": [
-		"EFS",
-		"ERS",
-		"FEH",
-		"FER",
-		"HER",
-		"HES",
-		"SER",
-		"SHE",
-		"FEHS",
-		"HERS",
-		"RESH",
-		"SERF"
-	]
+  "id": 446,
+  "letters": ["E", "S", "R", "F", "H"],
+  "words": [
+    {
+      "word": "FRESH",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "recently made, produced, or harvested",
+      "zh": "a. 新鮮的, 新奇的, 另外的, 淡的, 精神飽滿的, 冒失的"
+    },
+    {
+      "word": "REFS",
+      "row": 1,
+      "col": 2,
+      "dir": "down",
+      "def": "(sports) the chief official (as in boxing or American football) who is expected to ensure fair play",
+      "zh": "n. 裁判員（ref的複數）"
+    },
+    {
+      "word": "RES",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "the syllable naming the second (supertonic) note of any major scale in solmization",
+      "zh": "n. 全音階的第二音（re的複數）"
+    },
+    {
+      "word": "REF",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "(sports) the chief official (as in boxing or American football) who is expected to ensure fair play",
+      "zh": "n. 裁判員"
+    }
+  ],
+  "bonus": [
+    "EFS",
+    "ERS",
+    "FEH",
+    "FER",
+    "HER",
+    "HES",
+    "SER",
+    "SHE",
+    "FEHS",
+    "HERS",
+    "RESH",
+    "SERF"
+  ]
 }

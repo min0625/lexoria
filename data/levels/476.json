@@ -1,75 +1,75 @@
 {
-	"id": 476,
-	"letters": ["S", "T", "T", "R", "H", "U"],
-	"words": [
-		{
-			"word": "THRUST",
-			"row": 5,
-			"col": 0,
-			"dir": "across",
-			"def": "push forcefully",
-			"zh": "vt. 插入, 猛推, 刺, 戳, 強加, 延伸"
-		},
-		{
-			"word": "TRUST",
-			"row": 3,
-			"col": 3,
-			"dir": "down",
-			"def": "have confidence or faith in",
-			"zh": "vt. 信賴, 信任, 相信, 盼望, 賒賣給"
-		},
-		{
-			"word": "TRUTH",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "a fact that has been verified",
-			"zh": "n. 事實, 實情"
-		},
-		{
-			"word": "THUS",
-			"row": 5,
-			"col": 0,
-			"dir": "down",
-			"def": "(used to introduce a logical conclusion) from that fact or reason or as a result",
-			"zh": "adv. 如此, 因此, 到如此程度"
-		},
-		{
-			"word": "SHUT",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "move so that an opening or passage is obstructed; make shut",
-			"zh": "vt. 關上, 閉起, 幽禁, 合攏, 軋住"
-		},
-		{
-			"word": "HURT",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "be the source of pain",
-			"zh": "v. 傷害, (使)傷心, 危害, 刺痛"
-		}
-	],
-	"bonus": [
-		"HUT",
-		"RUT",
-		"TUT",
-		"UTS",
-		"HUTS",
-		"RHUS",
-		"RUSH",
-		"RUST",
-		"RUTH",
-		"RUTS",
-		"THRU",
-		"TUSH",
-		"TUTS",
-		"HURST",
-		"HURTS",
-		"RUTHS",
-		"STRUT",
-		"STURT",
-		"TRUTHS"
-	]
+  "id": 476,
+  "letters": ["S", "T", "T", "R", "H", "U"],
+  "words": [
+    {
+      "word": "THRUST",
+      "row": 5,
+      "col": 0,
+      "dir": "across",
+      "def": "push forcefully",
+      "zh": "vt. 插入, 猛推, 刺, 戳, 強加, 延伸"
+    },
+    {
+      "word": "TRUST",
+      "row": 3,
+      "col": 3,
+      "dir": "down",
+      "def": "have confidence or faith in",
+      "zh": "vt. 信賴, 信任, 相信, 盼望, 賒賣給"
+    },
+    {
+      "word": "TRUTH",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "a fact that has been verified",
+      "zh": "n. 事實, 實情"
+    },
+    {
+      "word": "THUS",
+      "row": 5,
+      "col": 0,
+      "dir": "down",
+      "def": "(used to introduce a logical conclusion) from that fact or reason or as a result",
+      "zh": "adv. 如此, 因此, 到如此程度"
+    },
+    {
+      "word": "SHUT",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "move so that an opening or passage is obstructed; make shut",
+      "zh": "vt. 關上, 閉起, 幽禁, 合攏, 軋住"
+    },
+    {
+      "word": "HURT",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "be the source of pain",
+      "zh": "v. 傷害, (使)傷心, 危害, 刺痛"
+    }
+  ],
+  "bonus": [
+    "HUT",
+    "RUT",
+    "TUT",
+    "UTS",
+    "HUTS",
+    "RHUS",
+    "RUSH",
+    "RUST",
+    "RUTH",
+    "RUTS",
+    "THRU",
+    "TUSH",
+    "TUTS",
+    "HURST",
+    "HURTS",
+    "RUTHS",
+    "STRUT",
+    "STURT",
+    "TRUTHS"
+  ]
 }

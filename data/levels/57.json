@@ -1,31 +1,31 @@
 {
-	"id": 57,
-	"letters": ["I", "D", "A", "L"],
-	"words": [
-		{
-			"word": "LAID",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放置, 產, 鋪設, 佈置, 提出, 平息（lay的過去式和過去分詞）"
-		},
-		{
-			"word": "DIAL",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "operate a dial to select a telephone number",
-			"zh": "v. 撥"
-		},
-		{
-			"word": "AID",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "give help or assistance; be of service",
-			"zh": "vt. 援助, 幫助, 有助於"
-		}
-	],
-	"bonus": ["AIL", "DAL", "LAD", "LID"]
+  "id": 57,
+  "letters": ["I", "D", "A", "L"],
+  "words": [
+    {
+      "word": "LAID",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放置, 產, 鋪設, 佈置, 提出, 平息（lay的過去式和過去分詞）"
+    },
+    {
+      "word": "DIAL",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "operate a dial to select a telephone number",
+      "zh": "v. 撥"
+    },
+    {
+      "word": "AID",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "give help or assistance; be of service",
+      "zh": "vt. 援助, 幫助, 有助於"
+    }
+  ],
+  "bonus": ["AIL", "DAL", "LAD", "LID"]
 }

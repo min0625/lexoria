@@ -1,89 +1,89 @@
 {
-	"id": 229,
-	"letters": ["E", "S", "L", "C", "E", "T"],
-	"words": [
-		{
-			"word": "SELECT",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "pick out, select, or choose from a number of alternatives",
-			"zh": "v. 選擇, 挑選"
-		},
-		{
-			"word": "STEEL",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "an alloy of iron with small amounts of carbon; widely used in construction; mechanical properties can be varied over a wide range",
-			"zh": "n. 鋼, 鋼製品, 鋼鐵, 堅硬, 堅固"
-		},
-		{
-			"word": "LET",
-			"row": 1,
-			"col": 1,
-			"dir": "across",
-			"def": "make it possible through a specific action or lack of action for something to happen",
-			"zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
-		},
-		{
-			"word": "LEE",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "the side of something that is sheltered from the wind",
-			"zh": "n. 背風處, 避風處, 下風處, 保護, 庇護"
-		},
-		{
-			"word": "SEE",
-			"row": 0,
-			"col": 3,
-			"dir": "across",
-			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
-		},
-		{
-			"word": "SET",
-			"row": 3,
-			"col": 0,
-			"dir": "down",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		}
-	],
-	"bonus": [
-		"CEE",
-		"CEL",
-		"EEL",
-		"ELS",
-		"SEC",
-		"SEL",
-		"TEE",
-		"TEL",
-		"CEES",
-		"CELS",
-		"CELT",
-		"CETE",
-		"EELS",
-		"ELSE",
-		"LEES",
-		"LEET",
-		"LEST",
-		"LETS",
-		"SECT",
-		"SEEL",
-		"TEEL",
-		"TEES",
-		"TELE",
-		"TELS",
-		"CELTS",
-		"CETES",
-		"ELECT",
-		"LEETS",
-		"SLEET",
-		"STELE",
-		"TEELS",
-		"TELES",
-		"ELECTS"
-	]
+  "id": 229,
+  "letters": ["E", "S", "L", "C", "E", "T"],
+  "words": [
+    {
+      "word": "SELECT",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "pick out, select, or choose from a number of alternatives",
+      "zh": "v. 選擇, 挑選"
+    },
+    {
+      "word": "STEEL",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "an alloy of iron with small amounts of carbon; widely used in construction; mechanical properties can be varied over a wide range",
+      "zh": "n. 鋼, 鋼製品, 鋼鐵, 堅硬, 堅固"
+    },
+    {
+      "word": "LET",
+      "row": 1,
+      "col": 1,
+      "dir": "across",
+      "def": "make it possible through a specific action or lack of action for something to happen",
+      "zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
+    },
+    {
+      "word": "LEE",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "the side of something that is sheltered from the wind",
+      "zh": "n. 背風處, 避風處, 下風處, 保護, 庇護"
+    },
+    {
+      "word": "SEE",
+      "row": 0,
+      "col": 3,
+      "dir": "across",
+      "def": "perceive by sight or have the power to perceive by sight",
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
+    },
+    {
+      "word": "SET",
+      "row": 3,
+      "col": 0,
+      "dir": "down",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    }
+  ],
+  "bonus": [
+    "CEE",
+    "CEL",
+    "EEL",
+    "ELS",
+    "SEC",
+    "SEL",
+    "TEE",
+    "TEL",
+    "CEES",
+    "CELS",
+    "CELT",
+    "CETE",
+    "EELS",
+    "ELSE",
+    "LEES",
+    "LEET",
+    "LEST",
+    "LETS",
+    "SECT",
+    "SEEL",
+    "TEEL",
+    "TEES",
+    "TELE",
+    "TELS",
+    "CELTS",
+    "CETES",
+    "ELECT",
+    "LEETS",
+    "SLEET",
+    "STELE",
+    "TEELS",
+    "TELES",
+    "ELECTS"
+  ]
 }

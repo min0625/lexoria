@@ -1,31 +1,31 @@
 {
-	"id": 76,
-	"letters": ["U", "R", "H", "T"],
-	"words": [
-		{
-			"word": "RUTH",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "a feeling of sympathy and sorrow for the misfortunes of others",
-			"zh": "n. 憐憫, 悲哀"
-		},
-		{
-			"word": "HURT",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "be the source of pain",
-			"zh": "v. 傷害, (使)傷心, 危害, 刺痛"
-		},
-		{
-			"word": "HUT",
-			"row": 1,
-			"col": 3,
-			"dir": "down",
-			"def": "temporary military shelter",
-			"zh": "n. 小屋, 茅舍, 臨時軍營"
-		}
-	],
-	"bonus": ["RUT", "THRU"]
+  "id": 76,
+  "letters": ["U", "R", "H", "T"],
+  "words": [
+    {
+      "word": "RUTH",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "a feeling of sympathy and sorrow for the misfortunes of others",
+      "zh": "n. 憐憫, 悲哀"
+    },
+    {
+      "word": "HURT",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "be the source of pain",
+      "zh": "v. 傷害, (使)傷心, 危害, 刺痛"
+    },
+    {
+      "word": "HUT",
+      "row": 1,
+      "col": 3,
+      "dir": "down",
+      "def": "temporary military shelter",
+      "zh": "n. 小屋, 茅舍, 臨時軍營"
+    }
+  ],
+  "bonus": ["RUT", "THRU"]
 }

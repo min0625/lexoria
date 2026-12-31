@@ -1,39 +1,39 @@
 {
-	"id": 307,
-	"letters": ["P", "S", "I", "N"],
-	"words": [
-		{
-			"word": "PINS",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "to hold fast or prevent from moving",
-			"zh": "vt. 將...用針別住, 釘住, 壓住, 牽制, 使不能動, 歸罪於（pin的第三人稱單數）"
-		},
-		{
-			"word": "SPIN",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "revolve quickly and repeatedly around one's own axis",
-			"zh": "vt. 紡織, 紡, 使旋轉, 編造"
-		},
-		{
-			"word": "PIN",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "to hold fast or prevent from moving",
-			"zh": "vt. 將...用針別住, 釘住, 壓住, 牽制, 使不能動, 歸罪於"
-		},
-		{
-			"word": "SIN",
-			"row": 3,
-			"col": 1,
-			"dir": "across",
-			"def": "estrangement from god",
-			"zh": "n. 罪, 犯罪, 過失, 失禮"
-		}
-	],
-	"bonus": ["INS", "NIP", "PIS", "PSI", "SIP", "NIPS", "SNIP"]
+  "id": 307,
+  "letters": ["P", "S", "I", "N"],
+  "words": [
+    {
+      "word": "PINS",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "to hold fast or prevent from moving",
+      "zh": "vt. 將...用針別住, 釘住, 壓住, 牽制, 使不能動, 歸罪於（pin的第三人稱單數）"
+    },
+    {
+      "word": "SPIN",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "revolve quickly and repeatedly around one's own axis",
+      "zh": "vt. 紡織, 紡, 使旋轉, 編造"
+    },
+    {
+      "word": "PIN",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "to hold fast or prevent from moving",
+      "zh": "vt. 將...用針別住, 釘住, 壓住, 牽制, 使不能動, 歸罪於"
+    },
+    {
+      "word": "SIN",
+      "row": 3,
+      "col": 1,
+      "dir": "across",
+      "def": "estrangement from god",
+      "zh": "n. 罪, 犯罪, 過失, 失禮"
+    }
+  ],
+  "bonus": ["INS", "NIP", "PIS", "PSI", "SIP", "NIPS", "SNIP"]
 }

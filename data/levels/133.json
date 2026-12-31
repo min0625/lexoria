@@ -1,69 +1,69 @@
 {
-	"id": 133,
-	"letters": ["C", "A", "R", "E", "D"],
-	"words": [
-		{
-			"word": "CARED",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "feel concern or interest",
-			"zh": "vi. 關心, 介意（care的過去式和過去分詞）"
-		},
-		{
-			"word": "READ",
-			"row": 2,
-			"col": 2,
-			"dir": "down",
-			"def": "interpret something that is written or printed",
-			"zh": "v. 讀, 閱讀, 理解"
-		},
-		{
-			"word": "CARE",
-			"row": 4,
-			"col": 1,
-			"dir": "across",
-			"def": "feel concern or interest",
-			"zh": "vi. 關心, 介意"
-		},
-		{
-			"word": "ARE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "CAR",
-			"row": 0,
-			"col": 2,
-			"dir": "across",
-			"def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
-			"zh": "n. 汽車, 客車"
-		}
-	],
-	"bonus": [
-		"ACE",
-		"ARC",
-		"CAD",
-		"EAR",
-		"ERA",
-		"RAD",
-		"REC",
-		"RED",
-		"ACED",
-		"ACRE",
-		"CADE",
-		"CARD",
-		"DACE",
-		"DARE",
-		"DEAR",
-		"RACE",
-		"ACRED",
-		"ARCED",
-		"CADRE",
-		"CEDAR",
-		"RACED"
-	]
+  "id": 133,
+  "letters": ["C", "A", "R", "E", "D"],
+  "words": [
+    {
+      "word": "CARED",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "feel concern or interest",
+      "zh": "vi. 關心, 介意（care的過去式和過去分詞）"
+    },
+    {
+      "word": "READ",
+      "row": 2,
+      "col": 2,
+      "dir": "down",
+      "def": "interpret something that is written or printed",
+      "zh": "v. 讀, 閱讀, 理解"
+    },
+    {
+      "word": "CARE",
+      "row": 4,
+      "col": 1,
+      "dir": "across",
+      "def": "feel concern or interest",
+      "zh": "vi. 關心, 介意"
+    },
+    {
+      "word": "ARE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "CAR",
+      "row": 0,
+      "col": 2,
+      "dir": "across",
+      "def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
+      "zh": "n. 汽車, 客車"
+    }
+  ],
+  "bonus": [
+    "ACE",
+    "ARC",
+    "CAD",
+    "EAR",
+    "ERA",
+    "RAD",
+    "REC",
+    "RED",
+    "ACED",
+    "ACRE",
+    "CADE",
+    "CARD",
+    "DACE",
+    "DARE",
+    "DEAR",
+    "RACE",
+    "ACRED",
+    "ARCED",
+    "CADRE",
+    "CEDAR",
+    "RACED"
+  ]
 }

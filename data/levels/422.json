@@ -1,54 +1,54 @@
 {
-	"id": 422,
-	"letters": ["S", "V", "E", "A", "W"],
-	"words": [
-		{
-			"word": "WAVES",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "one of a series of ridges that moves across the surface of a liquid (especially across a large body of water)",
-			"zh": "n. 波, 波浪, 波動, 起伏, 高潮, 潮湧, 揮手致意, (氣壓)突變（wave的複數）"
-		},
-		{
-			"word": "SAVE",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "save from ruin, destruction, or harm",
-			"zh": "vt. 解救, 挽救, 儲蓄, 儲存, 節省, 保留"
-		},
-		{
-			"word": "WAS",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的過去式）"
-		},
-		{
-			"word": "SAW",
-			"row": 0,
-			"col": 2,
-			"dir": "across",
-			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去式）"
-		}
-	],
-	"bonus": [
-		"AVE",
-		"AWE",
-		"SAE",
-		"SEA",
-		"SEW",
-		"VAS",
-		"VAW",
-		"WAE",
-		"AVES",
-		"AWES",
-		"VASE",
-		"VAWS",
-		"WAES",
-		"WAVE"
-	]
+  "id": 422,
+  "letters": ["S", "V", "E", "A", "W"],
+  "words": [
+    {
+      "word": "WAVES",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "one of a series of ridges that moves across the surface of a liquid (especially across a large body of water)",
+      "zh": "n. 波, 波浪, 波動, 起伏, 高潮, 潮湧, 揮手致意, (氣壓)突變（wave的複數）"
+    },
+    {
+      "word": "SAVE",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "save from ruin, destruction, or harm",
+      "zh": "vt. 解救, 挽救, 儲蓄, 儲存, 節省, 保留"
+    },
+    {
+      "word": "WAS",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的過去式）"
+    },
+    {
+      "word": "SAW",
+      "row": 0,
+      "col": 2,
+      "dir": "across",
+      "def": "perceive by sight or have the power to perceive by sight",
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去式）"
+    }
+  ],
+  "bonus": [
+    "AVE",
+    "AWE",
+    "SAE",
+    "SEA",
+    "SEW",
+    "VAS",
+    "VAW",
+    "WAE",
+    "AVES",
+    "AWES",
+    "VASE",
+    "VAWS",
+    "WAES",
+    "WAVE"
+  ]
 }

@@ -1,47 +1,47 @@
 {
-	"id": 156,
-	"letters": ["S", "I", "U", "M", "C"],
-	"words": [
-		{
-			"word": "MUSIC",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "an artistic form of auditory communication incorporating instrumental or vocal tones in a structured and continuous manner",
-			"zh": "n. 音樂, 樂曲"
-		},
-		{
-			"word": "SCUM",
-			"row": 2,
-			"col": 2,
-			"dir": "down",
-			"def": "worthless people",
-			"zh": "n. 浮渣, 糟粕, 浮藻, 熔渣, 不起好作用的人"
-		},
-		{
-			"word": "SIC",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "intentionally so written (used after a printed word or phrase)",
-			"zh": "adv. 原文如此"
-		},
-		{
-			"word": "MIS",
-			"row": 5,
-			"col": 2,
-			"dir": "across",
-			"def": "the syllable naming the third (mediant) note of any major scale in solmization",
-			"zh": "n. 全音階的第三音（mi的複數）"
-		},
-		{
-			"word": "SUM",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "a quantity of money",
-			"zh": "n. 總數, 總和, 金額, 概要, 頂點"
-		}
-	],
-	"bonus": ["CIS", "CUM", "ISM", "MUS", "SIM"]
+  "id": 156,
+  "letters": ["S", "I", "U", "M", "C"],
+  "words": [
+    {
+      "word": "MUSIC",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "an artistic form of auditory communication incorporating instrumental or vocal tones in a structured and continuous manner",
+      "zh": "n. 音樂, 樂曲"
+    },
+    {
+      "word": "SCUM",
+      "row": 2,
+      "col": 2,
+      "dir": "down",
+      "def": "worthless people",
+      "zh": "n. 浮渣, 糟粕, 浮藻, 熔渣, 不起好作用的人"
+    },
+    {
+      "word": "SIC",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "intentionally so written (used after a printed word or phrase)",
+      "zh": "adv. 原文如此"
+    },
+    {
+      "word": "MIS",
+      "row": 5,
+      "col": 2,
+      "dir": "across",
+      "def": "the syllable naming the third (mediant) note of any major scale in solmization",
+      "zh": "n. 全音階的第三音（mi的複數）"
+    },
+    {
+      "word": "SUM",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "a quantity of money",
+      "zh": "n. 總數, 總和, 金額, 概要, 頂點"
+    }
+  ],
+  "bonus": ["CIS", "CUM", "ISM", "MUS", "SIM"]
 }

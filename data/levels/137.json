@@ -1,47 +1,47 @@
 {
-	"id": 137,
-	"letters": ["N", "L", "A", "C", "A"],
-	"words": [
-		{
-			"word": "CANAL",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "long and narrow strip of water made for boats or for irrigation",
-			"zh": "n. 運河, 水道, 管, 溝渠"
-		},
-		{
-			"word": "CLAN",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "group of people related by blood or marriage",
-			"zh": "n. 氏族, 宗族, 集團"
-		},
-		{
-			"word": "CAN",
-			"row": 3,
-			"col": 0,
-			"dir": "down",
-			"def": "be able to; have the permission to",
-			"zh": "aux. 能, 會, 可以；n. 罐頭"
-		},
-		{
-			"word": "ANA",
-			"row": 3,
-			"col": 3,
-			"dir": "down",
-			"def": "a collection of anecdotes about a person or place",
-			"zh": "n. 言論集, 語錄, 軼事"
-		},
-		{
-			"word": "ALA",
-			"row": 1,
-			"col": 1,
-			"dir": "across",
-			"def": "a flat wing-shaped process or winglike part of an organism",
-			"zh": "n. 翼, 翅"
-		}
-	],
-	"bonus": ["AAL", "LAC", "ALAN", "ANAL"]
+  "id": 137,
+  "letters": ["N", "L", "A", "C", "A"],
+  "words": [
+    {
+      "word": "CANAL",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "long and narrow strip of water made for boats or for irrigation",
+      "zh": "n. 運河, 水道, 管, 溝渠"
+    },
+    {
+      "word": "CLAN",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "group of people related by blood or marriage",
+      "zh": "n. 氏族, 宗族, 集團"
+    },
+    {
+      "word": "CAN",
+      "row": 3,
+      "col": 0,
+      "dir": "down",
+      "def": "be able to; have the permission to",
+      "zh": "aux. 能, 會, 可以；n. 罐頭"
+    },
+    {
+      "word": "ANA",
+      "row": 3,
+      "col": 3,
+      "dir": "down",
+      "def": "a collection of anecdotes about a person or place",
+      "zh": "n. 言論集, 語錄, 軼事"
+    },
+    {
+      "word": "ALA",
+      "row": 1,
+      "col": 1,
+      "dir": "across",
+      "def": "a flat wing-shaped process or winglike part of an organism",
+      "zh": "n. 翼, 翅"
+    }
+  ],
+  "bonus": ["AAL", "LAC", "ALAN", "ANAL"]
 }

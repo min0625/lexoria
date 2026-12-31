@@ -1,71 +1,71 @@
 {
-	"id": 497,
-	"letters": ["L", "P", "Y", "S", "A"],
-	"words": [
-		{
-			"word": "PLAYS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "participate in games or sport",
-			"zh": "v. 玩, 遊戲, 假裝, 開玩笑, 比賽, 扮演, 演奏, 演戲, 傳搖曳, (使)跳動（play的第三人稱單數）"
-		},
-		{
-			"word": "PLAY",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "participate in games or sport",
-			"zh": "v. 玩, 遊戲, 假裝, 開玩笑, 比賽, 扮演, 演奏, 演戲, 傳搖曳, (使)跳動"
-		},
-		{
-			"word": "PAY",
-			"row": 2,
-			"col": 0,
-			"dir": "down",
-			"def": "give money, usually in exchange for goods or services",
-			"zh": "vt. 支付, 付清, 補償, 償還, 對...有利, 為...塗防水物"
-		},
-		{
-			"word": "SAY",
-			"row": 2,
-			"col": 4,
-			"dir": "down",
-			"def": "express in words",
-			"zh": "vt. 說, 講, 念, 說明, 指明"
-		}
-	],
-	"bonus": [
-		"ALP",
-		"ALS",
-		"ASP",
-		"AYS",
-		"LAP",
-		"LAS",
-		"LAY",
-		"PAL",
-		"PAS",
-		"PLY",
-		"PYA",
-		"SAL",
-		"SAP",
-		"SLY",
-		"SPA",
-		"SPY",
-		"YAP",
-		"ALPS",
-		"LAPS",
-		"LAYS",
-		"PALS",
-		"PALY",
-		"PAYS",
-		"PYAS",
-		"SALP",
-		"SLAP",
-		"SLAY",
-		"SPAY",
-		"YAPS",
-		"PALSY",
-		"SPLAY"
-	]
+  "id": 497,
+  "letters": ["L", "P", "Y", "S", "A"],
+  "words": [
+    {
+      "word": "PLAYS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "participate in games or sport",
+      "zh": "v. 玩, 遊戲, 假裝, 開玩笑, 比賽, 扮演, 演奏, 演戲, 傳搖曳, (使)跳動（play的第三人稱單數）"
+    },
+    {
+      "word": "PLAY",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "participate in games or sport",
+      "zh": "v. 玩, 遊戲, 假裝, 開玩笑, 比賽, 扮演, 演奏, 演戲, 傳搖曳, (使)跳動"
+    },
+    {
+      "word": "PAY",
+      "row": 2,
+      "col": 0,
+      "dir": "down",
+      "def": "give money, usually in exchange for goods or services",
+      "zh": "vt. 支付, 付清, 補償, 償還, 對...有利, 為...塗防水物"
+    },
+    {
+      "word": "SAY",
+      "row": 2,
+      "col": 4,
+      "dir": "down",
+      "def": "express in words",
+      "zh": "vt. 說, 講, 念, 說明, 指明"
+    }
+  ],
+  "bonus": [
+    "ALP",
+    "ALS",
+    "ASP",
+    "AYS",
+    "LAP",
+    "LAS",
+    "LAY",
+    "PAL",
+    "PAS",
+    "PLY",
+    "PYA",
+    "SAL",
+    "SAP",
+    "SLY",
+    "SPA",
+    "SPY",
+    "YAP",
+    "ALPS",
+    "LAPS",
+    "LAYS",
+    "PALS",
+    "PALY",
+    "PAYS",
+    "PYAS",
+    "SALP",
+    "SLAP",
+    "SLAY",
+    "SPAY",
+    "YAPS",
+    "PALSY",
+    "SPLAY"
+  ]
 }

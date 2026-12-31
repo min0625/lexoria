@@ -1,31 +1,31 @@
 {
-	"id": 56,
-	"letters": ["A", "B", "T", "E"],
-	"words": [
-		{
-			"word": "BEAT",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "come out better in a competition, race, or conflict",
-			"zh": "v. 打, 拍打, 打敗"
-		},
-		{
-			"word": "BETA",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "the 2nd letter of the Greek alphabet",
-			"zh": "n. 希臘字母表的第二個字母"
-		},
-		{
-			"word": "EAT",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "take in solid food",
-			"zh": "v. 吃, 腐蝕"
-		}
-	],
-	"bonus": ["ATE", "BAT", "BET", "ETA", "TAB", "TAE", "TEA", "ABET", "BATE"]
+  "id": 56,
+  "letters": ["A", "B", "T", "E"],
+  "words": [
+    {
+      "word": "BEAT",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "come out better in a competition, race, or conflict",
+      "zh": "v. 打, 拍打, 打敗"
+    },
+    {
+      "word": "BETA",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "the 2nd letter of the Greek alphabet",
+      "zh": "n. 希臘字母表的第二個字母"
+    },
+    {
+      "word": "EAT",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "take in solid food",
+      "zh": "v. 吃, 腐蝕"
+    }
+  ],
+  "bonus": ["ATE", "BAT", "BET", "ETA", "TAB", "TAE", "TEA", "ABET", "BATE"]
 }

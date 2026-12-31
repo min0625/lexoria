@@ -1,84 +1,84 @@
 {
-	"id": 418,
-	"letters": ["A", "R", "S", "E", "C", "C"],
-	"words": [
-		{
-			"word": "SCARCE",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "deficient in quantity or number compared with the demand",
-			"zh": "a. 難得的, 稀罕的, 缺乏的"
-		},
-		{
-			"word": "CARE",
-			"row": 1,
-			"col": 2,
-			"dir": "down",
-			"def": "feel concern or interest",
-			"zh": "vi. 關心, 介意"
-		},
-		{
-			"word": "CASE",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "an occurrence of something",
-			"zh": "n. 情形, 情況, 箱, 容器, 事實, 病例, 案例, 框子"
-		},
-		{
-			"word": "CAR",
-			"row": 2,
-			"col": 4,
-			"dir": "down",
-			"def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
-			"zh": "n. 汽車, 客車"
-		},
-		{
-			"word": "ARE",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		}
-	],
-	"bonus": [
-		"ACE",
-		"ARC",
-		"ARS",
-		"EAR",
-		"ERA",
-		"ERS",
-		"RAS",
-		"REC",
-		"RES",
-		"SAC",
-		"SAE",
-		"SEA",
-		"SEC",
-		"SER",
-		"ACES",
-		"ACRE",
-		"ARCS",
-		"ARES",
-		"ARSE",
-		"CARS",
-		"CECA",
-		"EARS",
-		"ERAS",
-		"RACE",
-		"RASE",
-		"RECS",
-		"SCAR",
-		"SEAR",
-		"SERA",
-		"ACRES",
-		"CARES",
-		"CARSE",
-		"ESCAR",
-		"RACES",
-		"SCARE",
-		"SERAC"
-	]
+  "id": 418,
+  "letters": ["A", "R", "S", "E", "C", "C"],
+  "words": [
+    {
+      "word": "SCARCE",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "deficient in quantity or number compared with the demand",
+      "zh": "a. 難得的, 稀罕的, 缺乏的"
+    },
+    {
+      "word": "CARE",
+      "row": 1,
+      "col": 2,
+      "dir": "down",
+      "def": "feel concern or interest",
+      "zh": "vi. 關心, 介意"
+    },
+    {
+      "word": "CASE",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "an occurrence of something",
+      "zh": "n. 情形, 情況, 箱, 容器, 事實, 病例, 案例, 框子"
+    },
+    {
+      "word": "CAR",
+      "row": 2,
+      "col": 4,
+      "dir": "down",
+      "def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
+      "zh": "n. 汽車, 客車"
+    },
+    {
+      "word": "ARE",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    }
+  ],
+  "bonus": [
+    "ACE",
+    "ARC",
+    "ARS",
+    "EAR",
+    "ERA",
+    "ERS",
+    "RAS",
+    "REC",
+    "RES",
+    "SAC",
+    "SAE",
+    "SEA",
+    "SEC",
+    "SER",
+    "ACES",
+    "ACRE",
+    "ARCS",
+    "ARES",
+    "ARSE",
+    "CARS",
+    "CECA",
+    "EARS",
+    "ERAS",
+    "RACE",
+    "RASE",
+    "RECS",
+    "SCAR",
+    "SEAR",
+    "SERA",
+    "ACRES",
+    "CARES",
+    "CARSE",
+    "ESCAR",
+    "RACES",
+    "SCARE",
+    "SERAC"
+  ]
 }

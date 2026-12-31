@@ -1,95 +1,95 @@
 {
-	"id": 455,
-	"letters": ["R", "U", "D", "S", "E", "H"],
-	"words": [
-		{
-			"word": "RUSHED",
-			"row": 0,
-			"col": 2,
-			"dir": "across",
-			"def": "move fast",
-			"zh": "vi. 衝, 奔, 闖, 趕緊, 匆促行事, 湧現（rush的過去式和過去分詞）"
-		},
-		{
-			"word": "SURE",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "having or feeling no doubt or uncertainty; confident and assured",
-			"zh": "a. 確信, 必然的, 必定的"
-		},
-		{
-			"word": "USED",
-			"row": 3,
-			"col": 2,
-			"dir": "across",
-			"def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
-			"zh": "vt. 使用, 利用, 運用, 耗費（use的過去式和過去分詞）"
-		},
-		{
-			"word": "DUE",
-			"row": 2,
-			"col": 2,
-			"dir": "down",
-			"def": "owed and payable immediately or on demand",
-			"zh": "a. 到期的, 應得的, 應付的, 約定的"
-		},
-		{
-			"word": "RED",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
-			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
-		},
-		{
-			"word": "USE",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
-			"zh": "vt. 使用, 利用, 運用, 耗費"
-		}
-	],
-	"bonus": [
-		"EDH",
-		"ERS",
-		"HER",
-		"HES",
-		"HUE",
-		"RES",
-		"RUE",
-		"SER",
-		"SHE",
-		"SUE",
-		"URD",
-		"DUES",
-		"DURE",
-		"EDHS",
-		"HERD",
-		"HERS",
-		"HUED",
-		"HUES",
-		"REDS",
-		"RESH",
-		"RHUS",
-		"RUDE",
-		"RUED",
-		"RUES",
-		"RUSE",
-		"RUSH",
-		"SHED",
-		"SUED",
-		"SUER",
-		"SURD",
-		"URDS",
-		"USER",
-		"DRUSE",
-		"DURES",
-		"HERDS",
-		"HURDS",
-		"SHERD",
-		"SHRED",
-		"USHER"
-	]
+  "id": 455,
+  "letters": ["R", "U", "D", "S", "E", "H"],
+  "words": [
+    {
+      "word": "RUSHED",
+      "row": 0,
+      "col": 2,
+      "dir": "across",
+      "def": "move fast",
+      "zh": "vi. 衝, 奔, 闖, 趕緊, 匆促行事, 湧現（rush的過去式和過去分詞）"
+    },
+    {
+      "word": "SURE",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "having or feeling no doubt or uncertainty; confident and assured",
+      "zh": "a. 確信, 必然的, 必定的"
+    },
+    {
+      "word": "USED",
+      "row": 3,
+      "col": 2,
+      "dir": "across",
+      "def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+      "zh": "vt. 使用, 利用, 運用, 耗費（use的過去式和過去分詞）"
+    },
+    {
+      "word": "DUE",
+      "row": 2,
+      "col": 2,
+      "dir": "down",
+      "def": "owed and payable immediately or on demand",
+      "zh": "a. 到期的, 應得的, 應付的, 約定的"
+    },
+    {
+      "word": "RED",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
+      "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
+    },
+    {
+      "word": "USE",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+      "zh": "vt. 使用, 利用, 運用, 耗費"
+    }
+  ],
+  "bonus": [
+    "EDH",
+    "ERS",
+    "HER",
+    "HES",
+    "HUE",
+    "RES",
+    "RUE",
+    "SER",
+    "SHE",
+    "SUE",
+    "URD",
+    "DUES",
+    "DURE",
+    "EDHS",
+    "HERD",
+    "HERS",
+    "HUED",
+    "HUES",
+    "REDS",
+    "RESH",
+    "RHUS",
+    "RUDE",
+    "RUED",
+    "RUES",
+    "RUSE",
+    "RUSH",
+    "SHED",
+    "SUED",
+    "SUER",
+    "SURD",
+    "URDS",
+    "USER",
+    "DRUSE",
+    "DURES",
+    "HERDS",
+    "HURDS",
+    "SHERD",
+    "SHRED",
+    "USHER"
+  ]
 }

@@ -1,92 +1,92 @@
 {
-	"id": 294,
-	"letters": ["R", "P", "A", "S", "H", "G"],
-	"words": [
-		{
-			"word": "GRAPHS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a visual representation of the relations between certain quantities plotted with reference to a set of axes",
-			"zh": "n. 曲線圖, 圖表, 圖形（graph的複數）"
-		},
-		{
-			"word": "SHARP",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "(of something seen or heard) clearly defined",
-			"zh": "a. 鋒利的, 明顯的, 敏銳的, 急劇的, 尖刻的, 嚴厲的, 刺耳的, 精明的"
-		},
-		{
-			"word": "HAS",
-			"row": 2,
-			"col": 4,
-			"dir": "down",
-			"def": "have or possess, either in a concrete or an abstract sense",
-			"zh": "vt. 有, 懷有, 拿, 進行（have的第三人稱單數）"
-		},
-		{
-			"word": "ASH",
-			"row": 0,
-			"col": 1,
-			"dir": "across",
-			"def": "the residue that remains when something is burned",
-			"zh": "n. 灰, 灰燼"
-		},
-		{
-			"word": "GAS",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "the state of matter distinguished from the solid and liquid states by: relatively low density and viscosity; relatively great expansion and contraction with changes in pressure and temperature; the ability to diffuse readily; and the spontaneous tendency to become distributed uniformly throughout any container",
-			"zh": "n. 氣體, 汽油, 瓦斯"
-		},
-		{
-			"word": "GAP",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "a conspicuous disparity or difference as between two figures",
-			"zh": "n. 縫隙, 缺口, 間斷, 間距, 通用匯程式設計序"
-		}
-	],
-	"bonus": [
-		"ARS",
-		"ASP",
-		"GAR",
-		"HAG",
-		"HAP",
-		"PAH",
-		"PAR",
-		"PAS",
-		"RAG",
-		"RAH",
-		"RAP",
-		"RAS",
-		"SAG",
-		"SAP",
-		"SHA",
-		"SPA",
-		"GAPS",
-		"GARS",
-		"GASH",
-		"GASP",
-		"HAGS",
-		"HAPS",
-		"HARP",
-		"HASP",
-		"PARS",
-		"PASH",
-		"RAGS",
-		"RAPS",
-		"RASH",
-		"RASP",
-		"SHAG",
-		"SPAR",
-		"GRAPH",
-		"GRASP",
-		"HARPS",
-		"SPRAG"
-	]
+  "id": 294,
+  "letters": ["R", "P", "A", "S", "H", "G"],
+  "words": [
+    {
+      "word": "GRAPHS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a visual representation of the relations between certain quantities plotted with reference to a set of axes",
+      "zh": "n. 曲線圖, 圖表, 圖形（graph的複數）"
+    },
+    {
+      "word": "SHARP",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "(of something seen or heard) clearly defined",
+      "zh": "a. 鋒利的, 明顯的, 敏銳的, 急劇的, 尖刻的, 嚴厲的, 刺耳的, 精明的"
+    },
+    {
+      "word": "HAS",
+      "row": 2,
+      "col": 4,
+      "dir": "down",
+      "def": "have or possess, either in a concrete or an abstract sense",
+      "zh": "vt. 有, 懷有, 拿, 進行（have的第三人稱單數）"
+    },
+    {
+      "word": "ASH",
+      "row": 0,
+      "col": 1,
+      "dir": "across",
+      "def": "the residue that remains when something is burned",
+      "zh": "n. 灰, 灰燼"
+    },
+    {
+      "word": "GAS",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "the state of matter distinguished from the solid and liquid states by: relatively low density and viscosity; relatively great expansion and contraction with changes in pressure and temperature; the ability to diffuse readily; and the spontaneous tendency to become distributed uniformly throughout any container",
+      "zh": "n. 氣體, 汽油, 瓦斯"
+    },
+    {
+      "word": "GAP",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "a conspicuous disparity or difference as between two figures",
+      "zh": "n. 縫隙, 缺口, 間斷, 間距, 通用匯程式設計序"
+    }
+  ],
+  "bonus": [
+    "ARS",
+    "ASP",
+    "GAR",
+    "HAG",
+    "HAP",
+    "PAH",
+    "PAR",
+    "PAS",
+    "RAG",
+    "RAH",
+    "RAP",
+    "RAS",
+    "SAG",
+    "SAP",
+    "SHA",
+    "SPA",
+    "GAPS",
+    "GARS",
+    "GASH",
+    "GASP",
+    "HAGS",
+    "HAPS",
+    "HARP",
+    "HASP",
+    "PARS",
+    "PASH",
+    "RAGS",
+    "RAPS",
+    "RASH",
+    "RASP",
+    "SHAG",
+    "SPAR",
+    "GRAPH",
+    "GRASP",
+    "HARPS",
+    "SPRAG"
+  ]
 }

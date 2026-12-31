@@ -1,73 +1,73 @@
 {
-	"id": 222,
-	"letters": ["R", "R", "A", "F", "E", "M"],
-	"words": [
-		{
-			"word": "FARMER",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a person who operates a farm",
-			"zh": "n. 農夫, 農場主"
-		},
-		{
-			"word": "RARE",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "not widely known; especially valued for its uncommonness",
-			"zh": "a. 稀罕的, 罕有的, 珍奇的, 稀薄的, 半熟的, 非常好的"
-		},
-		{
-			"word": "FEAR",
-			"row": 0,
-			"col": 2,
-			"dir": "across",
-			"def": "an emotion experienced in anticipation of some specific pain or danger (usually accompanied by a desire to flee or fight)",
-			"zh": "n. 恐怖, 害怕, 擔心"
-		},
-		{
-			"word": "ARE",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "FAR",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "to a considerable degree; very much",
-			"zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
-		}
-	],
-	"bonus": [
-		"ARF",
-		"ARM",
-		"EAR",
-		"EMF",
-		"ERA",
-		"ERR",
-		"FEM",
-		"FER",
-		"MAE",
-		"MAR",
-		"RAM",
-		"REF",
-		"REM",
-		"FAME",
-		"FARE",
-		"FARM",
-		"FRAE",
-		"MARE",
-		"REAM",
-		"REAR",
-		"ARMER",
-		"FARER",
-		"FRAME",
-		"REARM",
-		"FRAMER"
-	]
+  "id": 222,
+  "letters": ["R", "R", "A", "F", "E", "M"],
+  "words": [
+    {
+      "word": "FARMER",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a person who operates a farm",
+      "zh": "n. 農夫, 農場主"
+    },
+    {
+      "word": "RARE",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "not widely known; especially valued for its uncommonness",
+      "zh": "a. 稀罕的, 罕有的, 珍奇的, 稀薄的, 半熟的, 非常好的"
+    },
+    {
+      "word": "FEAR",
+      "row": 0,
+      "col": 2,
+      "dir": "across",
+      "def": "an emotion experienced in anticipation of some specific pain or danger (usually accompanied by a desire to flee or fight)",
+      "zh": "n. 恐怖, 害怕, 擔心"
+    },
+    {
+      "word": "ARE",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "FAR",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "to a considerable degree; very much",
+      "zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
+    }
+  ],
+  "bonus": [
+    "ARF",
+    "ARM",
+    "EAR",
+    "EMF",
+    "ERA",
+    "ERR",
+    "FEM",
+    "FER",
+    "MAE",
+    "MAR",
+    "RAM",
+    "REF",
+    "REM",
+    "FAME",
+    "FARE",
+    "FARM",
+    "FRAE",
+    "MARE",
+    "REAM",
+    "REAR",
+    "ARMER",
+    "FARER",
+    "FRAME",
+    "REARM",
+    "FRAMER"
+  ]
 }

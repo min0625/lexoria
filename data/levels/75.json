@@ -1,31 +1,31 @@
 {
-	"id": 75,
-	"letters": ["L", "F", "T", "E"],
-	"words": [
-		{
-			"word": "LEFT",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "go away from a place",
-			"zh": "vt. 離開, 剩下, 遺忘, 委託, 丟棄（leave的過去式和過去分詞）"
-		},
-		{
-			"word": "FELT",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "undergo an emotional sensation or be in a particular state of mind",
-			"zh": "vt. 感覺, 覺得, 觸控, 以為（feel的過去式和過去分詞）"
-		},
-		{
-			"word": "LET",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "make it possible through a specific action or lack of action for something to happen",
-			"zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
-		}
-	],
-	"bonus": ["EFT", "ELF", "FET", "TEL"]
+  "id": 75,
+  "letters": ["L", "F", "T", "E"],
+  "words": [
+    {
+      "word": "LEFT",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "go away from a place",
+      "zh": "vt. 離開, 剩下, 遺忘, 委託, 丟棄（leave的過去式和過去分詞）"
+    },
+    {
+      "word": "FELT",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "undergo an emotional sensation or be in a particular state of mind",
+      "zh": "vt. 感覺, 覺得, 觸控, 以為（feel的過去式和過去分詞）"
+    },
+    {
+      "word": "LET",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "make it possible through a specific action or lack of action for something to happen",
+      "zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
+    }
+  ],
+  "bonus": ["EFT", "ELF", "FET", "TEL"]
 }

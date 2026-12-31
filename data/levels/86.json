@@ -1,39 +1,39 @@
 {
-	"id": 86,
-	"letters": ["L", "I", "E", "V"],
-	"words": [
-		{
-			"word": "LIVE",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "inhabit or live in; be an inhabitant of",
-			"zh": "vi. 活, 生存, 居住"
-		},
-		{
-			"word": "EVIL",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "morally bad or wrong",
-			"zh": "a. 邪惡的, 不幸的, 有害的, 討厭的"
-		},
-		{
-			"word": "VEIL",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "to obscure, or conceal with or as if with a veil",
-			"zh": "vt. 戴面紗, 隱藏, 遮蔽, 掩飾"
-		},
-		{
-			"word": "LIE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "be located or situated somewhere; occupy a certain position",
-			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
-		}
-	],
-	"bonus": ["LEI", "LEV", "VIE", "VILE"]
+  "id": 86,
+  "letters": ["L", "I", "E", "V"],
+  "words": [
+    {
+      "word": "LIVE",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "inhabit or live in; be an inhabitant of",
+      "zh": "vi. 活, 生存, 居住"
+    },
+    {
+      "word": "EVIL",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "morally bad or wrong",
+      "zh": "a. 邪惡的, 不幸的, 有害的, 討厭的"
+    },
+    {
+      "word": "VEIL",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "to obscure, or conceal with or as if with a veil",
+      "zh": "vt. 戴面紗, 隱藏, 遮蔽, 掩飾"
+    },
+    {
+      "word": "LIE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
+    }
+  ],
+  "bonus": ["LEI", "LEV", "VIE", "VILE"]
 }

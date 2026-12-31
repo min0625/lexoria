@@ -1,31 +1,31 @@
 {
-	"id": 81,
-	"letters": ["A", "F", "G", "L"],
-	"words": [
-		{
-			"word": "FLAG",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "emblem usually consisting of a rectangular piece of cloth of distinctive design",
-			"zh": "n. 標誌, 旗標, 旗子, 訊號旗, 菖蒲"
-		},
-		{
-			"word": "LAG",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "hang (back) or fall (behind) in movement, progress, development, etc.",
-			"zh": "vi. 落後, 蹣跚, 緩緩而行, 滯後"
-		},
-		{
-			"word": "GAL",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "an informal term for a girl or young woman",
-			"zh": "n. 女孩（girl的口語）"
-		}
-	],
-	"bonus": ["FAG"]
+  "id": 81,
+  "letters": ["A", "F", "G", "L"],
+  "words": [
+    {
+      "word": "FLAG",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "emblem usually consisting of a rectangular piece of cloth of distinctive design",
+      "zh": "n. 標誌, 旗標, 旗子, 訊號旗, 菖蒲"
+    },
+    {
+      "word": "LAG",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "hang (back) or fall (behind) in movement, progress, development, etc.",
+      "zh": "vi. 落後, 蹣跚, 緩緩而行, 滯後"
+    },
+    {
+      "word": "GAL",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "an informal term for a girl or young woman",
+      "zh": "n. 女孩（girl的口語）"
+    }
+  ],
+  "bonus": ["FAG"]
 }

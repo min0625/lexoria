@@ -1,78 +1,78 @@
 {
-	"id": 351,
-	"letters": ["S", "C", "T", "U", "R", "K"],
-	"words": [
-		{
-			"word": "TRUCKS",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "an automotive vehicle suitable for hauling",
-			"zh": "n. 卡車, 貨車, 對...進行交易, 來往, 實物工資, (供應市場的)蔬菜, 廢物, 廢話（truck的複數）"
-		},
-		{
-			"word": "STUCK",
-			"row": 1,
-			"col": 5,
-			"dir": "down",
-			"def": "put, fix, force, or implant",
-			"zh": "vt. 插進, 刺入, 釘住, 伸出, 貼上, 停止（stick的過去式和過去分詞）"
-		},
-		{
-			"word": "TRUCK",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "an automotive vehicle suitable for hauling",
-			"zh": "n. 卡車, 貨車, 對...進行交易, 來往, 實物工資, (供應市場的)蔬菜, 廢物, 廢話"
-		},
-		{
-			"word": "CUTS",
-			"row": 1,
-			"col": 3,
-			"dir": "down",
-			"def": "separate with or as if with an instrument",
-			"zh": "vt. 切, 割, 減少, 刺痛, 開闢, 雕刻, 刪節, 縮短, 停止, 排斥, 切斷, 關, 顯出（cut的第三人稱單數）"
-		},
-		{
-			"word": "SUCK",
-			"row": 4,
-			"col": 3,
-			"dir": "across",
-			"def": "draw into the mouth by creating a practical vacuum in the mouth",
-			"zh": "vt. 吸, 吮, 吸入, 吮吸, 吸收"
-		},
-		{
-			"word": "CUT",
-			"row": 3,
-			"col": 1,
-			"dir": "across",
-			"def": "separate with or as if with an instrument",
-			"zh": "vt. 切, 割, 減少, 刺痛, 開闢, 雕刻, 刪節, 縮短, 停止, 排斥, 切斷, 關, 顯出"
-		}
-	],
-	"bonus": [
-		"CUR",
-		"RUT",
-		"TSK",
-		"UTS",
-		"CRUS",
-		"CURS",
-		"CURT",
-		"CUSK",
-		"RUCK",
-		"RUSK",
-		"RUST",
-		"RUTS",
-		"SCUT",
-		"TUCK",
-		"TURK",
-		"TUSK",
-		"CRUST",
-		"CURST",
-		"RUCKS",
-		"TUCKS",
-		"TURKS",
-		"STRUCK"
-	]
+  "id": 351,
+  "letters": ["S", "C", "T", "U", "R", "K"],
+  "words": [
+    {
+      "word": "TRUCKS",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "an automotive vehicle suitable for hauling",
+      "zh": "n. 卡車, 貨車, 對...進行交易, 來往, 實物工資, (供應市場的)蔬菜, 廢物, 廢話（truck的複數）"
+    },
+    {
+      "word": "STUCK",
+      "row": 1,
+      "col": 5,
+      "dir": "down",
+      "def": "put, fix, force, or implant",
+      "zh": "vt. 插進, 刺入, 釘住, 伸出, 貼上, 停止（stick的過去式和過去分詞）"
+    },
+    {
+      "word": "TRUCK",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "an automotive vehicle suitable for hauling",
+      "zh": "n. 卡車, 貨車, 對...進行交易, 來往, 實物工資, (供應市場的)蔬菜, 廢物, 廢話"
+    },
+    {
+      "word": "CUTS",
+      "row": 1,
+      "col": 3,
+      "dir": "down",
+      "def": "separate with or as if with an instrument",
+      "zh": "vt. 切, 割, 減少, 刺痛, 開闢, 雕刻, 刪節, 縮短, 停止, 排斥, 切斷, 關, 顯出（cut的第三人稱單數）"
+    },
+    {
+      "word": "SUCK",
+      "row": 4,
+      "col": 3,
+      "dir": "across",
+      "def": "draw into the mouth by creating a practical vacuum in the mouth",
+      "zh": "vt. 吸, 吮, 吸入, 吮吸, 吸收"
+    },
+    {
+      "word": "CUT",
+      "row": 3,
+      "col": 1,
+      "dir": "across",
+      "def": "separate with or as if with an instrument",
+      "zh": "vt. 切, 割, 減少, 刺痛, 開闢, 雕刻, 刪節, 縮短, 停止, 排斥, 切斷, 關, 顯出"
+    }
+  ],
+  "bonus": [
+    "CUR",
+    "RUT",
+    "TSK",
+    "UTS",
+    "CRUS",
+    "CURS",
+    "CURT",
+    "CUSK",
+    "RUCK",
+    "RUSK",
+    "RUST",
+    "RUTS",
+    "SCUT",
+    "TUCK",
+    "TURK",
+    "TUSK",
+    "CRUST",
+    "CURST",
+    "RUCKS",
+    "TUCKS",
+    "TURKS",
+    "STRUCK"
+  ]
 }

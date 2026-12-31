@@ -1,94 +1,94 @@
 {
-	"id": 242,
-	"letters": ["A", "E", "D", "B", "R", "R"],
-	"words": [
-		{
-			"word": "BARRED",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "prevent from entering; keep out",
-			"zh": "vt. 禁止, 阻擋, 妨礙（bar的過去式和過去分詞）"
-		},
-		{
-			"word": "READ",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "interpret something that is written or printed",
-			"zh": "v. 讀, 閱讀, 理解"
-		},
-		{
-			"word": "BAD",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "having undesirable or negative qualities",
-			"zh": "a. 壞的"
-		},
-		{
-			"word": "ARE",
-			"row": 4,
-			"col": 3,
-			"dir": "across",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "RED",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
-			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
-		},
-		{
-			"word": "BED",
-			"row": 5,
-			"col": 1,
-			"dir": "across",
-			"def": "a piece of furniture that provides a place to sleep",
-			"zh": "n. 床, 睡眠處, 河床, 底座, 路基, 一層"
-		}
-	],
-	"bonus": [
-		"ARB",
-		"BAR",
-		"BRA",
-		"BRR",
-		"DAB",
-		"DEB",
-		"EAR",
-		"ERA",
-		"ERR",
-		"RAD",
-		"REB",
-		"ABED",
-		"BADE",
-		"BARD",
-		"BARE",
-		"BEAD",
-		"BEAR",
-		"BRAD",
-		"BRAE",
-		"BRED",
-		"DARB",
-		"DARE",
-		"DEAR",
-		"DRAB",
-		"RARE",
-		"REAR",
-		"ARDEB",
-		"BARDE",
-		"BARED",
-		"BARER",
-		"BARRE",
-		"BEARD",
-		"BREAD",
-		"DARER",
-		"DEBAR",
-		"DREAR",
-		"RARED",
-		"REBAR"
-	]
+  "id": 242,
+  "letters": ["A", "E", "D", "B", "R", "R"],
+  "words": [
+    {
+      "word": "BARRED",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "prevent from entering; keep out",
+      "zh": "vt. 禁止, 阻擋, 妨礙（bar的過去式和過去分詞）"
+    },
+    {
+      "word": "READ",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "interpret something that is written or printed",
+      "zh": "v. 讀, 閱讀, 理解"
+    },
+    {
+      "word": "BAD",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "having undesirable or negative qualities",
+      "zh": "a. 壞的"
+    },
+    {
+      "word": "ARE",
+      "row": 4,
+      "col": 3,
+      "dir": "across",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "RED",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
+      "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
+    },
+    {
+      "word": "BED",
+      "row": 5,
+      "col": 1,
+      "dir": "across",
+      "def": "a piece of furniture that provides a place to sleep",
+      "zh": "n. 床, 睡眠處, 河床, 底座, 路基, 一層"
+    }
+  ],
+  "bonus": [
+    "ARB",
+    "BAR",
+    "BRA",
+    "BRR",
+    "DAB",
+    "DEB",
+    "EAR",
+    "ERA",
+    "ERR",
+    "RAD",
+    "REB",
+    "ABED",
+    "BADE",
+    "BARD",
+    "BARE",
+    "BEAD",
+    "BEAR",
+    "BRAD",
+    "BRAE",
+    "BRED",
+    "DARB",
+    "DARE",
+    "DEAR",
+    "DRAB",
+    "RARE",
+    "REAR",
+    "ARDEB",
+    "BARDE",
+    "BARED",
+    "BARER",
+    "BARRE",
+    "BEARD",
+    "BREAD",
+    "DARER",
+    "DEBAR",
+    "DREAR",
+    "RARED",
+    "REBAR"
+  ]
 }

@@ -1,81 +1,81 @@
 {
-	"id": 339,
-	"letters": ["K", "S", "T", "A", "E"],
-	"words": [
-		{
-			"word": "TAKES",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "get into one's hands, take physically",
-			"zh": "vt. 拿, 取, 抓, 帶領, 獲得, 就座, 接受, 吃, 吸引, 採取, 乘, 需要, 花費（take的第三人稱單數）"
-		},
-		{
-			"word": "STAKE",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "(law) a right or legal share of something; a financial involvement with something",
-			"zh": "n. 樁, 炮烙刑, 木柱, 賭注, 獎金"
-		},
-		{
-			"word": "TAKE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "get into one's hands, take physically",
-			"zh": "vt. 拿, 取, 抓, 帶領, 獲得, 就座, 接受, 吃, 吸引, 採取, 乘, 需要, 花費"
-		},
-		{
-			"word": "ASK",
-			"row": 1,
-			"col": 3,
-			"dir": "across",
-			"def": "inquire about",
-			"zh": "vi. 問, 要求"
-		},
-		{
-			"word": "SET",
-			"row": 5,
-			"col": 0,
-			"dir": "across",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		}
-	],
-	"bonus": [
-		"ATE",
-		"EAT",
-		"ETA",
-		"KAE",
-		"KAS",
-		"KAT",
-		"KEA",
-		"SAE",
-		"SAT",
-		"SEA",
-		"SKA",
-		"TAE",
-		"TAS",
-		"TEA",
-		"TSK",
-		"ATES",
-		"EAST",
-		"EATS",
-		"ETAS",
-		"KAES",
-		"KATS",
-		"KEAS",
-		"SAKE",
-		"SATE",
-		"SEAT",
-		"SETA",
-		"SKAT",
-		"TASK",
-		"TEAK",
-		"TEAS",
-		"SKATE",
-		"STEAK",
-		"TEAKS"
-	]
+  "id": 339,
+  "letters": ["K", "S", "T", "A", "E"],
+  "words": [
+    {
+      "word": "TAKES",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "get into one's hands, take physically",
+      "zh": "vt. 拿, 取, 抓, 帶領, 獲得, 就座, 接受, 吃, 吸引, 採取, 乘, 需要, 花費（take的第三人稱單數）"
+    },
+    {
+      "word": "STAKE",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "(law) a right or legal share of something; a financial involvement with something",
+      "zh": "n. 樁, 炮烙刑, 木柱, 賭注, 獎金"
+    },
+    {
+      "word": "TAKE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "get into one's hands, take physically",
+      "zh": "vt. 拿, 取, 抓, 帶領, 獲得, 就座, 接受, 吃, 吸引, 採取, 乘, 需要, 花費"
+    },
+    {
+      "word": "ASK",
+      "row": 1,
+      "col": 3,
+      "dir": "across",
+      "def": "inquire about",
+      "zh": "vi. 問, 要求"
+    },
+    {
+      "word": "SET",
+      "row": 5,
+      "col": 0,
+      "dir": "across",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    }
+  ],
+  "bonus": [
+    "ATE",
+    "EAT",
+    "ETA",
+    "KAE",
+    "KAS",
+    "KAT",
+    "KEA",
+    "SAE",
+    "SAT",
+    "SEA",
+    "SKA",
+    "TAE",
+    "TAS",
+    "TEA",
+    "TSK",
+    "ATES",
+    "EAST",
+    "EATS",
+    "ETAS",
+    "KAES",
+    "KATS",
+    "KEAS",
+    "SAKE",
+    "SATE",
+    "SEAT",
+    "SETA",
+    "SKAT",
+    "TASK",
+    "TEAK",
+    "TEAS",
+    "SKATE",
+    "STEAK",
+    "TEAKS"
+  ]
 }

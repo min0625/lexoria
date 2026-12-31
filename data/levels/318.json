@@ -1,39 +1,39 @@
 {
-	"id": 318,
-	"letters": ["M", "A", "D", "E"],
-	"words": [
-		{
-			"word": "DAME",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "informal terms for a (young) woman",
-			"zh": "n. 夫人"
-		},
-		{
-			"word": "MADE",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "engage in",
-			"zh": "vt. 製造, 安排, 創造, 構成, 使得, 產生, 造成, 整理, 佈置, 引起, 到達, 進行（make的過去式和過去分詞）"
-		},
-		{
-			"word": "DAM",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "a barrier constructed to contain the flow of water or to keep out the sea",
-			"zh": "n. 水壩, 障礙"
-		},
-		{
-			"word": "MAD",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "roused to anger",
-			"zh": "a. 瘋狂的, 發瘋的, 生氣的, 愚蠢的, 狂歡的"
-		}
-	],
-	"bonus": ["MAE", "MED", "MEAD"]
+  "id": 318,
+  "letters": ["M", "A", "D", "E"],
+  "words": [
+    {
+      "word": "DAME",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "informal terms for a (young) woman",
+      "zh": "n. 夫人"
+    },
+    {
+      "word": "MADE",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "engage in",
+      "zh": "vt. 製造, 安排, 創造, 構成, 使得, 產生, 造成, 整理, 佈置, 引起, 到達, 進行（make的過去式和過去分詞）"
+    },
+    {
+      "word": "DAM",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "a barrier constructed to contain the flow of water or to keep out the sea",
+      "zh": "n. 水壩, 障礙"
+    },
+    {
+      "word": "MAD",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "roused to anger",
+      "zh": "a. 瘋狂的, 發瘋的, 生氣的, 愚蠢的, 狂歡的"
+    }
+  ],
+  "bonus": ["MAE", "MED", "MEAD"]
 }

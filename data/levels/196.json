@@ -1,65 +1,65 @@
 {
-	"id": 196,
-	"letters": ["I", "L", "K", "S", "N"],
-	"words": [
-		{
-			"word": "LINKS",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "make a logical or causal connection",
-			"zh": "vt. 連結, 聯合, 挽住（link的第三人稱單數）"
-		},
-		{
-			"word": "SKIN",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "a natural protective body covering and site of the sense of touch",
-			"zh": "n. 皮膚, 皮"
-		},
-		{
-			"word": "SINK",
-			"row": 3,
-			"col": 4,
-			"dir": "down",
-			"def": "fall or descend to a lower place or level",
-			"zh": "vi. 下沉, 沉沒, 下陷, 減弱, 衰退, 消沉, 墮落, 滲透"
-		},
-		{
-			"word": "LINK",
-			"row": 3,
-			"col": 0,
-			"dir": "down",
-			"def": "make a logical or causal connection",
-			"zh": "vt. 連結, 聯合, 挽住"
-		},
-		{
-			"word": "SIN",
-			"row": 0,
-			"col": 2,
-			"dir": "across",
-			"def": "estrangement from god",
-			"zh": "n. 罪, 犯罪, 過失, 失禮"
-		}
-	],
-	"bonus": [
-		"ILK",
-		"INK",
-		"INS",
-		"KIN",
-		"LIN",
-		"LIS",
-		"NIL",
-		"SKI",
-		"ILKS",
-		"INKS",
-		"KILN",
-		"KINS",
-		"LINS",
-		"NILS",
-		"SILK",
-		"KILNS",
-		"SLINK"
-	]
+  "id": 196,
+  "letters": ["I", "L", "K", "S", "N"],
+  "words": [
+    {
+      "word": "LINKS",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "make a logical or causal connection",
+      "zh": "vt. 連結, 聯合, 挽住（link的第三人稱單數）"
+    },
+    {
+      "word": "SKIN",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "a natural protective body covering and site of the sense of touch",
+      "zh": "n. 皮膚, 皮"
+    },
+    {
+      "word": "SINK",
+      "row": 3,
+      "col": 4,
+      "dir": "down",
+      "def": "fall or descend to a lower place or level",
+      "zh": "vi. 下沉, 沉沒, 下陷, 減弱, 衰退, 消沉, 墮落, 滲透"
+    },
+    {
+      "word": "LINK",
+      "row": 3,
+      "col": 0,
+      "dir": "down",
+      "def": "make a logical or causal connection",
+      "zh": "vt. 連結, 聯合, 挽住"
+    },
+    {
+      "word": "SIN",
+      "row": 0,
+      "col": 2,
+      "dir": "across",
+      "def": "estrangement from god",
+      "zh": "n. 罪, 犯罪, 過失, 失禮"
+    }
+  ],
+  "bonus": [
+    "ILK",
+    "INK",
+    "INS",
+    "KIN",
+    "LIN",
+    "LIS",
+    "NIL",
+    "SKI",
+    "ILKS",
+    "INKS",
+    "KILN",
+    "KINS",
+    "LINS",
+    "NILS",
+    "SILK",
+    "KILNS",
+    "SLINK"
+  ]
 }

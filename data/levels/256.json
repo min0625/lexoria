@@ -1,67 +1,67 @@
 {
-	"id": 256,
-	"letters": ["L", "S", "S", "K", "L", "I"],
-	"words": [
-		{
-			"word": "SKILLS",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "an ability that has been acquired by training",
-			"zh": "n. 技術, 技巧, 技能, 熟練, 熟練工人（skill的複數）"
-		},
-		{
-			"word": "SKILL",
-			"row": 3,
-			"col": 5,
-			"dir": "down",
-			"def": "an ability that has been acquired by training",
-			"zh": "n. 技術, 技巧, 技能, 熟練, 熟練工人"
-		},
-		{
-			"word": "KILLS",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "cause to die; put to death, usually intentionally or knowingly",
-			"zh": "vt. 殺, 破壞, 消滅, 使終止, 抵消, 否決（kill的第三人稱單數）"
-		},
-		{
-			"word": "KISS",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "touch with the lips or press the lips (against someone's mouth or other body part) as an expression of love, greeting, etc.",
-			"zh": "vt. 吻"
-		},
-		{
-			"word": "KILL",
-			"row": 3,
-			"col": 1,
-			"dir": "down",
-			"def": "cause to die; put to death, usually intentionally or knowingly",
-			"zh": "vt. 殺, 破壞, 消滅, 使終止, 抵消, 否決"
-		},
-		{
-			"word": "ILL",
-			"row": 6,
-			"col": 3,
-			"dir": "across",
-			"def": "affected by an impairment of normal physical or mental function",
-			"zh": "a. 生病的, 邪惡的, 不吉利的, 敵意的, 不良的, 不順利的"
-		}
-	],
-	"bonus": [
-		"ILK",
-		"LIS",
-		"SIS",
-		"SKI",
-		"ILKS",
-		"ILLS",
-		"SILK",
-		"SILL",
-		"SKIS",
-		"SILKS",
-		"SILLS"
-	]
+  "id": 256,
+  "letters": ["L", "S", "S", "K", "L", "I"],
+  "words": [
+    {
+      "word": "SKILLS",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "an ability that has been acquired by training",
+      "zh": "n. 技術, 技巧, 技能, 熟練, 熟練工人（skill的複數）"
+    },
+    {
+      "word": "SKILL",
+      "row": 3,
+      "col": 5,
+      "dir": "down",
+      "def": "an ability that has been acquired by training",
+      "zh": "n. 技術, 技巧, 技能, 熟練, 熟練工人"
+    },
+    {
+      "word": "KILLS",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "cause to die; put to death, usually intentionally or knowingly",
+      "zh": "vt. 殺, 破壞, 消滅, 使終止, 抵消, 否決（kill的第三人稱單數）"
+    },
+    {
+      "word": "KISS",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "touch with the lips or press the lips (against someone's mouth or other body part) as an expression of love, greeting, etc.",
+      "zh": "vt. 吻"
+    },
+    {
+      "word": "KILL",
+      "row": 3,
+      "col": 1,
+      "dir": "down",
+      "def": "cause to die; put to death, usually intentionally or knowingly",
+      "zh": "vt. 殺, 破壞, 消滅, 使終止, 抵消, 否決"
+    },
+    {
+      "word": "ILL",
+      "row": 6,
+      "col": 3,
+      "dir": "across",
+      "def": "affected by an impairment of normal physical or mental function",
+      "zh": "a. 生病的, 邪惡的, 不吉利的, 敵意的, 不良的, 不順利的"
+    }
+  ],
+  "bonus": [
+    "ILK",
+    "LIS",
+    "SIS",
+    "SKI",
+    "ILKS",
+    "ILLS",
+    "SILK",
+    "SILL",
+    "SKIS",
+    "SILKS",
+    "SILLS"
+  ]
 }

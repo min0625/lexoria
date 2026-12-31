@@ -1,47 +1,47 @@
 {
-	"id": 130,
-	"letters": ["B", "S", "E", "D", "T"],
-	"words": [
-		{
-			"word": "DEBTS",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "the state of owing something (especially money)",
-			"zh": "n. 債務, 罪過（debt的複數）"
-		},
-		{
-			"word": "BEST",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "having desirable or positive qualities especially those suitable for a thing specified",
-			"zh": "a. 好的, 優良的, 上等的, 愉快的, 有益的, 好心的, 慈善的, 虔誠的（good的最高級）"
-		},
-		{
-			"word": "SET",
-			"row": 1,
-			"col": 2,
-			"dir": "across",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		},
-		{
-			"word": "BET",
-			"row": 3,
-			"col": 2,
-			"dir": "down",
-			"def": "maintain with or as if with a bet",
-			"zh": "v. 打賭"
-		},
-		{
-			"word": "BED",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "a piece of furniture that provides a place to sleep",
-			"zh": "n. 床, 睡眠處, 河床, 底座, 路基, 一層"
-		}
-	],
-	"bonus": ["DEB", "TED", "BEDS", "BETS", "DEBS", "DEBT", "TEDS"]
+  "id": 130,
+  "letters": ["B", "S", "E", "D", "T"],
+  "words": [
+    {
+      "word": "DEBTS",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "the state of owing something (especially money)",
+      "zh": "n. 債務, 罪過（debt的複數）"
+    },
+    {
+      "word": "BEST",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "having desirable or positive qualities especially those suitable for a thing specified",
+      "zh": "a. 好的, 優良的, 上等的, 愉快的, 有益的, 好心的, 慈善的, 虔誠的（good的最高級）"
+    },
+    {
+      "word": "SET",
+      "row": 1,
+      "col": 2,
+      "dir": "across",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    },
+    {
+      "word": "BET",
+      "row": 3,
+      "col": 2,
+      "dir": "down",
+      "def": "maintain with or as if with a bet",
+      "zh": "v. 打賭"
+    },
+    {
+      "word": "BED",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "a piece of furniture that provides a place to sleep",
+      "zh": "n. 床, 睡眠處, 河床, 底座, 路基, 一層"
+    }
+  ],
+  "bonus": ["DEB", "TED", "BEDS", "BETS", "DEBS", "DEBT", "TEDS"]
 }

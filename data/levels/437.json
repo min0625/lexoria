@@ -1,31 +1,31 @@
 {
-	"id": 437,
-	"letters": ["E", "O", "R", "P"],
-	"words": [
-		{
-			"word": "ROPE",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "a strong line",
-			"zh": "n. 繩, 索, 粗繩, 絞索, 決竅"
-		},
-		{
-			"word": "REP",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "informal abbreviation of `representative'",
-			"zh": "n. 代表, 業務代表（representative的口語）"
-		},
-		{
-			"word": "PRO",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "an athlete who plays for pay",
-			"zh": "n. 職業選手, 專家（professional的口語）"
-		}
-	],
-	"bonus": ["OPE", "ORE", "PER", "ROE", "PORE", "REPO"]
+  "id": 437,
+  "letters": ["E", "O", "R", "P"],
+  "words": [
+    {
+      "word": "ROPE",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "a strong line",
+      "zh": "n. 繩, 索, 粗繩, 絞索, 決竅"
+    },
+    {
+      "word": "REP",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "informal abbreviation of `representative'",
+      "zh": "n. 代表, 業務代表（representative的口語）"
+    },
+    {
+      "word": "PRO",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "an athlete who plays for pay",
+      "zh": "n. 職業選手, 專家（professional的口語）"
+    }
+  ],
+  "bonus": ["OPE", "ORE", "PER", "ROE", "PORE", "REPO"]
 }

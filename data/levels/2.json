@@ -1,23 +1,23 @@
 {
-	"id": 2,
-	"letters": ["W", "R", "A"],
-	"words": [
-		{
-			"word": "RAW",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "(used especially of commodities) being unprocessed or manufactured using only simple or minimal processes",
-			"zh": "a. 生的, 未加工的, 生疏的, 不成熟的, 陰冷的, 刺痛的, 擦掉皮的"
-		},
-		{
-			"word": "WAR",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "the waging of armed conflict against an enemy",
-			"zh": "n. 戰爭, 戰爭狀態, 戰術, 軍事, 衝突, 鬥爭, 競爭"
-		}
-	],
-	"bonus": []
+  "id": 2,
+  "letters": ["W", "R", "A"],
+  "words": [
+    {
+      "word": "RAW",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "(used especially of commodities) being unprocessed or manufactured using only simple or minimal processes",
+      "zh": "a. 生的, 未加工的, 生疏的, 不成熟的, 陰冷的, 刺痛的, 擦掉皮的"
+    },
+    {
+      "word": "WAR",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "the waging of armed conflict against an enemy",
+      "zh": "n. 戰爭, 戰爭狀態, 戰術, 軍事, 衝突, 鬥爭, 競爭"
+    }
+  ],
+  "bonus": []
 }

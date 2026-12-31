@@ -1,47 +1,47 @@
 {
-	"id": 167,
-	"letters": ["N", "C", "U", "O", "T"],
-	"words": [
-		{
-			"word": "COUNT",
-			"row": 0,
-			"col": 1,
-			"dir": "across",
-			"def": "determine the number or amount of",
-			"zh": "vt. 計算, 視為"
-		},
-		{
-			"word": "NOT",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "negation of a word or group of words",
-			"zh": "adv. 不, 非, 未"
-		},
-		{
-			"word": "OUT",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "away from home",
-			"zh": "adv. 在外, 熄滅, 出現"
-		},
-		{
-			"word": "CUT",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "separate with or as if with an instrument",
-			"zh": "vt. 切, 割, 減少, 刺痛, 開闢, 雕刻, 刪節, 縮短, 停止, 排斥, 切斷, 關, 顯出"
-		},
-		{
-			"word": "TON",
-			"row": 2,
-			"col": 4,
-			"dir": "across",
-			"def": "a United States unit of weight equivalent to 2000 pounds",
-			"zh": "n. 噸"
-		}
-	],
-	"bonus": ["CON", "COT", "NUT", "TUN", "CUNT", "UNCO", "UNTO"]
+  "id": 167,
+  "letters": ["N", "C", "U", "O", "T"],
+  "words": [
+    {
+      "word": "COUNT",
+      "row": 0,
+      "col": 1,
+      "dir": "across",
+      "def": "determine the number or amount of",
+      "zh": "vt. 計算, 視為"
+    },
+    {
+      "word": "NOT",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "negation of a word or group of words",
+      "zh": "adv. 不, 非, 未"
+    },
+    {
+      "word": "OUT",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "away from home",
+      "zh": "adv. 在外, 熄滅, 出現"
+    },
+    {
+      "word": "CUT",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "separate with or as if with an instrument",
+      "zh": "vt. 切, 割, 減少, 刺痛, 開闢, 雕刻, 刪節, 縮短, 停止, 排斥, 切斷, 關, 顯出"
+    },
+    {
+      "word": "TON",
+      "row": 2,
+      "col": 4,
+      "dir": "across",
+      "def": "a United States unit of weight equivalent to 2000 pounds",
+      "zh": "n. 噸"
+    }
+  ],
+  "bonus": ["CON", "COT", "NUT", "TUN", "CUNT", "UNCO", "UNTO"]
 }

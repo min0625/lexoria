@@ -1,39 +1,39 @@
 {
-	"id": 95,
-	"letters": ["E", "B", "T", "I"],
-	"words": [
-		{
-			"word": "BITE",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "to grip, cut off, or tear with or as if with the teeth or jaws",
-			"zh": "v. 咬, 刺痛, 穿透"
-		},
-		{
-			"word": "BIT",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "a small piece or quantity of something",
-			"zh": "n. 少量, 馬嚼子, 輔幣"
-		},
-		{
-			"word": "TIE",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "fasten or secure with a rope, string, or cord",
-			"zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
-		},
-		{
-			"word": "BET",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "maintain with or as if with a bet",
-			"zh": "v. 打賭"
-		}
-	],
-	"bonus": []
+  "id": 95,
+  "letters": ["E", "B", "T", "I"],
+  "words": [
+    {
+      "word": "BITE",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "to grip, cut off, or tear with or as if with the teeth or jaws",
+      "zh": "v. 咬, 刺痛, 穿透"
+    },
+    {
+      "word": "BIT",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "a small piece or quantity of something",
+      "zh": "n. 少量, 馬嚼子, 輔幣"
+    },
+    {
+      "word": "TIE",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "fasten or secure with a rope, string, or cord",
+      "zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
+    },
+    {
+      "word": "BET",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "maintain with or as if with a bet",
+      "zh": "v. 打賭"
+    }
+  ],
+  "bonus": []
 }

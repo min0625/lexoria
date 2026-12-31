@@ -1,39 +1,39 @@
 {
-	"id": 155,
-	"letters": ["S", "T", "S", "T", "E"],
-	"words": [
-		{
-			"word": "TESTS",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "put to the test, as for its quality, or give experimental use to",
-			"zh": "vt. 測試, 試驗, 化驗（test的第三人稱單數）"
-		},
-		{
-			"word": "SETS",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整（set的第三人稱單數）"
-		},
-		{
-			"word": "TEST",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "put to the test, as for its quality, or give experimental use to",
-			"zh": "vt. 測試, 試驗, 化驗"
-		},
-		{
-			"word": "SET",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		}
-	],
-	"bonus": ["ESS", "TET", "SETT", "STET", "TETS", "SETTS", "STETS"]
+  "id": 155,
+  "letters": ["S", "T", "S", "T", "E"],
+  "words": [
+    {
+      "word": "TESTS",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "put to the test, as for its quality, or give experimental use to",
+      "zh": "vt. 測試, 試驗, 化驗（test的第三人稱單數）"
+    },
+    {
+      "word": "SETS",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整（set的第三人稱單數）"
+    },
+    {
+      "word": "TEST",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "put to the test, as for its quality, or give experimental use to",
+      "zh": "vt. 測試, 試驗, 化驗"
+    },
+    {
+      "word": "SET",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    }
+  ],
+  "bonus": ["ESS", "TET", "SETT", "STET", "TETS", "SETTS", "STETS"]
 }

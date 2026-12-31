@@ -1,31 +1,31 @@
 {
-	"id": 93,
-	"letters": ["B", "A", "S", "R"],
-	"words": [
-		{
-			"word": "BARS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a room or establishment where alcoholic drinks are served over a counter",
-			"zh": "n. 條, 棒, 酒吧, 柵, 障礙物（bar的複數）"
-		},
-		{
-			"word": "ABS",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "the muscles of the abdomen",
-			"zh": "n. 腹肌"
-		},
-		{
-			"word": "BAR",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "a room or establishment where alcoholic drinks are served over a counter",
-			"zh": "n. 條, 棒, 酒吧, 柵, 障礙物"
-		}
-	],
-	"bonus": ["ARB", "ARS", "BAS", "BRA", "RAS", "SAB", "ARBS", "BRAS"]
+  "id": 93,
+  "letters": ["B", "A", "S", "R"],
+  "words": [
+    {
+      "word": "BARS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a room or establishment where alcoholic drinks are served over a counter",
+      "zh": "n. 條, 棒, 酒吧, 柵, 障礙物（bar的複數）"
+    },
+    {
+      "word": "ABS",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "the muscles of the abdomen",
+      "zh": "n. 腹肌"
+    },
+    {
+      "word": "BAR",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "a room or establishment where alcoholic drinks are served over a counter",
+      "zh": "n. 條, 棒, 酒吧, 柵, 障礙物"
+    }
+  ],
+  "bonus": ["ARB", "ARS", "BAS", "BRA", "RAS", "SAB", "ARBS", "BRAS"]
 }

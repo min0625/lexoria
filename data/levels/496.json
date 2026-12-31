@@ -1,62 +1,62 @@
 {
-	"id": 496,
-	"letters": ["E", "C", "D", "R", "I"],
-	"words": [
-		{
-			"word": "CRIED",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "shed tears because of sadness, rage, or pain",
-			"zh": "vi. 哭, 叫, 喊（cry的過去式和過去分詞）"
-		},
-		{
-			"word": "RIDE",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "sit and travel on the back of animal, usually while controlling its motions",
-			"zh": "vt. 騎, 乘坐, 壓迫, 控制"
-		},
-		{
-			"word": "RED",
-			"row": 3,
-			"col": 1,
-			"dir": "across",
-			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
-			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
-		},
-		{
-			"word": "ICE",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "water frozen in the solid state",
-			"zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
-		},
-		{
-			"word": "DIE",
-			"row": 3,
-			"col": 3,
-			"dir": "down",
-			"def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
-			"zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
-		}
-	],
-	"bonus": [
-		"IRE",
-		"REC",
-		"REI",
-		"RID",
-		"CEDI",
-		"CIRE",
-		"DICE",
-		"DIRE",
-		"ICED",
-		"IRED",
-		"RICE",
-		"CIDER",
-		"DICER",
-		"RICED"
-	]
+  "id": 496,
+  "letters": ["E", "C", "D", "R", "I"],
+  "words": [
+    {
+      "word": "CRIED",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "shed tears because of sadness, rage, or pain",
+      "zh": "vi. 哭, 叫, 喊（cry的過去式和過去分詞）"
+    },
+    {
+      "word": "RIDE",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "sit and travel on the back of animal, usually while controlling its motions",
+      "zh": "vt. 騎, 乘坐, 壓迫, 控制"
+    },
+    {
+      "word": "RED",
+      "row": 3,
+      "col": 1,
+      "dir": "across",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
+      "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
+    },
+    {
+      "word": "ICE",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "water frozen in the solid state",
+      "zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
+    },
+    {
+      "word": "DIE",
+      "row": 3,
+      "col": 3,
+      "dir": "down",
+      "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
+      "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
+    }
+  ],
+  "bonus": [
+    "IRE",
+    "REC",
+    "REI",
+    "RID",
+    "CEDI",
+    "CIRE",
+    "DICE",
+    "DIRE",
+    "ICED",
+    "IRED",
+    "RICE",
+    "CIDER",
+    "DICER",
+    "RICED"
+  ]
 }

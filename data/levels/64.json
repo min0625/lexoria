@@ -1,39 +1,39 @@
 {
-	"id": 64,
-	"letters": ["B", "R", "A", "E"],
-	"words": [
-		{
-			"word": "BEAR",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "put up with something or somebody unpleasant",
-			"zh": "vt. 忍受, 支承, 產生, 懷有, 通過賣空使跌價"
-		},
-		{
-			"word": "ARE",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "BAR",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "a room or establishment where alcoholic drinks are served over a counter",
-			"zh": "n. 條, 棒, 酒吧, 柵, 障礙物"
-		},
-		{
-			"word": "ERA",
-			"row": 1,
-			"col": 3,
-			"dir": "down",
-			"def": "a period marked by distinctive character or reckoned from a fixed point or event",
-			"zh": "n. 時代, 紀元, 時期"
-		}
-	],
-	"bonus": ["ARB", "BRA", "EAR", "REB", "BARE", "BRAE"]
+  "id": 64,
+  "letters": ["B", "R", "A", "E"],
+  "words": [
+    {
+      "word": "BEAR",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "put up with something or somebody unpleasant",
+      "zh": "vt. 忍受, 支承, 產生, 懷有, 通過賣空使跌價"
+    },
+    {
+      "word": "ARE",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "BAR",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "a room or establishment where alcoholic drinks are served over a counter",
+      "zh": "n. 條, 棒, 酒吧, 柵, 障礙物"
+    },
+    {
+      "word": "ERA",
+      "row": 1,
+      "col": 3,
+      "dir": "down",
+      "def": "a period marked by distinctive character or reckoned from a fixed point or event",
+      "zh": "n. 時代, 紀元, 時期"
+    }
+  ],
+  "bonus": ["ARB", "BRA", "EAR", "REB", "BARE", "BRAE"]
 }

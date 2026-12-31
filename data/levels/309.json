@@ -1,39 +1,39 @@
 {
-	"id": 309,
-	"letters": ["N", "T", "S", "E"],
-	"words": [
-		{
-			"word": "NEST",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a structure in which animals lay eggs or give birth to their young",
-			"zh": "n. 巢, 窩, 休息所, 隱匿處"
-		},
-		{
-			"word": "SENT",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "cause to go somewhere",
-			"zh": "vt. 傳送, 使進入, 寄, 派遣, 發射, 使陷於（send的過去式和過去分詞）"
-		},
-		{
-			"word": "TEN",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "being one more than nine",
-			"zh": "num. 十, 十個"
-		},
-		{
-			"word": "SET",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		}
-	],
-	"bonus": ["ENS", "NET", "SEN", "NETS", "TENS"]
+  "id": 309,
+  "letters": ["N", "T", "S", "E"],
+  "words": [
+    {
+      "word": "NEST",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a structure in which animals lay eggs or give birth to their young",
+      "zh": "n. 巢, 窩, 休息所, 隱匿處"
+    },
+    {
+      "word": "SENT",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "cause to go somewhere",
+      "zh": "vt. 傳送, 使進入, 寄, 派遣, 發射, 使陷於（send的過去式和過去分詞）"
+    },
+    {
+      "word": "TEN",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "being one more than nine",
+      "zh": "num. 十, 十個"
+    },
+    {
+      "word": "SET",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    }
+  ],
+  "bonus": ["ENS", "NET", "SEN", "NETS", "TENS"]
 }

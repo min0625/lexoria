@@ -1,81 +1,81 @@
 {
-	"id": 306,
-	"letters": ["R", "E", "A", "L", "C", "E"],
-	"words": [
-		{
-			"word": "CEREAL",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "grass whose starchy grains are used as food: wheat; rice; rye; oats; maize; buckwheat; millet",
-			"zh": "n. 穀類食品, 穀類植物"
-		},
-		{
-			"word": "REAL",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "being or occurring in fact or actuality; having verified existence; not illusory",
-			"zh": "a. 真的, 真實的, 實際的, 實在的, 不動(產)的, 實數的"
-		},
-		{
-			"word": "CARE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "feel concern or interest",
-			"zh": "vi. 關心, 介意"
-		},
-		{
-			"word": "CAR",
-			"row": 0,
-			"col": 3,
-			"dir": "across",
-			"def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
-			"zh": "n. 汽車, 客車"
-		},
-		{
-			"word": "ARE",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		}
-	],
-	"bonus": [
-		"ACE",
-		"ALE",
-		"ARC",
-		"CEE",
-		"CEL",
-		"EAR",
-		"EEL",
-		"ERA",
-		"ERE",
-		"LAC",
-		"LAR",
-		"LEA",
-		"LEE",
-		"REC",
-		"REE",
-		"ACRE",
-		"ALEC",
-		"ALEE",
-		"CARL",
-		"CERE",
-		"EARL",
-		"LACE",
-		"LEAR",
-		"LEER",
-		"RACE",
-		"RALE",
-		"REEL",
-		"CARLE",
-		"CLEAR",
-		"CREEL",
-		"LACER",
-		"LAREE",
-		"RELACE"
-	]
+  "id": 306,
+  "letters": ["R", "E", "A", "L", "C", "E"],
+  "words": [
+    {
+      "word": "CEREAL",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "grass whose starchy grains are used as food: wheat; rice; rye; oats; maize; buckwheat; millet",
+      "zh": "n. 穀類食品, 穀類植物"
+    },
+    {
+      "word": "REAL",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "being or occurring in fact or actuality; having verified existence; not illusory",
+      "zh": "a. 真的, 真實的, 實際的, 實在的, 不動(產)的, 實數的"
+    },
+    {
+      "word": "CARE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "feel concern or interest",
+      "zh": "vi. 關心, 介意"
+    },
+    {
+      "word": "CAR",
+      "row": 0,
+      "col": 3,
+      "dir": "across",
+      "def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
+      "zh": "n. 汽車, 客車"
+    },
+    {
+      "word": "ARE",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    }
+  ],
+  "bonus": [
+    "ACE",
+    "ALE",
+    "ARC",
+    "CEE",
+    "CEL",
+    "EAR",
+    "EEL",
+    "ERA",
+    "ERE",
+    "LAC",
+    "LAR",
+    "LEA",
+    "LEE",
+    "REC",
+    "REE",
+    "ACRE",
+    "ALEC",
+    "ALEE",
+    "CARL",
+    "CERE",
+    "EARL",
+    "LACE",
+    "LEAR",
+    "LEER",
+    "RACE",
+    "RALE",
+    "REEL",
+    "CARLE",
+    "CLEAR",
+    "CREEL",
+    "LACER",
+    "LAREE",
+    "RELACE"
+  ]
 }

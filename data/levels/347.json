@@ -1,87 +1,87 @@
 {
-	"id": 347,
-	"letters": ["A", "E", "G", "R", "R", "N"],
-	"words": [
-		{
-			"word": "RANGER",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "an official who is responsible for managing and protecting an area of forest",
-			"zh": "n. 王室守林人, 騎警, 漫遊者"
-		},
-		{
-			"word": "RANGE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "an area in which something acts or operates or has power or control:",
-			"zh": "n. 排, 行, 山脈, 範圍, 行列, 射程"
-		},
-		{
-			"word": "NEAR",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "not far distant in time or space or degree or circumstances",
-			"zh": "a. 近的, 近親的, 近似的"
-		},
-		{
-			"word": "AGE",
-			"row": 1,
-			"col": 3,
-			"dir": "across",
-			"def": "how long something has existed",
-			"zh": "n. 年齡, 老年, 成年, 壽命, 時代, 時期"
-		},
-		{
-			"word": "ARE",
-			"row": 2,
-			"col": 5,
-			"dir": "across",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "RAN",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "move fast by using one's feet, with one foot off the ground at any given time",
-			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延（run的過去式）"
-		}
-	],
-	"bonus": [
-		"ANE",
-		"EAR",
-		"ENG",
-		"ERA",
-		"ERG",
-		"ERN",
-		"ERR",
-		"GAE",
-		"GAN",
-		"GAR",
-		"GEN",
-		"NAE",
-		"NAG",
-		"RAG",
-		"REG",
-		"AGER",
-		"EARN",
-		"GAEN",
-		"GANE",
-		"GEAR",
-		"GNAR",
-		"GRAN",
-		"RAGE",
-		"RANG",
-		"RARE",
-		"REAR",
-		"ANGER",
-		"GNARR",
-		"REGNA",
-		"RERAN",
-		"GARNER"
-	]
+  "id": 347,
+  "letters": ["A", "E", "G", "R", "R", "N"],
+  "words": [
+    {
+      "word": "RANGER",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "an official who is responsible for managing and protecting an area of forest",
+      "zh": "n. 王室守林人, 騎警, 漫遊者"
+    },
+    {
+      "word": "RANGE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "an area in which something acts or operates or has power or control:",
+      "zh": "n. 排, 行, 山脈, 範圍, 行列, 射程"
+    },
+    {
+      "word": "NEAR",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "not far distant in time or space or degree or circumstances",
+      "zh": "a. 近的, 近親的, 近似的"
+    },
+    {
+      "word": "AGE",
+      "row": 1,
+      "col": 3,
+      "dir": "across",
+      "def": "how long something has existed",
+      "zh": "n. 年齡, 老年, 成年, 壽命, 時代, 時期"
+    },
+    {
+      "word": "ARE",
+      "row": 2,
+      "col": 5,
+      "dir": "across",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "RAN",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "move fast by using one's feet, with one foot off the ground at any given time",
+      "zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延（run的過去式）"
+    }
+  ],
+  "bonus": [
+    "ANE",
+    "EAR",
+    "ENG",
+    "ERA",
+    "ERG",
+    "ERN",
+    "ERR",
+    "GAE",
+    "GAN",
+    "GAR",
+    "GEN",
+    "NAE",
+    "NAG",
+    "RAG",
+    "REG",
+    "AGER",
+    "EARN",
+    "GAEN",
+    "GANE",
+    "GEAR",
+    "GNAR",
+    "GRAN",
+    "RAGE",
+    "RANG",
+    "RARE",
+    "REAR",
+    "ANGER",
+    "GNARR",
+    "REGNA",
+    "RERAN",
+    "GARNER"
+  ]
 }

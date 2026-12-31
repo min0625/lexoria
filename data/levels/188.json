@@ -1,47 +1,47 @@
 {
-	"id": 188,
-	"letters": ["F", "W", "L", "S", "A"],
-	"words": [
-		{
-			"word": "FLAWS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "an imperfection in an object or machine",
-			"zh": "n. 缺點, 裂紋, 瑕疵, 一陣狂風（flaw的複數）"
-		},
-		{
-			"word": "LAWS",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "the collection of rules imposed by authority",
-			"zh": "n. 法律, 法則, 定律, 法律的制約, 法學, 司法界, 訴訟（law的複數）"
-		},
-		{
-			"word": "WAS",
-			"row": 4,
-			"col": 1,
-			"dir": "across",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的過去式）"
-		},
-		{
-			"word": "SAW",
-			"row": 4,
-			"col": 3,
-			"dir": "down",
-			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去式）"
-		},
-		{
-			"word": "LAW",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "the collection of rules imposed by authority",
-			"zh": "n. 法律, 法則, 定律, 法律的制約, 法學, 司法界, 訴訟"
-		}
-	],
-	"bonus": ["ALS", "AWL", "FAS", "LAS", "SAL", "AWLS", "FLAW", "SLAW"]
+  "id": 188,
+  "letters": ["F", "W", "L", "S", "A"],
+  "words": [
+    {
+      "word": "FLAWS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "an imperfection in an object or machine",
+      "zh": "n. 缺點, 裂紋, 瑕疵, 一陣狂風（flaw的複數）"
+    },
+    {
+      "word": "LAWS",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "the collection of rules imposed by authority",
+      "zh": "n. 法律, 法則, 定律, 法律的制約, 法學, 司法界, 訴訟（law的複數）"
+    },
+    {
+      "word": "WAS",
+      "row": 4,
+      "col": 1,
+      "dir": "across",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的過去式）"
+    },
+    {
+      "word": "SAW",
+      "row": 4,
+      "col": 3,
+      "dir": "down",
+      "def": "perceive by sight or have the power to perceive by sight",
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去式）"
+    },
+    {
+      "word": "LAW",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "the collection of rules imposed by authority",
+      "zh": "n. 法律, 法則, 定律, 法律的制約, 法學, 司法界, 訴訟"
+    }
+  ],
+  "bonus": ["ALS", "AWL", "FAS", "LAS", "SAL", "AWLS", "FLAW", "SLAW"]
 }

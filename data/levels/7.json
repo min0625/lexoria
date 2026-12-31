@@ -1,23 +1,23 @@
 {
-	"id": 7,
-	"letters": ["W", "A", "S"],
-	"words": [
-		{
-			"word": "WAS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的過去式）"
-		},
-		{
-			"word": "SAW",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去式）"
-		}
-	],
-	"bonus": []
+  "id": 7,
+  "letters": ["W", "A", "S"],
+  "words": [
+    {
+      "word": "WAS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的過去式）"
+    },
+    {
+      "word": "SAW",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "perceive by sight or have the power to perceive by sight",
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去式）"
+    }
+  ],
+  "bonus": []
 }

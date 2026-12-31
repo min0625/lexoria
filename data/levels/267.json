@@ -1,63 +1,63 @@
 {
-	"id": 267,
-	"letters": ["E", "E", "T", "D", "T", "S"],
-	"words": [
-		{
-			"word": "TESTED",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "put to the test, as for its quality, or give experimental use to",
-			"zh": "vt. 測試, 試驗, 化驗（test的過去式和過去分詞）"
-		},
-		{
-			"word": "SEED",
-			"row": 1,
-			"col": 4,
-			"dir": "down",
-			"def": "a small hard fruit",
-			"zh": "n. 種子, 籽, 萌芽, 子孫, 精液"
-		},
-		{
-			"word": "TEST",
-			"row": 2,
-			"col": 0,
-			"dir": "down",
-			"def": "put to the test, as for its quality, or give experimental use to",
-			"zh": "vt. 測試, 試驗, 化驗"
-		},
-		{
-			"word": "SET",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		},
-		{
-			"word": "SEE",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
-		}
-	],
-	"bonus": [
-		"DEE",
-		"TED",
-		"TEE",
-		"TET",
-		"DEES",
-		"DEET",
-		"SETT",
-		"STET",
-		"TEDS",
-		"TEED",
-		"TEES",
-		"TETS",
-		"DEETS",
-		"STEED",
-		"DETEST"
-	]
+  "id": 267,
+  "letters": ["E", "E", "T", "D", "T", "S"],
+  "words": [
+    {
+      "word": "TESTED",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "put to the test, as for its quality, or give experimental use to",
+      "zh": "vt. 測試, 試驗, 化驗（test的過去式和過去分詞）"
+    },
+    {
+      "word": "SEED",
+      "row": 1,
+      "col": 4,
+      "dir": "down",
+      "def": "a small hard fruit",
+      "zh": "n. 種子, 籽, 萌芽, 子孫, 精液"
+    },
+    {
+      "word": "TEST",
+      "row": 2,
+      "col": 0,
+      "dir": "down",
+      "def": "put to the test, as for its quality, or give experimental use to",
+      "zh": "vt. 測試, 試驗, 化驗"
+    },
+    {
+      "word": "SET",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    },
+    {
+      "word": "SEE",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "perceive by sight or have the power to perceive by sight",
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
+    }
+  ],
+  "bonus": [
+    "DEE",
+    "TED",
+    "TEE",
+    "TET",
+    "DEES",
+    "DEET",
+    "SETT",
+    "STET",
+    "TEDS",
+    "TEED",
+    "TEES",
+    "TETS",
+    "DEETS",
+    "STEED",
+    "DETEST"
+  ]
 }

@@ -1,31 +1,31 @@
 {
-	"id": 90,
-	"letters": ["U", "S", "H", "B"],
-	"words": [
-		{
-			"word": "BUSH",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "a low woody perennial plant usually having several major stems",
-			"zh": "n. 矮樹叢"
-		},
-		{
-			"word": "SUB",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "be a substitute",
-			"zh": "vt. 替代, 轉包"
-		},
-		{
-			"word": "BUS",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "a vehicle carrying many passengers; used for public transport",
-			"zh": "n. 公共汽車"
-		}
-	],
-	"bonus": ["HUB", "HUBS"]
+  "id": 90,
+  "letters": ["U", "S", "H", "B"],
+  "words": [
+    {
+      "word": "BUSH",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "a low woody perennial plant usually having several major stems",
+      "zh": "n. 矮樹叢"
+    },
+    {
+      "word": "SUB",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "be a substitute",
+      "zh": "vt. 替代, 轉包"
+    },
+    {
+      "word": "BUS",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "a vehicle carrying many passengers; used for public transport",
+      "zh": "n. 公共汽車"
+    }
+  ],
+  "bonus": ["HUB", "HUBS"]
 }

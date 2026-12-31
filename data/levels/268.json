@@ -1,77 +1,77 @@
 {
-	"id": 268,
-	"letters": ["P", "I", "E", "D", "K", "C"],
-	"words": [
-		{
-			"word": "PICKED",
-			"row": 1,
-			"col": 2,
-			"dir": "across",
-			"def": "select carefully from a group",
-			"zh": "v. 摘, 掘, 鑿, 挖, 挑選（pick的過去式和過去分詞）"
-		},
-		{
-			"word": "PICK",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "select carefully from a group",
-			"zh": "v. 摘, 掘, 鑿, 挖, 挑選"
-		},
-		{
-			"word": "DECK",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "any of various platforms built into a vessel",
-			"zh": "n. 甲板, (汽車後部的)行李倉"
-		},
-		{
-			"word": "DIE",
-			"row": 1,
-			"col": 7,
-			"dir": "down",
-			"def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
-			"zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
-		},
-		{
-			"word": "ICE",
-			"row": 3,
-			"col": 5,
-			"dir": "across",
-			"def": "water frozen in the solid state",
-			"zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
-		},
-		{
-			"word": "KID",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "a young person of either sex",
-			"zh": "n. 小山羊, 小山羊肉, 小孩, 欺騙"
-		}
-	],
-	"bonus": [
-		"CEP",
-		"DIP",
-		"ICK",
-		"KEP",
-		"KIP",
-		"PEC",
-		"PED",
-		"PIC",
-		"PIE",
-		"CEDI",
-		"DICE",
-		"DICK",
-		"DIKE",
-		"EPIC",
-		"ICED",
-		"KEPI",
-		"PECK",
-		"PICE",
-		"PIED",
-		"PIKE",
-		"PIKED"
-	]
+  "id": 268,
+  "letters": ["P", "I", "E", "D", "K", "C"],
+  "words": [
+    {
+      "word": "PICKED",
+      "row": 1,
+      "col": 2,
+      "dir": "across",
+      "def": "select carefully from a group",
+      "zh": "v. 摘, 掘, 鑿, 挖, 挑選（pick的過去式和過去分詞）"
+    },
+    {
+      "word": "PICK",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "select carefully from a group",
+      "zh": "v. 摘, 掘, 鑿, 挖, 挑選"
+    },
+    {
+      "word": "DECK",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "any of various platforms built into a vessel",
+      "zh": "n. 甲板, (汽車後部的)行李倉"
+    },
+    {
+      "word": "DIE",
+      "row": 1,
+      "col": 7,
+      "dir": "down",
+      "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
+      "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
+    },
+    {
+      "word": "ICE",
+      "row": 3,
+      "col": 5,
+      "dir": "across",
+      "def": "water frozen in the solid state",
+      "zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
+    },
+    {
+      "word": "KID",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "a young person of either sex",
+      "zh": "n. 小山羊, 小山羊肉, 小孩, 欺騙"
+    }
+  ],
+  "bonus": [
+    "CEP",
+    "DIP",
+    "ICK",
+    "KEP",
+    "KIP",
+    "PEC",
+    "PED",
+    "PIC",
+    "PIE",
+    "CEDI",
+    "DICE",
+    "DICK",
+    "DIKE",
+    "EPIC",
+    "ICED",
+    "KEPI",
+    "PECK",
+    "PICE",
+    "PIED",
+    "PIKE",
+    "PIKED"
+  ]
 }

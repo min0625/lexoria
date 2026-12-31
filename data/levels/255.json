@@ -1,73 +1,73 @@
 {
-	"id": 255,
-	"letters": ["C", "E", "K", "P", "A", "D"],
-	"words": [
-		{
-			"word": "PACKED",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "arrange in a container",
-			"zh": "vt. 包裝, 捆紮, 塞滿, 壓緊, 挑選（pack的過去式和過去分詞）"
-		},
-		{
-			"word": "CAKE",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "a block of solid substance (such as soap or wax)",
-			"zh": "n. 蛋糕, 塊, 餅"
-		},
-		{
-			"word": "PACK",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "arrange in a container",
-			"zh": "vt. 包裝, 捆紮, 塞滿, 壓緊, 挑選"
-		},
-		{
-			"word": "PEAK",
-			"row": 5,
-			"col": 0,
-			"dir": "across",
-			"def": "the most extreme possible amount or value",
-			"zh": "n. 山峰, 巔, 山頂, 頂點, 尖峰, 帽舌"
-		},
-		{
-			"word": "CAP",
-			"row": 0,
-			"col": 1,
-			"dir": "across",
-			"def": "a tight-fitting headdress",
-			"zh": "n. 蓋子, 帽子"
-		}
-	],
-	"bonus": [
-		"ACE",
-		"APE",
-		"CAD",
-		"CEP",
-		"DAK",
-		"DAP",
-		"KAE",
-		"KEA",
-		"KEP",
-		"PAC",
-		"PAD",
-		"PEA",
-		"PEC",
-		"PED",
-		"ACED",
-		"APED",
-		"CADE",
-		"CAPE",
-		"DACE",
-		"DECK",
-		"PACE",
-		"PECK",
-		"CAKED",
-		"CAPED",
-		"PACED"
-	]
+  "id": 255,
+  "letters": ["C", "E", "K", "P", "A", "D"],
+  "words": [
+    {
+      "word": "PACKED",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "arrange in a container",
+      "zh": "vt. 包裝, 捆紮, 塞滿, 壓緊, 挑選（pack的過去式和過去分詞）"
+    },
+    {
+      "word": "CAKE",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "a block of solid substance (such as soap or wax)",
+      "zh": "n. 蛋糕, 塊, 餅"
+    },
+    {
+      "word": "PACK",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "arrange in a container",
+      "zh": "vt. 包裝, 捆紮, 塞滿, 壓緊, 挑選"
+    },
+    {
+      "word": "PEAK",
+      "row": 5,
+      "col": 0,
+      "dir": "across",
+      "def": "the most extreme possible amount or value",
+      "zh": "n. 山峰, 巔, 山頂, 頂點, 尖峰, 帽舌"
+    },
+    {
+      "word": "CAP",
+      "row": 0,
+      "col": 1,
+      "dir": "across",
+      "def": "a tight-fitting headdress",
+      "zh": "n. 蓋子, 帽子"
+    }
+  ],
+  "bonus": [
+    "ACE",
+    "APE",
+    "CAD",
+    "CEP",
+    "DAK",
+    "DAP",
+    "KAE",
+    "KEA",
+    "KEP",
+    "PAC",
+    "PAD",
+    "PEA",
+    "PEC",
+    "PED",
+    "ACED",
+    "APED",
+    "CADE",
+    "CAPE",
+    "DACE",
+    "DECK",
+    "PACE",
+    "PECK",
+    "CAKED",
+    "CAPED",
+    "PACED"
+  ]
 }

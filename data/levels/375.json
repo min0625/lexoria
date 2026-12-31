@@ -1,58 +1,58 @@
 {
-	"id": 375,
-	"letters": ["E", "T", "S", "Y", "P"],
-	"words": [
-		{
-			"word": "TYPES",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a subdivision of a particular kind of thing",
-			"zh": "n. 型別, 樣式, 典型, 榜樣, 標誌, 符號, 型, 式（type的複數）"
-		},
-		{
-			"word": "YET",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "up to the present time",
-			"zh": "adv. 還, 尚, 仍然, 已經, 然而"
-		},
-		{
-			"word": "YES",
-			"row": 1,
-			"col": 3,
-			"dir": "down",
-			"def": "an affirmative",
-			"zh": "n. 是, 同意"
-		},
-		{
-			"word": "SET",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		}
-	],
-	"bonus": [
-		"PES",
-		"PET",
-		"PYE",
-		"SPY",
-		"STY",
-		"TYE",
-		"YEP",
-		"ESPY",
-		"PEST",
-		"PETS",
-		"PYES",
-		"SEPT",
-		"STEP",
-		"STEY",
-		"STYE",
-		"TYES",
-		"TYPE",
-		"PESTY"
-	]
+  "id": 375,
+  "letters": ["E", "T", "S", "Y", "P"],
+  "words": [
+    {
+      "word": "TYPES",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a subdivision of a particular kind of thing",
+      "zh": "n. 型別, 樣式, 典型, 榜樣, 標誌, 符號, 型, 式（type的複數）"
+    },
+    {
+      "word": "YET",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "up to the present time",
+      "zh": "adv. 還, 尚, 仍然, 已經, 然而"
+    },
+    {
+      "word": "YES",
+      "row": 1,
+      "col": 3,
+      "dir": "down",
+      "def": "an affirmative",
+      "zh": "n. 是, 同意"
+    },
+    {
+      "word": "SET",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    }
+  ],
+  "bonus": [
+    "PES",
+    "PET",
+    "PYE",
+    "SPY",
+    "STY",
+    "TYE",
+    "YEP",
+    "ESPY",
+    "PEST",
+    "PETS",
+    "PYES",
+    "SEPT",
+    "STEP",
+    "STEY",
+    "STYE",
+    "TYES",
+    "TYPE",
+    "PESTY"
+  ]
 }

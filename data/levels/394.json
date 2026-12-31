@@ -1,31 +1,31 @@
 {
-	"id": 394,
-	"letters": ["O", "E", "S", "D"],
-	"words": [
-		{
-			"word": "DOSE",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a measured portion of medicine taken at any one time",
-			"zh": "n. 劑量, 服用量"
-		},
-		{
-			"word": "DOES",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "engage in",
-			"zh": "v. 做, 進行, 完成（do的第三人稱單數）"
-		},
-		{
-			"word": "DOE",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "mature female of mammals of which the male is called `buck'",
-			"zh": "n. 母鹿, 雌兔"
-		}
-	],
-	"bonus": ["DOS", "ODE", "ODS", "OES", "OSE", "SOD", "ODES"]
+  "id": 394,
+  "letters": ["O", "E", "S", "D"],
+  "words": [
+    {
+      "word": "DOSE",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a measured portion of medicine taken at any one time",
+      "zh": "n. 劑量, 服用量"
+    },
+    {
+      "word": "DOES",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "engage in",
+      "zh": "v. 做, 進行, 完成（do的第三人稱單數）"
+    },
+    {
+      "word": "DOE",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "mature female of mammals of which the male is called `buck'",
+      "zh": "n. 母鹿, 雌兔"
+    }
+  ],
+  "bonus": ["DOS", "ODE", "ODS", "OES", "OSE", "SOD", "ODES"]
 }

@@ -1,84 +1,84 @@
 {
-	"id": 257,
-	"letters": ["G", "N", "I", "M", "T", "A"],
-	"words": [
-		{
-			"word": "MATING",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "the act of pairing a male and female for reproductive purposes",
-			"zh": "n. 交配"
-		},
-		{
-			"word": "MAIN",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "most important element",
-			"zh": "a. 主要的, 重要的, 全力的"
-		},
-		{
-			"word": "GAIN",
-			"row": 2,
-			"col": 5,
-			"dir": "down",
-			"def": "obtain",
-			"zh": "vt. 得到, 增進, 賺到"
-		},
-		{
-			"word": "ANTI",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "not in favor of (an action or proposal etc.)",
-			"zh": "a. 反對的"
-		},
-		{
-			"word": "MAN",
-			"row": 5,
-			"col": 3,
-			"dir": "across",
-			"def": "an adult person who is male (as opposed to a woman)",
-			"zh": "n. 男人, 人類, 人"
-		}
-	],
-	"bonus": [
-		"AIM",
-		"AIN",
-		"AIT",
-		"AMI",
-		"ANI",
-		"ANT",
-		"GAM",
-		"GAN",
-		"GAT",
-		"GIN",
-		"GIT",
-		"MAG",
-		"MAT",
-		"MIG",
-		"NAG",
-		"NAM",
-		"NIM",
-		"NIT",
-		"TAG",
-		"TAM",
-		"TAN",
-		"TIN",
-		"AGIN",
-		"AMIN",
-		"GAIT",
-		"GNAT",
-		"MAGI",
-		"MINA",
-		"MINT",
-		"TAIN",
-		"TANG",
-		"TING",
-		"GAMIN",
-		"GIANT",
-		"MATIN",
-		"TAMING"
-	]
+  "id": 257,
+  "letters": ["G", "N", "I", "M", "T", "A"],
+  "words": [
+    {
+      "word": "MATING",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "the act of pairing a male and female for reproductive purposes",
+      "zh": "n. 交配"
+    },
+    {
+      "word": "MAIN",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "most important element",
+      "zh": "a. 主要的, 重要的, 全力的"
+    },
+    {
+      "word": "GAIN",
+      "row": 2,
+      "col": 5,
+      "dir": "down",
+      "def": "obtain",
+      "zh": "vt. 得到, 增進, 賺到"
+    },
+    {
+      "word": "ANTI",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "not in favor of (an action or proposal etc.)",
+      "zh": "a. 反對的"
+    },
+    {
+      "word": "MAN",
+      "row": 5,
+      "col": 3,
+      "dir": "across",
+      "def": "an adult person who is male (as opposed to a woman)",
+      "zh": "n. 男人, 人類, 人"
+    }
+  ],
+  "bonus": [
+    "AIM",
+    "AIN",
+    "AIT",
+    "AMI",
+    "ANI",
+    "ANT",
+    "GAM",
+    "GAN",
+    "GAT",
+    "GIN",
+    "GIT",
+    "MAG",
+    "MAT",
+    "MIG",
+    "NAG",
+    "NAM",
+    "NIM",
+    "NIT",
+    "TAG",
+    "TAM",
+    "TAN",
+    "TIN",
+    "AGIN",
+    "AMIN",
+    "GAIT",
+    "GNAT",
+    "MAGI",
+    "MINA",
+    "MINT",
+    "TAIN",
+    "TANG",
+    "TING",
+    "GAMIN",
+    "GIANT",
+    "MATIN",
+    "TAMING"
+  ]
 }

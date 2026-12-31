@@ -1,63 +1,63 @@
 {
-	"id": 338,
-	"letters": ["N", "U", "S", "R", "T"],
-	"words": [
-		{
-			"word": "TURNS",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "change orientation or direction, also in the abstract sense",
-			"zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通（turn的第三人稱單數）"
-		},
-		{
-			"word": "RUNS",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "move fast by using one's feet, with one foot off the ground at any given time",
-			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延（run的第三人稱單數）"
-		},
-		{
-			"word": "TURN",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "change orientation or direction, also in the abstract sense",
-			"zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通"
-		},
-		{
-			"word": "RUN",
-			"row": 1,
-			"col": 2,
-			"dir": "across",
-			"def": "move fast by using one's feet, with one foot off the ground at any given time",
-			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
-		},
-		{
-			"word": "SUN",
-			"row": 3,
-			"col": 4,
-			"dir": "down",
-			"def": "the star that is the source of light and heat for the planets in the solar system",
-			"zh": "n. 太陽, 日, 日光, 陽光"
-		}
-	],
-	"bonus": [
-		"NUS",
-		"NUT",
-		"RUT",
-		"TUN",
-		"UNS",
-		"URN",
-		"UTS",
-		"NUTS",
-		"RUNT",
-		"RUST",
-		"RUTS",
-		"STUN",
-		"TUNS",
-		"URNS",
-		"RUNTS"
-	]
+  "id": 338,
+  "letters": ["N", "U", "S", "R", "T"],
+  "words": [
+    {
+      "word": "TURNS",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "change orientation or direction, also in the abstract sense",
+      "zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通（turn的第三人稱單數）"
+    },
+    {
+      "word": "RUNS",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "move fast by using one's feet, with one foot off the ground at any given time",
+      "zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延（run的第三人稱單數）"
+    },
+    {
+      "word": "TURN",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "change orientation or direction, also in the abstract sense",
+      "zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通"
+    },
+    {
+      "word": "RUN",
+      "row": 1,
+      "col": 2,
+      "dir": "across",
+      "def": "move fast by using one's feet, with one foot off the ground at any given time",
+      "zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
+    },
+    {
+      "word": "SUN",
+      "row": 3,
+      "col": 4,
+      "dir": "down",
+      "def": "the star that is the source of light and heat for the planets in the solar system",
+      "zh": "n. 太陽, 日, 日光, 陽光"
+    }
+  ],
+  "bonus": [
+    "NUS",
+    "NUT",
+    "RUT",
+    "TUN",
+    "UNS",
+    "URN",
+    "UTS",
+    "NUTS",
+    "RUNT",
+    "RUST",
+    "RUTS",
+    "STUN",
+    "TUNS",
+    "URNS",
+    "RUNTS"
+  ]
 }

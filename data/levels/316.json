@@ -1,67 +1,67 @@
 {
-	"id": 316,
-	"letters": ["A", "C", "X", "I", "M", "L"],
-	"words": [
-		{
-			"word": "CLIMAX",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "the highest point of anything conceived of as growing or developing or unfolding",
-			"zh": "n. 高潮, 極點, 層進法"
-		},
-		{
-			"word": "CLAIM",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "assert or affirm strongly; state to be true or existing",
-			"zh": "vt. 要求, 認領, 主張"
-		},
-		{
-			"word": "MAIL",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "send via the postal service",
-			"zh": "vt. 郵寄, 給...穿盔甲"
-		},
-		{
-			"word": "MAX",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "the greatest possible amount or degree",
-			"zh": "n. 最大值（maximum的縮寫）"
-		},
-		{
-			"word": "MIX",
-			"row": 2,
-			"col": 5,
-			"dir": "down",
-			"def": "mix together different elements",
-			"zh": "vt. 使混合, 弄混, 使結合, 混淆"
-		}
-	],
-	"bonus": [
-		"AIL",
-		"AIM",
-		"AMI",
-		"CAM",
-		"LAC",
-		"LAM",
-		"LAX",
-		"MAC",
-		"MIL",
-		"AXIL",
-		"CALM",
-		"CALX",
-		"CLAM",
-		"LAIC",
-		"LIMA",
-		"MAXI",
-		"MICA",
-		"CALIX",
-		"MALIC"
-	]
+  "id": 316,
+  "letters": ["A", "C", "X", "I", "M", "L"],
+  "words": [
+    {
+      "word": "CLIMAX",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "the highest point of anything conceived of as growing or developing or unfolding",
+      "zh": "n. 高潮, 極點, 層進法"
+    },
+    {
+      "word": "CLAIM",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "assert or affirm strongly; state to be true or existing",
+      "zh": "vt. 要求, 認領, 主張"
+    },
+    {
+      "word": "MAIL",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "send via the postal service",
+      "zh": "vt. 郵寄, 給...穿盔甲"
+    },
+    {
+      "word": "MAX",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "the greatest possible amount or degree",
+      "zh": "n. 最大值（maximum的縮寫）"
+    },
+    {
+      "word": "MIX",
+      "row": 2,
+      "col": 5,
+      "dir": "down",
+      "def": "mix together different elements",
+      "zh": "vt. 使混合, 弄混, 使結合, 混淆"
+    }
+  ],
+  "bonus": [
+    "AIL",
+    "AIM",
+    "AMI",
+    "CAM",
+    "LAC",
+    "LAM",
+    "LAX",
+    "MAC",
+    "MIL",
+    "AXIL",
+    "CALM",
+    "CALX",
+    "CLAM",
+    "LAIC",
+    "LIMA",
+    "MAXI",
+    "MICA",
+    "CALIX",
+    "MALIC"
+  ]
 }

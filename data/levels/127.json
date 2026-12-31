@@ -1,56 +1,56 @@
 {
-	"id": 127,
-	"letters": ["F", "E", "R", "A", "K"],
-	"words": [
-		{
-			"word": "FREAK",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a person or animal that is markedly unusual or deformed",
-			"zh": "n. 畸形人, 畸形物, 不正常的事物, 反覆無常"
-		},
-		{
-			"word": "FEAR",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "an emotion experienced in anticipation of some specific pain or danger (usually accompanied by a desire to flee or fight)",
-			"zh": "n. 恐怖, 害怕, 擔心"
-		},
-		{
-			"word": "ARE",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "FAR",
-			"row": 0,
-			"col": 3,
-			"dir": "across",
-			"def": "to a considerable degree; very much",
-			"zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
-		}
-	],
-	"bonus": [
-		"ARF",
-		"ARK",
-		"EAR",
-		"ERA",
-		"FER",
-		"KAE",
-		"KAF",
-		"KEA",
-		"KEF",
-		"REF",
-		"FAKE",
-		"FARE",
-		"FRAE",
-		"KERF",
-		"RAKE",
-		"FAKER"
-	]
+  "id": 127,
+  "letters": ["F", "E", "R", "A", "K"],
+  "words": [
+    {
+      "word": "FREAK",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a person or animal that is markedly unusual or deformed",
+      "zh": "n. 畸形人, 畸形物, 不正常的事物, 反覆無常"
+    },
+    {
+      "word": "FEAR",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "an emotion experienced in anticipation of some specific pain or danger (usually accompanied by a desire to flee or fight)",
+      "zh": "n. 恐怖, 害怕, 擔心"
+    },
+    {
+      "word": "ARE",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "FAR",
+      "row": 0,
+      "col": 3,
+      "dir": "across",
+      "def": "to a considerable degree; very much",
+      "zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
+    }
+  ],
+  "bonus": [
+    "ARF",
+    "ARK",
+    "EAR",
+    "ERA",
+    "FER",
+    "KAE",
+    "KAF",
+    "KEA",
+    "KEF",
+    "REF",
+    "FAKE",
+    "FARE",
+    "FRAE",
+    "KERF",
+    "RAKE",
+    "FAKER"
+  ]
 }

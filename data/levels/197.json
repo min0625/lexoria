@@ -1,64 +1,64 @@
 {
-	"id": 197,
-	"letters": ["R", "M", "A", "L", "E"],
-	"words": [
-		{
-			"word": "REALM",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "a domain in which something is dominant",
-			"zh": "n. 王國, 領土, 領域"
-		},
-		{
-			"word": "REAL",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "being or occurring in fact or actuality; having verified existence; not illusory",
-			"zh": "a. 真的, 真實的, 實際的, 實在的, 不動(產)的, 實數的"
-		},
-		{
-			"word": "MALE",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "being the sex (of plant or animal) that produces gametes (spermatozoa) that perform the fertilizing function in generation",
-			"zh": "a. 男性的, 雄性的, 有力的"
-		},
-		{
-			"word": "ARE",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		}
-	],
-	"bonus": [
-		"ALE",
-		"ARM",
-		"EAR",
-		"ELM",
-		"ERA",
-		"LAM",
-		"LAR",
-		"LEA",
-		"MAE",
-		"MAR",
-		"MEL",
-		"RAM",
-		"REM",
-		"ALME",
-		"EARL",
-		"LAME",
-		"LEAR",
-		"MARE",
-		"MARL",
-		"MEAL",
-		"MERL",
-		"RALE",
-		"REAM",
-		"LAMER"
-	]
+  "id": 197,
+  "letters": ["R", "M", "A", "L", "E"],
+  "words": [
+    {
+      "word": "REALM",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "a domain in which something is dominant",
+      "zh": "n. 王國, 領土, 領域"
+    },
+    {
+      "word": "REAL",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "being or occurring in fact or actuality; having verified existence; not illusory",
+      "zh": "a. 真的, 真實的, 實際的, 實在的, 不動(產)的, 實數的"
+    },
+    {
+      "word": "MALE",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "being the sex (of plant or animal) that produces gametes (spermatozoa) that perform the fertilizing function in generation",
+      "zh": "a. 男性的, 雄性的, 有力的"
+    },
+    {
+      "word": "ARE",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    }
+  ],
+  "bonus": [
+    "ALE",
+    "ARM",
+    "EAR",
+    "ELM",
+    "ERA",
+    "LAM",
+    "LAR",
+    "LEA",
+    "MAE",
+    "MAR",
+    "MEL",
+    "RAM",
+    "REM",
+    "ALME",
+    "EARL",
+    "LAME",
+    "LEAR",
+    "MARE",
+    "MARL",
+    "MEAL",
+    "MERL",
+    "RALE",
+    "REAM",
+    "LAMER"
+  ]
 }

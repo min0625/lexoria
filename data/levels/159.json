@@ -1,39 +1,39 @@
 {
-	"id": 159,
-	"letters": ["N", "O", "S", "I", "J"],
-	"words": [
-		{
-			"word": "JOINS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "become part of; become a member of a group or organization",
-			"zh": "vi. 參加, 結合, 加入（join的第三人稱單數）"
-		},
-		{
-			"word": "JOIN",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "become part of; become a member of a group or organization",
-			"zh": "vi. 參加, 結合, 加入"
-		},
-		{
-			"word": "SIN",
-			"row": 2,
-			"col": 4,
-			"dir": "down",
-			"def": "estrangement from god",
-			"zh": "n. 罪, 犯罪, 過失, 失禮"
-		},
-		{
-			"word": "SON",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "a male human offspring",
-			"zh": "n. 兒子, 女婿, 子孫"
-		}
-	],
-	"bonus": ["INS", "ION", "JIN", "NOS", "ONS", "IONS", "JINS"]
+  "id": 159,
+  "letters": ["N", "O", "S", "I", "J"],
+  "words": [
+    {
+      "word": "JOINS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "become part of; become a member of a group or organization",
+      "zh": "vi. 參加, 結合, 加入（join的第三人稱單數）"
+    },
+    {
+      "word": "JOIN",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "become part of; become a member of a group or organization",
+      "zh": "vi. 參加, 結合, 加入"
+    },
+    {
+      "word": "SIN",
+      "row": 2,
+      "col": 4,
+      "dir": "down",
+      "def": "estrangement from god",
+      "zh": "n. 罪, 犯罪, 過失, 失禮"
+    },
+    {
+      "word": "SON",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "a male human offspring",
+      "zh": "n. 兒子, 女婿, 子孫"
+    }
+  ],
+  "bonus": ["INS", "ION", "JIN", "NOS", "ONS", "IONS", "JINS"]
 }

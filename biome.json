@@ -1,59 +1,67 @@
 {
-	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
-	"vcs": {
-		"enabled": true,
-		"clientKind": "git",
-		"useIgnoreFile": true
-	},
-	"files": {
-		"includes": ["**", "!skills-lock.json"]
-	},
-	"html": {
-		"formatter": {
-			"enabled": true
-		}
-	},
-	"linter": {
-		"domains": {
-			"test": "recommended"
-		},
-		"rules": {
-			"preset": "recommended",
-			"complexity": {
-				"noExcessiveCognitiveComplexity": "warn"
-			},
-			"correctness": {
-				"noGlobalDirnameFilename": "error",
-				"noProcessGlobal": "warn",
-				"noUndeclaredVariables": "error"
-			},
-			"performance": {
-				"noAwaitInLoops": "warn",
-				"useTopLevelRegex": "warn"
-			},
-			"style": {
-				"noCommonJs": "error",
-				"useNodejsImportProtocol": "error",
-				"useShorthandAssign": "error",
-				"useTemplate": "error",
-				"useThrowNewError": "error",
-				"useThrowOnlyError": "error"
-			}
-		}
-	},
-	"overrides": [
-		{
-			"includes": ["tools/**", "tests/**"],
-			"linter": {
-				"rules": {
-					"complexity": {
-						"noExcessiveCognitiveComplexity": "off"
-					},
-					"performance": {
-						"noAwaitInLoops": "off"
-					}
-				}
-			}
-		}
-	]
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": ["**", "!.serena", "!skills-lock.json"]
+  },
+  "formatter": {
+    "indentStyle": "space"
+  },
+  "markdown": {
+    "formatter": {
+      "enabled": false
+    }
+  },
+  "html": {
+    "formatter": {
+      "enabled": true
+    }
+  },
+  "linter": {
+    "domains": {
+      "test": "recommended"
+    },
+    "rules": {
+      "preset": "recommended",
+      "complexity": {
+        "noExcessiveCognitiveComplexity": "warn"
+      },
+      "correctness": {
+        "noGlobalDirnameFilename": "error",
+        "noProcessGlobal": "warn",
+        "noUndeclaredVariables": "error"
+      },
+      "performance": {
+        "noAwaitInLoops": "warn",
+        "useTopLevelRegex": "warn"
+      },
+      "style": {
+        "noCommonJs": "error",
+        "useNodejsImportProtocol": "error",
+        "useShorthandAssign": "error",
+        "useTemplate": "error",
+        "useThrowNewError": "error",
+        "useThrowOnlyError": "error"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["tools/**", "tests/**"],
+      "linter": {
+        "rules": {
+          "complexity": {
+            "noExcessiveCognitiveComplexity": "off"
+          },
+          "performance": {
+            "noAwaitInLoops": "off"
+          }
+        }
+      }
+    }
+  ]
 }

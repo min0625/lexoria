@@ -1,52 +1,52 @@
 {
-	"id": 434,
-	"letters": ["E", "L", "I", "C", "H"],
-	"words": [
-		{
-			"word": "CHILE",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "very hot and finely tapering pepper of special pungency",
-			"zh": "n. 辣椒（同chili）"
-		},
-		{
-			"word": "LIE",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "be located or situated somewhere; occupy a certain position",
-			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
-		},
-		{
-			"word": "ICE",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "water frozen in the solid state",
-			"zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
-		},
-		{
-			"word": "CHI",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "the 22nd letter of the Greek alphabet",
-			"zh": "n. 希臘語的第22個字母"
-		}
-	],
-	"bonus": [
-		"CEL",
-		"HIC",
-		"HIE",
-		"ICH",
-		"LEI",
-		"CEIL",
-		"ELHI",
-		"HEIL",
-		"LECH",
-		"LICE",
-		"LICH",
-		"CHIEL"
-	]
+  "id": 434,
+  "letters": ["E", "L", "I", "C", "H"],
+  "words": [
+    {
+      "word": "CHILE",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "very hot and finely tapering pepper of special pungency",
+      "zh": "n. 辣椒（同chili）"
+    },
+    {
+      "word": "LIE",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
+    },
+    {
+      "word": "ICE",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "water frozen in the solid state",
+      "zh": "n. 冰, 冰淇淋, 糖衣, 冷若冰霜, 矜持, 賄賂"
+    },
+    {
+      "word": "CHI",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "the 22nd letter of the Greek alphabet",
+      "zh": "n. 希臘語的第22個字母"
+    }
+  ],
+  "bonus": [
+    "CEL",
+    "HIC",
+    "HIE",
+    "ICH",
+    "LEI",
+    "CEIL",
+    "ELHI",
+    "HEIL",
+    "LECH",
+    "LICE",
+    "LICH",
+    "CHIEL"
+  ]
 }

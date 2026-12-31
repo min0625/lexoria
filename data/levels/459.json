@@ -1,60 +1,60 @@
 {
-	"id": 459,
-	"letters": ["S", "T", "T", "I", "S", "W"],
-	"words": [
-		{
-			"word": "TWISTS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "to move in a twisting or contorted motion, (especially when struggling)",
-			"zh": "vt. 擰, 扭, 捻, 編織, 使扭轉, 纏繞, 盤繞, 歪曲, 使轉動, 使苦惱, 使混亂, 使旋轉（twist的第三人稱單數）"
-		},
-		{
-			"word": "TWIST",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "to move in a twisting or contorted motion, (especially when struggling)",
-			"zh": "vt. 擰, 扭, 捻, 編織, 使扭轉, 纏繞, 盤繞, 歪曲, 使轉動, 使苦惱, 使混亂, 使旋轉"
-		},
-		{
-			"word": "SITS",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "be seated",
-			"zh": "vi. 坐, 就座, 坐落（sit的第三人稱單數）"
-		},
-		{
-			"word": "ITS",
-			"row": 4,
-			"col": 1,
-			"dir": "across",
-			"def": "of or belonging to it",
-			"zh": "pron. 它的"
-		},
-		{
-			"word": "SIT",
-			"row": 2,
-			"col": 5,
-			"dir": "down",
-			"def": "be seated",
-			"zh": "vi. 坐, 就座, 坐落"
-		}
-	],
-	"bonus": [
-		"SIS",
-		"TIS",
-		"TIT",
-		"WIS",
-		"WIT",
-		"TITS",
-		"TWIT",
-		"WISS",
-		"WIST",
-		"WITS",
-		"TWITS",
-		"WISTS"
-	]
+  "id": 459,
+  "letters": ["S", "T", "T", "I", "S", "W"],
+  "words": [
+    {
+      "word": "TWISTS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "to move in a twisting or contorted motion, (especially when struggling)",
+      "zh": "vt. 擰, 扭, 捻, 編織, 使扭轉, 纏繞, 盤繞, 歪曲, 使轉動, 使苦惱, 使混亂, 使旋轉（twist的第三人稱單數）"
+    },
+    {
+      "word": "TWIST",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "to move in a twisting or contorted motion, (especially when struggling)",
+      "zh": "vt. 擰, 扭, 捻, 編織, 使扭轉, 纏繞, 盤繞, 歪曲, 使轉動, 使苦惱, 使混亂, 使旋轉"
+    },
+    {
+      "word": "SITS",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "be seated",
+      "zh": "vi. 坐, 就座, 坐落（sit的第三人稱單數）"
+    },
+    {
+      "word": "ITS",
+      "row": 4,
+      "col": 1,
+      "dir": "across",
+      "def": "of or belonging to it",
+      "zh": "pron. 它的"
+    },
+    {
+      "word": "SIT",
+      "row": 2,
+      "col": 5,
+      "dir": "down",
+      "def": "be seated",
+      "zh": "vi. 坐, 就座, 坐落"
+    }
+  ],
+  "bonus": [
+    "SIS",
+    "TIS",
+    "TIT",
+    "WIS",
+    "WIT",
+    "TITS",
+    "TWIT",
+    "WISS",
+    "WIST",
+    "WITS",
+    "TWITS",
+    "WISTS"
+  ]
 }

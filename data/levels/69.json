@@ -1,39 +1,39 @@
 {
-	"id": 69,
-	"letters": ["W", "T", "N", "E"],
-	"words": [
-		{
-			"word": "WENT",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "change location; move, travel, or proceed, also metaphorically",
-			"zh": "vi. 去, 走, 達到, 運轉, 查閱, 消失, 結束, 放棄, 花費, 流傳, 趨於, 打算, 剩下（go的過去式）"
-		},
-		{
-			"word": "NEW",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "not of long duration; having just (or relatively recently) come into being or been made or acquired or discovered",
-			"zh": "a. 新的, 陌生的, 最近的, 不熟悉的"
-		},
-		{
-			"word": "NET",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "remaining after all deductions",
-			"zh": "a. 淨的, 最終的"
-		},
-		{
-			"word": "TEN",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "being one more than nine",
-			"zh": "num. 十, 十個"
-		}
-	],
-	"bonus": ["TEW", "WEN", "WET", "NEWT"]
+  "id": 69,
+  "letters": ["W", "T", "N", "E"],
+  "words": [
+    {
+      "word": "WENT",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "change location; move, travel, or proceed, also metaphorically",
+      "zh": "vi. 去, 走, 達到, 運轉, 查閱, 消失, 結束, 放棄, 花費, 流傳, 趨於, 打算, 剩下（go的過去式）"
+    },
+    {
+      "word": "NEW",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "not of long duration; having just (or relatively recently) come into being or been made or acquired or discovered",
+      "zh": "a. 新的, 陌生的, 最近的, 不熟悉的"
+    },
+    {
+      "word": "NET",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "remaining after all deductions",
+      "zh": "a. 淨的, 最終的"
+    },
+    {
+      "word": "TEN",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "being one more than nine",
+      "zh": "num. 十, 十個"
+    }
+  ],
+  "bonus": ["TEW", "WEN", "WET", "NEWT"]
 }

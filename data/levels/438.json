@@ -1,64 +1,64 @@
 {
-	"id": 438,
-	"letters": ["S", "E", "I", "L", "M"],
-	"words": [
-		{
-			"word": "MILES",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a unit of length equal to 1,760 yards or 5,280 feet; exactly 1609.344 meters",
-			"zh": "n. 英里, 很大距離（mile的複數）"
-		},
-		{
-			"word": "SMILE",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "change one's facial expression by spreading the lips, often to signal pleasure",
-			"zh": "vi. 微笑, 覺得好笑"
-		},
-		{
-			"word": "LIES",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "be located or situated somewhere; occupy a certain position",
-			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊（lie的第三人稱單數）"
-		},
-		{
-			"word": "LIE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "be located or situated somewhere; occupy a certain position",
-			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
-		}
-	],
-	"bonus": [
-		"ELM",
-		"ELS",
-		"EMS",
-		"ISM",
-		"LEI",
-		"LIS",
-		"MEL",
-		"MIL",
-		"MIS",
-		"SEI",
-		"SEL",
-		"SIM",
-		"ELMS",
-		"ISLE",
-		"LEIS",
-		"LIME",
-		"MELS",
-		"MILE",
-		"MILS",
-		"MISE",
-		"SEMI",
-		"SLIM",
-		"LIMES",
-		"SLIME"
-	]
+  "id": 438,
+  "letters": ["S", "E", "I", "L", "M"],
+  "words": [
+    {
+      "word": "MILES",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a unit of length equal to 1,760 yards or 5,280 feet; exactly 1609.344 meters",
+      "zh": "n. 英里, 很大距離（mile的複數）"
+    },
+    {
+      "word": "SMILE",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "change one's facial expression by spreading the lips, often to signal pleasure",
+      "zh": "vi. 微笑, 覺得好笑"
+    },
+    {
+      "word": "LIES",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊（lie的第三人稱單數）"
+    },
+    {
+      "word": "LIE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
+    }
+  ],
+  "bonus": [
+    "ELM",
+    "ELS",
+    "EMS",
+    "ISM",
+    "LEI",
+    "LIS",
+    "MEL",
+    "MIL",
+    "MIS",
+    "SEI",
+    "SEL",
+    "SIM",
+    "ELMS",
+    "ISLE",
+    "LEIS",
+    "LIME",
+    "MELS",
+    "MILE",
+    "MILS",
+    "MISE",
+    "SEMI",
+    "SLIM",
+    "LIMES",
+    "SLIME"
+  ]
 }

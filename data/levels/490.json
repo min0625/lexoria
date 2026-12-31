@@ -1,62 +1,62 @@
 {
-	"id": 490,
-	"letters": ["N", "R", "T", "B", "U"],
-	"words": [
-		{
-			"word": "BURNT",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "destroy by fire",
-			"zh": "vt. 燒, 燒燬, 燒傷（burn的過去分詞）"
-		},
-		{
-			"word": "TURN",
-			"row": 2,
-			"col": 4,
-			"dir": "down",
-			"def": "change orientation or direction, also in the abstract sense",
-			"zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通"
-		},
-		{
-			"word": "BURN",
-			"row": 5,
-			"col": 1,
-			"dir": "across",
-			"def": "destroy by fire",
-			"zh": "vt. 燒, 燒燬, 燒傷"
-		},
-		{
-			"word": "RUN",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "move fast by using one's feet, with one foot off the ground at any given time",
-			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
-		},
-		{
-			"word": "BUT",
-			"row": 2,
-			"col": 0,
-			"dir": "down",
-			"def": "used to introduce something that contrasts with what has just been said",
-			"zh": "conj. 但是, 然而"
-		}
-	],
-	"bonus": [
-		"BUN",
-		"BUR",
-		"NUB",
-		"NUT",
-		"RUB",
-		"RUT",
-		"TUB",
-		"TUN",
-		"URB",
-		"URN",
-		"BRUT",
-		"BUNT",
-		"RUNT",
-		"BRUNT"
-	]
+  "id": 490,
+  "letters": ["N", "R", "T", "B", "U"],
+  "words": [
+    {
+      "word": "BURNT",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "destroy by fire",
+      "zh": "vt. 燒, 燒燬, 燒傷（burn的過去分詞）"
+    },
+    {
+      "word": "TURN",
+      "row": 2,
+      "col": 4,
+      "dir": "down",
+      "def": "change orientation or direction, also in the abstract sense",
+      "zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通"
+    },
+    {
+      "word": "BURN",
+      "row": 5,
+      "col": 1,
+      "dir": "across",
+      "def": "destroy by fire",
+      "zh": "vt. 燒, 燒燬, 燒傷"
+    },
+    {
+      "word": "RUN",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "move fast by using one's feet, with one foot off the ground at any given time",
+      "zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
+    },
+    {
+      "word": "BUT",
+      "row": 2,
+      "col": 0,
+      "dir": "down",
+      "def": "used to introduce something that contrasts with what has just been said",
+      "zh": "conj. 但是, 然而"
+    }
+  ],
+  "bonus": [
+    "BUN",
+    "BUR",
+    "NUB",
+    "NUT",
+    "RUB",
+    "RUT",
+    "TUB",
+    "TUN",
+    "URB",
+    "URN",
+    "BRUT",
+    "BUNT",
+    "RUNT",
+    "BRUNT"
+  ]
 }

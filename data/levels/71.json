@@ -1,39 +1,39 @@
 {
-	"id": 71,
-	"letters": ["E", "D", "R", "I"],
-	"words": [
-		{
-			"word": "RIDE",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "sit and travel on the back of animal, usually while controlling its motions",
-			"zh": "vt. 騎, 乘坐, 壓迫, 控制"
-		},
-		{
-			"word": "RID",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "relieve from",
-			"zh": "vt. 免除, 以...清除, 使獲自由, 使擺脫"
-		},
-		{
-			"word": "DIE",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
-			"zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
-		},
-		{
-			"word": "RED",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
-			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
-		}
-	],
-	"bonus": ["IRE", "REI", "DIRE", "IRED"]
+  "id": 71,
+  "letters": ["E", "D", "R", "I"],
+  "words": [
+    {
+      "word": "RIDE",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "sit and travel on the back of animal, usually while controlling its motions",
+      "zh": "vt. 騎, 乘坐, 壓迫, 控制"
+    },
+    {
+      "word": "RID",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "relieve from",
+      "zh": "vt. 免除, 以...清除, 使獲自由, 使擺脫"
+    },
+    {
+      "word": "DIE",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
+      "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
+    },
+    {
+      "word": "RED",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
+      "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
+    }
+  ],
+  "bonus": ["IRE", "REI", "DIRE", "IRED"]
 }

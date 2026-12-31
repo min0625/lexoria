@@ -1,39 +1,39 @@
 {
-	"id": 31,
-	"letters": ["R", "A", "T", "S"],
-	"words": [
-		{
-			"word": "STAR",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "(astronomy) a celestial body of hot gases that radiates energy derived from thermonuclear reactions in the interior",
-			"zh": "n. 星, 恆星, 星形物, 運氣, 明星"
-		},
-		{
-			"word": "ARTS",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "the products of human creativity; works of art collectively",
-			"zh": "n. 藝術, 人文科學, 技術, 巧妙, 詭計, 美術（art的複數）"
-		},
-		{
-			"word": "ART",
-			"row": 1,
-			"col": 3,
-			"dir": "down",
-			"def": "the products of human creativity; works of art collectively",
-			"zh": "n. 藝術, 人文科學, 技術, 巧妙, 詭計, 美術"
-		},
-		{
-			"word": "SAT",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "be seated",
-			"zh": "vi. 坐, 就座, 坐落（sit的過去式和過去分詞）"
-		}
-	],
-	"bonus": ["ARS", "RAS", "RAT", "TAR", "TAS", "RATS", "TARS", "TSAR"]
+  "id": 31,
+  "letters": ["R", "A", "T", "S"],
+  "words": [
+    {
+      "word": "STAR",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "(astronomy) a celestial body of hot gases that radiates energy derived from thermonuclear reactions in the interior",
+      "zh": "n. 星, 恆星, 星形物, 運氣, 明星"
+    },
+    {
+      "word": "ARTS",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "the products of human creativity; works of art collectively",
+      "zh": "n. 藝術, 人文科學, 技術, 巧妙, 詭計, 美術（art的複數）"
+    },
+    {
+      "word": "ART",
+      "row": 1,
+      "col": 3,
+      "dir": "down",
+      "def": "the products of human creativity; works of art collectively",
+      "zh": "n. 藝術, 人文科學, 技術, 巧妙, 詭計, 美術"
+    },
+    {
+      "word": "SAT",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "be seated",
+      "zh": "vi. 坐, 就座, 坐落（sit的過去式和過去分詞）"
+    }
+  ],
+  "bonus": ["ARS", "RAS", "RAT", "TAR", "TAS", "RATS", "TARS", "TSAR"]
 }

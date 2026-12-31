@@ -1,63 +1,63 @@
 {
-	"id": 253,
-	"letters": ["U", "F", "O", "A", "R", "V"],
-	"words": [
-		{
-			"word": "FAVOUR",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a feeling of favorable regard",
-			"zh": "n. 好感, 偏愛, 喜愛, 相信, 庇護, 贊同, 支援, 信賴, 善行, 恩惠, 徽章, 禮物"
-		},
-		{
-			"word": "FAVOR",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "promote over another",
-			"zh": "vt. 賜予, 支援, 喜歡, 證實"
-		},
-		{
-			"word": "FOUR",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "being one more than three",
-			"zh": "num. 四, 四個"
-		},
-		{
-			"word": "FAR",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "to a considerable degree; very much",
-			"zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
-		},
-		{
-			"word": "FUR",
-			"row": 0,
-			"col": 4,
-			"dir": "across",
-			"def": "the dressed hairy coat of a mammal",
-			"zh": "n. 毛皮"
-		}
-	],
-	"bonus": [
-		"ARF",
-		"AVO",
-		"FOR",
-		"FOU",
-		"FRO",
-		"OAF",
-		"OAR",
-		"ORA",
-		"OUR",
-		"OVA",
-		"VAR",
-		"VAU",
-		"ARVO",
-		"FARO",
-		"FORA"
-	]
+  "id": 253,
+  "letters": ["U", "F", "O", "A", "R", "V"],
+  "words": [
+    {
+      "word": "FAVOUR",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a feeling of favorable regard",
+      "zh": "n. 好感, 偏愛, 喜愛, 相信, 庇護, 贊同, 支援, 信賴, 善行, 恩惠, 徽章, 禮物"
+    },
+    {
+      "word": "FAVOR",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "promote over another",
+      "zh": "vt. 賜予, 支援, 喜歡, 證實"
+    },
+    {
+      "word": "FOUR",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "being one more than three",
+      "zh": "num. 四, 四個"
+    },
+    {
+      "word": "FAR",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "to a considerable degree; very much",
+      "zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
+    },
+    {
+      "word": "FUR",
+      "row": 0,
+      "col": 4,
+      "dir": "across",
+      "def": "the dressed hairy coat of a mammal",
+      "zh": "n. 毛皮"
+    }
+  ],
+  "bonus": [
+    "ARF",
+    "AVO",
+    "FOR",
+    "FOU",
+    "FRO",
+    "OAF",
+    "OAR",
+    "ORA",
+    "OUR",
+    "OVA",
+    "VAR",
+    "VAU",
+    "ARVO",
+    "FARO",
+    "FORA"
+  ]
 }

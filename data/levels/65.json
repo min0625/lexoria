@@ -1,31 +1,31 @@
 {
-	"id": 65,
-	"letters": ["F", "R", "M", "A"],
-	"words": [
-		{
-			"word": "FARM",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "workplace consisting of farm buildings and cultivated land as a unit",
-			"zh": "n. 農場, 農田"
-		},
-		{
-			"word": "FAR",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "to a considerable degree; very much",
-			"zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
-		},
-		{
-			"word": "ARM",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "a human limb; technically the part of the superior limb between the shoulder and the elbow but commonly used to refer to the whole superior limb",
-			"zh": "n. 手臂, 袖子, 狹長港灣, 武器"
-		}
-	],
-	"bonus": ["ARF", "MAR", "RAM"]
+  "id": 65,
+  "letters": ["F", "R", "M", "A"],
+  "words": [
+    {
+      "word": "FARM",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "workplace consisting of farm buildings and cultivated land as a unit",
+      "zh": "n. 農場, 農田"
+    },
+    {
+      "word": "FAR",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "to a considerable degree; very much",
+      "zh": "adv. 甚遠地, 很, 到很深的程度, 到很遠的距離"
+    },
+    {
+      "word": "ARM",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "a human limb; technically the part of the superior limb between the shoulder and the elbow but commonly used to refer to the whole superior limb",
+      "zh": "n. 手臂, 袖子, 狹長港灣, 武器"
+    }
+  ],
+  "bonus": ["ARF", "MAR", "RAM"]
 }

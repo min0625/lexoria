@@ -1,23 +1,23 @@
 {
-	"id": 5,
-	"letters": ["T", "N", "E"],
-	"words": [
-		{
-			"word": "TEN",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "being one more than nine",
-			"zh": "num. 十, 十個"
-		},
-		{
-			"word": "NET",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "remaining after all deductions",
-			"zh": "a. 淨的, 最終的"
-		}
-	],
-	"bonus": []
+  "id": 5,
+  "letters": ["T", "N", "E"],
+  "words": [
+    {
+      "word": "TEN",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "being one more than nine",
+      "zh": "num. 十, 十個"
+    },
+    {
+      "word": "NET",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "remaining after all deductions",
+      "zh": "a. 淨的, 最終的"
+    }
+  ],
+  "bonus": []
 }

@@ -1,89 +1,89 @@
 {
-	"id": 357,
-	"letters": ["E", "D", "V", "P", "R", "O"],
-	"words": [
-		{
-			"word": "PROVED",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "be shown or be found to be",
-			"zh": "vt. 證明, 查驗, 檢驗, 勘探, 顯示（prove的過去式和過去分詞）"
-		},
-		{
-			"word": "PROVE",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "be shown or be found to be",
-			"zh": "vt. 證明, 查驗, 檢驗, 勘探, 顯示"
-		},
-		{
-			"word": "OVER",
-			"row": 2,
-			"col": 4,
-			"dir": "across",
-			"def": "at or to a point across intervening space etc.",
-			"zh": "adv. 結束, 越過, 從頭到尾"
-		},
-		{
-			"word": "DROP",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "let fall to the ground",
-			"zh": "vi. 放下, 掉下, 下降"
-		},
-		{
-			"word": "PRO",
-			"row": 0,
-			"col": 4,
-			"dir": "across",
-			"def": "an athlete who plays for pay",
-			"zh": "n. 職業選手, 專家（professional的口語）"
-		},
-		{
-			"word": "RED",
-			"row": 2,
-			"col": 7,
-			"dir": "down",
-			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
-			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
-		}
-	],
-	"bonus": [
-		"DEV",
-		"DOE",
-		"DOR",
-		"ODE",
-		"OPE",
-		"ORE",
-		"PED",
-		"PER",
-		"POD",
-		"REP",
-		"REV",
-		"ROD",
-		"ROE",
-		"VOE",
-		"DOER",
-		"DOPE",
-		"DORE",
-		"DORP",
-		"DOVE",
-		"OPED",
-		"PORE",
-		"PROD",
-		"REDO",
-		"REPO",
-		"RODE",
-		"ROPE",
-		"ROVE",
-		"DOPER",
-		"DROVE",
-		"PEDRO",
-		"PORED",
-		"ROPED",
-		"ROVED"
-	]
+  "id": 357,
+  "letters": ["E", "D", "V", "P", "R", "O"],
+  "words": [
+    {
+      "word": "PROVED",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "be shown or be found to be",
+      "zh": "vt. 證明, 查驗, 檢驗, 勘探, 顯示（prove的過去式和過去分詞）"
+    },
+    {
+      "word": "PROVE",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "be shown or be found to be",
+      "zh": "vt. 證明, 查驗, 檢驗, 勘探, 顯示"
+    },
+    {
+      "word": "OVER",
+      "row": 2,
+      "col": 4,
+      "dir": "across",
+      "def": "at or to a point across intervening space etc.",
+      "zh": "adv. 結束, 越過, 從頭到尾"
+    },
+    {
+      "word": "DROP",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "let fall to the ground",
+      "zh": "vi. 放下, 掉下, 下降"
+    },
+    {
+      "word": "PRO",
+      "row": 0,
+      "col": 4,
+      "dir": "across",
+      "def": "an athlete who plays for pay",
+      "zh": "n. 職業選手, 專家（professional的口語）"
+    },
+    {
+      "word": "RED",
+      "row": 2,
+      "col": 7,
+      "dir": "down",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
+      "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
+    }
+  ],
+  "bonus": [
+    "DEV",
+    "DOE",
+    "DOR",
+    "ODE",
+    "OPE",
+    "ORE",
+    "PED",
+    "PER",
+    "POD",
+    "REP",
+    "REV",
+    "ROD",
+    "ROE",
+    "VOE",
+    "DOER",
+    "DOPE",
+    "DORE",
+    "DORP",
+    "DOVE",
+    "OPED",
+    "PORE",
+    "PROD",
+    "REDO",
+    "REPO",
+    "RODE",
+    "ROPE",
+    "ROVE",
+    "DOPER",
+    "DROVE",
+    "PEDRO",
+    "PORED",
+    "ROPED",
+    "ROVED"
+  ]
 }

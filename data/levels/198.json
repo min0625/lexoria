@@ -1,63 +1,63 @@
 {
-	"id": 198,
-	"letters": ["S", "E", "D", "N", "E"],
-	"words": [
-		{
-			"word": "NEEDS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "require as useful, just, or proper",
-			"zh": "vt. 需要, 必需（need的第三人稱單數）"
-		},
-		{
-			"word": "NEED",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "require as useful, just, or proper",
-			"zh": "vt. 需要, 必需"
-		},
-		{
-			"word": "SEEN",
-			"row": 2,
-			"col": 4,
-			"dir": "down",
-			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去分詞）"
-		},
-		{
-			"word": "END",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
-			"zh": "v. 結束, 終結, 終止"
-		},
-		{
-			"word": "SEE",
-			"row": 0,
-			"col": 2,
-			"dir": "across",
-			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
-		}
-	],
-	"bonus": [
-		"DEE",
-		"DEN",
-		"ENS",
-		"NEE",
-		"SEN",
-		"DEES",
-		"DENE",
-		"DENS",
-		"ENDS",
-		"SEED",
-		"SEND",
-		"SENE",
-		"SNED",
-		"DENES",
-		"DENSE"
-	]
+  "id": 198,
+  "letters": ["S", "E", "D", "N", "E"],
+  "words": [
+    {
+      "word": "NEEDS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "require as useful, just, or proper",
+      "zh": "vt. 需要, 必需（need的第三人稱單數）"
+    },
+    {
+      "word": "NEED",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "require as useful, just, or proper",
+      "zh": "vt. 需要, 必需"
+    },
+    {
+      "word": "SEEN",
+      "row": 2,
+      "col": 4,
+      "dir": "down",
+      "def": "perceive by sight or have the power to perceive by sight",
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去分詞）"
+    },
+    {
+      "word": "END",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+      "zh": "v. 結束, 終結, 終止"
+    },
+    {
+      "word": "SEE",
+      "row": 0,
+      "col": 2,
+      "dir": "across",
+      "def": "perceive by sight or have the power to perceive by sight",
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
+    }
+  ],
+  "bonus": [
+    "DEE",
+    "DEN",
+    "ENS",
+    "NEE",
+    "SEN",
+    "DEES",
+    "DENE",
+    "DENS",
+    "ENDS",
+    "SEED",
+    "SEND",
+    "SENE",
+    "SNED",
+    "DENES",
+    "DENSE"
+  ]
 }

@@ -1,57 +1,57 @@
 {
-	"id": 107,
-	"letters": ["F", "W", "S", "O", "L"],
-	"words": [
-		{
-			"word": "FLOWS",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "the motion characteristic of fluids (liquids or gases)",
-			"zh": "n. 流程, 流動, 流量, 洋溢, 氾濫, 漲潮（flow的複數）"
-		},
-		{
-			"word": "WOLF",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "any of various predatory carnivorous canine mammals of North America and Eurasia that usually hunt in packs",
-			"zh": "n. 狼, 殘忍貪婪之人, 極度窮困"
-		},
-		{
-			"word": "FLOW",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "the motion characteristic of fluids (liquids or gases)",
-			"zh": "n. 流程, 流動, 流量, 洋溢, 氾濫, 漲潮"
-		},
-		{
-			"word": "SLOW",
-			"row": 3,
-			"col": 4,
-			"dir": "down",
-			"def": "not moving quickly; taking a comparatively long time",
-			"zh": "a. 慢的, 緩慢的, 遲緩的, 遲鈍的, 冷漠的, 落後的"
-		},
-		{
-			"word": "LOW",
-			"row": 6,
-			"col": 2,
-			"dir": "across",
-			"def": "less than normal in degree or intensity or amount",
-			"zh": "a. 低的, 消沉的, 低等的, 淺的, 卑賤的"
-		}
-	],
-	"bonus": [
-		"OWL",
-		"SOL",
-		"SOW",
-		"WOS",
-		"FOWL",
-		"LOWS",
-		"OWLS",
-		"FOWLS",
-		"WOLFS"
-	]
+  "id": 107,
+  "letters": ["F", "W", "S", "O", "L"],
+  "words": [
+    {
+      "word": "FLOWS",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "the motion characteristic of fluids (liquids or gases)",
+      "zh": "n. 流程, 流動, 流量, 洋溢, 氾濫, 漲潮（flow的複數）"
+    },
+    {
+      "word": "WOLF",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "any of various predatory carnivorous canine mammals of North America and Eurasia that usually hunt in packs",
+      "zh": "n. 狼, 殘忍貪婪之人, 極度窮困"
+    },
+    {
+      "word": "FLOW",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "the motion characteristic of fluids (liquids or gases)",
+      "zh": "n. 流程, 流動, 流量, 洋溢, 氾濫, 漲潮"
+    },
+    {
+      "word": "SLOW",
+      "row": 3,
+      "col": 4,
+      "dir": "down",
+      "def": "not moving quickly; taking a comparatively long time",
+      "zh": "a. 慢的, 緩慢的, 遲緩的, 遲鈍的, 冷漠的, 落後的"
+    },
+    {
+      "word": "LOW",
+      "row": 6,
+      "col": 2,
+      "dir": "across",
+      "def": "less than normal in degree or intensity or amount",
+      "zh": "a. 低的, 消沉的, 低等的, 淺的, 卑賤的"
+    }
+  ],
+  "bonus": [
+    "OWL",
+    "SOL",
+    "SOW",
+    "WOS",
+    "FOWL",
+    "LOWS",
+    "OWLS",
+    "FOWLS",
+    "WOLFS"
+  ]
 }

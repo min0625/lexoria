@@ -1,47 +1,47 @@
 {
-	"id": 113,
-	"letters": ["G", "N", "T", "I", "H"],
-	"words": [
-		{
-			"word": "THING",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "a separate and self-contained entity",
-			"zh": "n. 事物, 東西, 物, 用品, 事, 事件, 情況, 行為, 特徵"
-		},
-		{
-			"word": "NIGHT",
-			"row": 2,
-			"col": 2,
-			"dir": "down",
-			"def": "the time after sunset and before sunrise while it is dark outside",
-			"zh": "n. 夜, 夜晚, 晚上, 黑暗, 夜晚的工作"
-		},
-		{
-			"word": "THIN",
-			"row": 5,
-			"col": 1,
-			"dir": "across",
-			"def": "of relatively small extent from one surface to the opposite or in cross section",
-			"zh": "a. 薄的, 細的, 瘦的, 稀疏的, 稀薄的, 淡的, 弱的, 空洞的"
-		},
-		{
-			"word": "HINT",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "drop a hint; intimate by a hint",
-			"zh": "v. 暗示, 示意"
-		},
-		{
-			"word": "HIT",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "cause to move by striking",
-			"zh": "vt. 打, 打擊, 碰撞, 打中, 襲擊, 偶然碰上"
-		}
-	],
-	"bonus": ["GHI", "GIN", "GIT", "HIN", "NIT", "NTH", "TIN", "NIGH", "TING"]
+  "id": 113,
+  "letters": ["G", "N", "T", "I", "H"],
+  "words": [
+    {
+      "word": "THING",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "a separate and self-contained entity",
+      "zh": "n. 事物, 東西, 物, 用品, 事, 事件, 情況, 行為, 特徵"
+    },
+    {
+      "word": "NIGHT",
+      "row": 2,
+      "col": 2,
+      "dir": "down",
+      "def": "the time after sunset and before sunrise while it is dark outside",
+      "zh": "n. 夜, 夜晚, 晚上, 黑暗, 夜晚的工作"
+    },
+    {
+      "word": "THIN",
+      "row": 5,
+      "col": 1,
+      "dir": "across",
+      "def": "of relatively small extent from one surface to the opposite or in cross section",
+      "zh": "a. 薄的, 細的, 瘦的, 稀疏的, 稀薄的, 淡的, 弱的, 空洞的"
+    },
+    {
+      "word": "HINT",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "drop a hint; intimate by a hint",
+      "zh": "v. 暗示, 示意"
+    },
+    {
+      "word": "HIT",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "cause to move by striking",
+      "zh": "vt. 打, 打擊, 碰撞, 打中, 襲擊, 偶然碰上"
+    }
+  ],
+  "bonus": ["GHI", "GIN", "GIT", "HIN", "NIT", "NTH", "TIN", "NIGH", "TING"]
 }

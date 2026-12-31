@@ -1,69 +1,69 @@
 {
-	"id": 235,
-	"letters": ["U", "D", "P", "H", "L", "E"],
-	"words": [
-		{
-			"word": "UPHELD",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "keep or maintain in unaltered condition; cause to remain or last",
-			"zh": "vt. 支撐, 贊成, 鼓勵, 舉起, 堅持（uphold的過去式和過去分詞）"
-		},
-		{
-			"word": "HELP",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "give help or assistance; be of service",
-			"zh": "vt. 幫助, 幫忙, 接濟, 治療, 款待"
-		},
-		{
-			"word": "HELD",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "keep in a certain state, position, or activity",
-			"zh": "vt. 儲存, 握住, 拿住, 佔據, 持有, 擁有（hold的過去式和過去分詞）"
-		},
-		{
-			"word": "LED",
-			"row": 1,
-			"col": 5,
-			"dir": "down",
-			"def": "take somebody somewhere",
-			"zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包（lead的過去式和過去分詞）"
-		},
-		{
-			"word": "DUE",
-			"row": 1,
-			"col": 3,
-			"dir": "down",
-			"def": "owed and payable immediately or on demand",
-			"zh": "a. 到期的, 應得的, 應付的, 約定的"
-		}
-	],
-	"bonus": [
-		"DEL",
-		"DUP",
-		"EDH",
-		"ELD",
-		"HEP",
-		"HUE",
-		"HUP",
-		"LEU",
-		"PED",
-		"PEH",
-		"PUD",
-		"PUL",
-		"DUEL",
-		"DUPE",
-		"HUED",
-		"LEUD",
-		"LUDE",
-		"PLED",
-		"PULE",
-		"DUPLE",
-		"PULED"
-	]
+  "id": 235,
+  "letters": ["U", "D", "P", "H", "L", "E"],
+  "words": [
+    {
+      "word": "UPHELD",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "keep or maintain in unaltered condition; cause to remain or last",
+      "zh": "vt. 支撐, 贊成, 鼓勵, 舉起, 堅持（uphold的過去式和過去分詞）"
+    },
+    {
+      "word": "HELP",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "give help or assistance; be of service",
+      "zh": "vt. 幫助, 幫忙, 接濟, 治療, 款待"
+    },
+    {
+      "word": "HELD",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "keep in a certain state, position, or activity",
+      "zh": "vt. 儲存, 握住, 拿住, 佔據, 持有, 擁有（hold的過去式和過去分詞）"
+    },
+    {
+      "word": "LED",
+      "row": 1,
+      "col": 5,
+      "dir": "down",
+      "def": "take somebody somewhere",
+      "zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包（lead的過去式和過去分詞）"
+    },
+    {
+      "word": "DUE",
+      "row": 1,
+      "col": 3,
+      "dir": "down",
+      "def": "owed and payable immediately or on demand",
+      "zh": "a. 到期的, 應得的, 應付的, 約定的"
+    }
+  ],
+  "bonus": [
+    "DEL",
+    "DUP",
+    "EDH",
+    "ELD",
+    "HEP",
+    "HUE",
+    "HUP",
+    "LEU",
+    "PED",
+    "PEH",
+    "PUD",
+    "PUL",
+    "DUEL",
+    "DUPE",
+    "HUED",
+    "LEUD",
+    "LUDE",
+    "PLED",
+    "PULE",
+    "DUPLE",
+    "PULED"
+  ]
 }

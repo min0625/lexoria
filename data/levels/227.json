@@ -1,83 +1,83 @@
 {
-	"id": 227,
-	"letters": ["H", "U", "T", "N", "D", "E"],
-	"words": [
-		{
-			"word": "HUNTED",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "pursue for food or sport (as of wild animals)",
-			"zh": "vt. 狩獵, 打獵, 搜尋（hunt的過去式和過去分詞）"
-		},
-		{
-			"word": "THEN",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "subsequently or soon afterward (often used as sentence connectors)",
-			"zh": "adv. 然後, 當時"
-		},
-		{
-			"word": "TEN",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "being one more than nine",
-			"zh": "num. 十, 十個"
-		},
-		{
-			"word": "DUE",
-			"row": 2,
-			"col": 5,
-			"dir": "down",
-			"def": "owed and payable immediately or on demand",
-			"zh": "a. 到期的, 應得的, 應付的, 約定的"
-		},
-		{
-			"word": "END",
-			"row": 5,
-			"col": 2,
-			"dir": "across",
-			"def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
-			"zh": "v. 結束, 終結, 終止"
-		},
-		{
-			"word": "NET",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "remaining after all deductions",
-			"zh": "a. 淨的, 最終的"
-		}
-	],
-	"bonus": [
-		"DEN",
-		"DUN",
-		"EDH",
-		"ETH",
-		"HEN",
-		"HET",
-		"HUE",
-		"HUN",
-		"HUT",
-		"NTH",
-		"NUT",
-		"TED",
-		"THE",
-		"TUN",
-		"DENT",
-		"DUET",
-		"DUNE",
-		"DUNT",
-		"HENT",
-		"HUED",
-		"HUNT",
-		"NUDE",
-		"TEND",
-		"THUD",
-		"TUNE",
-		"UNDE",
-		"TUNED"
-	]
+  "id": 227,
+  "letters": ["H", "U", "T", "N", "D", "E"],
+  "words": [
+    {
+      "word": "HUNTED",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "pursue for food or sport (as of wild animals)",
+      "zh": "vt. 狩獵, 打獵, 搜尋（hunt的過去式和過去分詞）"
+    },
+    {
+      "word": "THEN",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "subsequently or soon afterward (often used as sentence connectors)",
+      "zh": "adv. 然後, 當時"
+    },
+    {
+      "word": "TEN",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "being one more than nine",
+      "zh": "num. 十, 十個"
+    },
+    {
+      "word": "DUE",
+      "row": 2,
+      "col": 5,
+      "dir": "down",
+      "def": "owed and payable immediately or on demand",
+      "zh": "a. 到期的, 應得的, 應付的, 約定的"
+    },
+    {
+      "word": "END",
+      "row": 5,
+      "col": 2,
+      "dir": "across",
+      "def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+      "zh": "v. 結束, 終結, 終止"
+    },
+    {
+      "word": "NET",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "remaining after all deductions",
+      "zh": "a. 淨的, 最終的"
+    }
+  ],
+  "bonus": [
+    "DEN",
+    "DUN",
+    "EDH",
+    "ETH",
+    "HEN",
+    "HET",
+    "HUE",
+    "HUN",
+    "HUT",
+    "NTH",
+    "NUT",
+    "TED",
+    "THE",
+    "TUN",
+    "DENT",
+    "DUET",
+    "DUNE",
+    "DUNT",
+    "HENT",
+    "HUED",
+    "HUNT",
+    "NUDE",
+    "TEND",
+    "THUD",
+    "TUNE",
+    "UNDE",
+    "TUNED"
+  ]
 }

@@ -1,31 +1,31 @@
 {
-	"id": 397,
-	"letters": ["T", "N", "E", "H"],
-	"words": [
-		{
-			"word": "THEN",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "subsequently or soon afterward (often used as sentence connectors)",
-			"zh": "adv. 然後, 當時"
-		},
-		{
-			"word": "TEN",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "being one more than nine",
-			"zh": "num. 十, 十個"
-		},
-		{
-			"word": "NET",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "remaining after all deductions",
-			"zh": "a. 淨的, 最終的"
-		}
-	],
-	"bonus": ["ETH", "HEN", "HET", "NTH", "THE", "HENT"]
+  "id": 397,
+  "letters": ["T", "N", "E", "H"],
+  "words": [
+    {
+      "word": "THEN",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "subsequently or soon afterward (often used as sentence connectors)",
+      "zh": "adv. 然後, 當時"
+    },
+    {
+      "word": "TEN",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "being one more than nine",
+      "zh": "num. 十, 十個"
+    },
+    {
+      "word": "NET",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "remaining after all deductions",
+      "zh": "a. 淨的, 最終的"
+    }
+  ],
+  "bonus": ["ETH", "HEN", "HET", "NTH", "THE", "HENT"]
 }

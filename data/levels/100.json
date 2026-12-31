@@ -1,31 +1,31 @@
 {
-	"id": 100,
-	"letters": ["P", "A", "Y", "R"],
-	"words": [
-		{
-			"word": "PRAY",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "address a deity, a prophet, a saint or an object of worship; say a prayer",
-			"zh": "v. 祈禱, 懇求, 請"
-		},
-		{
-			"word": "PAY",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "give money, usually in exchange for goods or services",
-			"zh": "vt. 支付, 付清, 補償, 償還, 對...有利, 為...塗防水物"
-		},
-		{
-			"word": "RAY",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "a column of light (as from a beacon)",
-			"zh": "n. 光線, 射線, 閃爍, 光輝"
-		}
-	],
-	"bonus": ["PAR", "PRY", "PYA", "RAP", "RYA", "YAP", "YAR"]
+  "id": 100,
+  "letters": ["P", "A", "Y", "R"],
+  "words": [
+    {
+      "word": "PRAY",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "address a deity, a prophet, a saint or an object of worship; say a prayer",
+      "zh": "v. 祈禱, 懇求, 請"
+    },
+    {
+      "word": "PAY",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "give money, usually in exchange for goods or services",
+      "zh": "vt. 支付, 付清, 補償, 償還, 對...有利, 為...塗防水物"
+    },
+    {
+      "word": "RAY",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "a column of light (as from a beacon)",
+      "zh": "n. 光線, 射線, 閃爍, 光輝"
+    }
+  ],
+  "bonus": ["PAR", "PRY", "PYA", "RAP", "RYA", "YAP", "YAR"]
 }

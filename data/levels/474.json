@@ -1,86 +1,86 @@
 {
-	"id": 474,
-	"letters": ["E", "G", "E", "D", "T", "E", "R"],
-	"words": [
-		{
-			"word": "GREETED",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "express greetings upon meeting someone",
-			"zh": "vt. 問候, 致敬, 歡迎, 映入眼簾（greet的過去式和過去分詞）"
-		},
-		{
-			"word": "DEGREE",
-			"row": 1,
-			"col": 3,
-			"dir": "down",
-			"def": "a position on a scale of intensity or amount or quality",
-			"zh": "n. 程度, 度數, 學位, 度"
-		},
-		{
-			"word": "TREE",
-			"row": 6,
-			"col": 1,
-			"dir": "across",
-			"def": "a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown; includes both gymnosperms and angiosperms",
-			"zh": "n. 樹, 木料, 樹狀物"
-		},
-		{
-			"word": "EDGE",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "the boundary of a surface",
-			"zh": "n. 邊緣, 尖銳, 刀刃, 優勢"
-		},
-		{
-			"word": "GET",
-			"row": 4,
-			"col": 1,
-			"dir": "down",
-			"def": "come into the possession of something concrete or abstract",
-			"zh": "vt. 得到, 獲得, 變成, 使得, 收穫, 接通, 抓住, 染上"
-		},
-		{
-			"word": "RED",
-			"row": 0,
-			"col": 6,
-			"dir": "down",
-			"def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
-			"zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
-		}
-	],
-	"bonus": [
-		"DEE",
-		"ERE",
-		"ERG",
-		"GED",
-		"GEE",
-		"REE",
-		"REG",
-		"RET",
-		"TED",
-		"TEE",
-		"TEG",
-		"DEER",
-		"DEET",
-		"DERE",
-		"DREE",
-		"DREG",
-		"EGER",
-		"GEED",
-		"GREE",
-		"REDE",
-		"REED",
-		"RETE",
-		"TEED",
-		"DETER",
-		"EDGER",
-		"EGRET",
-		"GREED",
-		"GREET",
-		"TREED",
-		"DETERGE"
-	]
+  "id": 474,
+  "letters": ["E", "G", "E", "D", "T", "E", "R"],
+  "words": [
+    {
+      "word": "GREETED",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "express greetings upon meeting someone",
+      "zh": "vt. 問候, 致敬, 歡迎, 映入眼簾（greet的過去式和過去分詞）"
+    },
+    {
+      "word": "DEGREE",
+      "row": 1,
+      "col": 3,
+      "dir": "down",
+      "def": "a position on a scale of intensity or amount or quality",
+      "zh": "n. 程度, 度數, 學位, 度"
+    },
+    {
+      "word": "TREE",
+      "row": 6,
+      "col": 1,
+      "dir": "across",
+      "def": "a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown; includes both gymnosperms and angiosperms",
+      "zh": "n. 樹, 木料, 樹狀物"
+    },
+    {
+      "word": "EDGE",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "the boundary of a surface",
+      "zh": "n. 邊緣, 尖銳, 刀刃, 優勢"
+    },
+    {
+      "word": "GET",
+      "row": 4,
+      "col": 1,
+      "dir": "down",
+      "def": "come into the possession of something concrete or abstract",
+      "zh": "vt. 得到, 獲得, 變成, 使得, 收穫, 接通, 抓住, 染上"
+    },
+    {
+      "word": "RED",
+      "row": 0,
+      "col": 6,
+      "dir": "down",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
+      "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
+    }
+  ],
+  "bonus": [
+    "DEE",
+    "ERE",
+    "ERG",
+    "GED",
+    "GEE",
+    "REE",
+    "REG",
+    "RET",
+    "TED",
+    "TEE",
+    "TEG",
+    "DEER",
+    "DEET",
+    "DERE",
+    "DREE",
+    "DREG",
+    "EGER",
+    "GEED",
+    "GREE",
+    "REDE",
+    "REED",
+    "RETE",
+    "TEED",
+    "DETER",
+    "EDGER",
+    "EGRET",
+    "GREED",
+    "GREET",
+    "TREED",
+    "DETERGE"
+  ]
 }

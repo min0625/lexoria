@@ -1,96 +1,96 @@
 {
-	"id": 493,
-	"letters": ["S", "I", "M", "A", "C", "S", "F"],
-	"words": [
-		{
-			"word": "FASCISM",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "a political theory advocating an authoritarian hierarchical government (as opposed to democracy or liberalism)",
-			"zh": "n. 法西斯主義, 極端國家主義"
-		},
-		{
-			"word": "AIMS",
-			"row": 3,
-			"col": 1,
-			"dir": "down",
-			"def": "an anticipated outcome that is intended or that guides your planned actions",
-			"zh": "n. 目標, 瞄準, 擊中目標的能力（aim的複數）"
-		},
-		{
-			"word": "MASS",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "the property of a body that causes it to have weight in a gravitational field",
-			"zh": "n. 塊, 大多數, 質量, 大量, 群眾, 彌撒"
-		},
-		{
-			"word": "MISS",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "fail to perceive or to catch with the senses or the mind",
-			"zh": "vt. 未得到, 未達到, 未聽到, 未覺察, 逃脫, 遺漏, 錯過, 思念"
-		},
-		{
-			"word": "CAM",
-			"row": 3,
-			"col": 3,
-			"dir": "down",
-			"def": "a rotating disk shaped to convert circular into linear motion",
-			"zh": "n. 凸輪, 計算機輔助製造, 中央地址儲存器"
-		},
-		{
-			"word": "AIM",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "an anticipated outcome that is intended or that guides your planned actions",
-			"zh": "n. 目標, 瞄準, 擊中目標的能力"
-		},
-		{
-			"word": "MAC",
-			"row": 5,
-			"col": 3,
-			"dir": "across",
-			"def": "a waterproof raincoat made of rubberized fabric",
-			"zh": "n. 防水膠布, (英)雨衣, 老兄, 老弟"
-		}
-	],
-	"bonus": [
-		"AIS",
-		"AMI",
-		"ASS",
-		"CIS",
-		"FAS",
-		"IFS",
-		"ISM",
-		"MAS",
-		"MIS",
-		"SAC",
-		"SIC",
-		"SIM",
-		"SIS",
-		"AMIS",
-		"ASCI",
-		"CAMS",
-		"FISC",
-		"ISMS",
-		"MACS",
-		"MICA",
-		"SACS",
-		"SCAM",
-		"SICS",
-		"SIMA",
-		"SIMS",
-		"AMISS",
-		"FISCS",
-		"MAFIC",
-		"MICAS",
-		"SCAMS",
-		"SIMAS",
-		"MASSIF"
-	]
+  "id": 493,
+  "letters": ["S", "I", "M", "A", "C", "S", "F"],
+  "words": [
+    {
+      "word": "FASCISM",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "a political theory advocating an authoritarian hierarchical government (as opposed to democracy or liberalism)",
+      "zh": "n. 法西斯主義, 極端國家主義"
+    },
+    {
+      "word": "AIMS",
+      "row": 3,
+      "col": 1,
+      "dir": "down",
+      "def": "an anticipated outcome that is intended or that guides your planned actions",
+      "zh": "n. 目標, 瞄準, 擊中目標的能力（aim的複數）"
+    },
+    {
+      "word": "MASS",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "the property of a body that causes it to have weight in a gravitational field",
+      "zh": "n. 塊, 大多數, 質量, 大量, 群眾, 彌撒"
+    },
+    {
+      "word": "MISS",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "fail to perceive or to catch with the senses or the mind",
+      "zh": "vt. 未得到, 未達到, 未聽到, 未覺察, 逃脫, 遺漏, 錯過, 思念"
+    },
+    {
+      "word": "CAM",
+      "row": 3,
+      "col": 3,
+      "dir": "down",
+      "def": "a rotating disk shaped to convert circular into linear motion",
+      "zh": "n. 凸輪, 計算機輔助製造, 中央地址儲存器"
+    },
+    {
+      "word": "AIM",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "an anticipated outcome that is intended or that guides your planned actions",
+      "zh": "n. 目標, 瞄準, 擊中目標的能力"
+    },
+    {
+      "word": "MAC",
+      "row": 5,
+      "col": 3,
+      "dir": "across",
+      "def": "a waterproof raincoat made of rubberized fabric",
+      "zh": "n. 防水膠布, (英)雨衣, 老兄, 老弟"
+    }
+  ],
+  "bonus": [
+    "AIS",
+    "AMI",
+    "ASS",
+    "CIS",
+    "FAS",
+    "IFS",
+    "ISM",
+    "MAS",
+    "MIS",
+    "SAC",
+    "SIC",
+    "SIM",
+    "SIS",
+    "AMIS",
+    "ASCI",
+    "CAMS",
+    "FISC",
+    "ISMS",
+    "MACS",
+    "MICA",
+    "SACS",
+    "SCAM",
+    "SICS",
+    "SIMA",
+    "SIMS",
+    "AMISS",
+    "FISCS",
+    "MAFIC",
+    "MICAS",
+    "SCAMS",
+    "SIMAS",
+    "MASSIF"
+  ]
 }

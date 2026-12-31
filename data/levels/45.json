@@ -1,31 +1,31 @@
 {
-	"id": 45,
-	"letters": ["A", "B", "S", "E"],
-	"words": [
-		{
-			"word": "BASE",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "use as a basis for; found on",
-			"zh": "vt. 以...作基礎"
-		},
-		{
-			"word": "ABS",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "the muscles of the abdomen",
-			"zh": "n. 腹肌"
-		},
-		{
-			"word": "SEA",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "a division of an ocean or a large body of salt water partially enclosed by land",
-			"zh": "n. 海, 海洋, 海浪, 大量"
-		}
-	],
-	"bonus": ["BAS", "SAB", "SAE", "SABE"]
+  "id": 45,
+  "letters": ["A", "B", "S", "E"],
+  "words": [
+    {
+      "word": "BASE",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "use as a basis for; found on",
+      "zh": "vt. 以...作基礎"
+    },
+    {
+      "word": "ABS",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "the muscles of the abdomen",
+      "zh": "n. 腹肌"
+    },
+    {
+      "word": "SEA",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "a division of an ocean or a large body of salt water partially enclosed by land",
+      "zh": "n. 海, 海洋, 海浪, 大量"
+    }
+  ],
+  "bonus": ["BAS", "SAB", "SAE", "SABE"]
 }

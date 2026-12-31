@@ -1,71 +1,71 @@
 {
-	"id": 213,
-	"letters": ["E", "T", "G", "E", "N", "L"],
-	"words": [
-		{
-			"word": "GENTLE",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "soft and mild; not harsh or stern or severe",
-			"zh": "a. 溫和的, 文雅的"
-		},
-		{
-			"word": "NET",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "remaining after all deductions",
-			"zh": "a. 淨的, 最終的"
-		},
-		{
-			"word": "LET",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "make it possible through a specific action or lack of action for something to happen",
-			"zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
-		},
-		{
-			"word": "TEN",
-			"row": 2,
-			"col": 4,
-			"dir": "across",
-			"def": "being one more than nine",
-			"zh": "num. 十, 十個"
-		},
-		{
-			"word": "GET",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "come into the possession of something concrete or abstract",
-			"zh": "vt. 得到, 獲得, 變成, 使得, 收穫, 接通, 抓住, 染上"
-		}
-	],
-	"bonus": [
-		"EEL",
-		"ENG",
-		"GEE",
-		"GEL",
-		"GEN",
-		"LEE",
-		"LEG",
-		"NEE",
-		"TEE",
-		"TEG",
-		"TEL",
-		"GELT",
-		"GENE",
-		"GENT",
-		"GLEE",
-		"GLEN",
-		"LEET",
-		"LENT",
-		"TEEL",
-		"TEEN",
-		"TELE",
-		"GENET",
-		"GLEET"
-	]
+  "id": 213,
+  "letters": ["E", "T", "G", "E", "N", "L"],
+  "words": [
+    {
+      "word": "GENTLE",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "soft and mild; not harsh or stern or severe",
+      "zh": "a. 溫和的, 文雅的"
+    },
+    {
+      "word": "NET",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "remaining after all deductions",
+      "zh": "a. 淨的, 最終的"
+    },
+    {
+      "word": "LET",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "make it possible through a specific action or lack of action for something to happen",
+      "zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
+    },
+    {
+      "word": "TEN",
+      "row": 2,
+      "col": 4,
+      "dir": "across",
+      "def": "being one more than nine",
+      "zh": "num. 十, 十個"
+    },
+    {
+      "word": "GET",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "come into the possession of something concrete or abstract",
+      "zh": "vt. 得到, 獲得, 變成, 使得, 收穫, 接通, 抓住, 染上"
+    }
+  ],
+  "bonus": [
+    "EEL",
+    "ENG",
+    "GEE",
+    "GEL",
+    "GEN",
+    "LEE",
+    "LEG",
+    "NEE",
+    "TEE",
+    "TEG",
+    "TEL",
+    "GELT",
+    "GENE",
+    "GENT",
+    "GLEE",
+    "GLEN",
+    "LEET",
+    "LENT",
+    "TEEL",
+    "TEEN",
+    "TELE",
+    "GENET",
+    "GLEET"
+  ]
 }

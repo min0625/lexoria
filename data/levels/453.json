@@ -1,31 +1,31 @@
 {
-	"id": 453,
-	"letters": ["A", "M", "E", "C"],
-	"words": [
-		{
-			"word": "CAME",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "move toward, travel toward something or somebody or approach something or somebody",
-			"zh": "vi. 過來, 來, 到達, 出現, 開始（come的過去式）"
-		},
-		{
-			"word": "ACE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "the smallest whole number or a numeral representing this number",
-			"zh": "n. 么點, 好手, 少許, 發球得分"
-		},
-		{
-			"word": "MAC",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "a waterproof raincoat made of rubberized fabric",
-			"zh": "n. 防水膠布, (英)雨衣, 老兄, 老弟"
-		}
-	],
-	"bonus": ["CAM", "MAE", "ACME", "MACE"]
+  "id": 453,
+  "letters": ["A", "M", "E", "C"],
+  "words": [
+    {
+      "word": "CAME",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "move toward, travel toward something or somebody or approach something or somebody",
+      "zh": "vi. 過來, 來, 到達, 出現, 開始（come的過去式）"
+    },
+    {
+      "word": "ACE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "the smallest whole number or a numeral representing this number",
+      "zh": "n. 么點, 好手, 少許, 發球得分"
+    },
+    {
+      "word": "MAC",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "a waterproof raincoat made of rubberized fabric",
+      "zh": "n. 防水膠布, (英)雨衣, 老兄, 老弟"
+    }
+  ],
+  "bonus": ["CAM", "MAE", "ACME", "MACE"]
 }

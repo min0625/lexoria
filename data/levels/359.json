@@ -1,47 +1,47 @@
 {
-	"id": 359,
-	"letters": ["N", "T", "S", "C", "E"],
-	"words": [
-		{
-			"word": "SCENT",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "a distinctive odor that is pleasant",
-			"zh": "n. 氣味, 香味, 香水, 蹤跡, 痕跡, 線索, 嗅覺"
-		},
-		{
-			"word": "CENT",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "a fractional monetary unit of several countries",
-			"zh": "n. 分"
-		},
-		{
-			"word": "SENT",
-			"row": 2,
-			"col": 2,
-			"dir": "down",
-			"def": "cause to go somewhere",
-			"zh": "vt. 傳送, 使進入, 寄, 派遣, 發射, 使陷於（send的過去式和過去分詞）"
-		},
-		{
-			"word": "SET",
-			"row": 3,
-			"col": 0,
-			"dir": "down",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		},
-		{
-			"word": "TEN",
-			"row": 5,
-			"col": 2,
-			"dir": "across",
-			"def": "being one more than nine",
-			"zh": "num. 十, 十個"
-		}
-	],
-	"bonus": ["ENS", "NET", "SEC", "SEN", "NEST", "NETS", "SECT", "TENS", "CENTS"]
+  "id": 359,
+  "letters": ["N", "T", "S", "C", "E"],
+  "words": [
+    {
+      "word": "SCENT",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "a distinctive odor that is pleasant",
+      "zh": "n. 氣味, 香味, 香水, 蹤跡, 痕跡, 線索, 嗅覺"
+    },
+    {
+      "word": "CENT",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "a fractional monetary unit of several countries",
+      "zh": "n. 分"
+    },
+    {
+      "word": "SENT",
+      "row": 2,
+      "col": 2,
+      "dir": "down",
+      "def": "cause to go somewhere",
+      "zh": "vt. 傳送, 使進入, 寄, 派遣, 發射, 使陷於（send的過去式和過去分詞）"
+    },
+    {
+      "word": "SET",
+      "row": 3,
+      "col": 0,
+      "dir": "down",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    },
+    {
+      "word": "TEN",
+      "row": 5,
+      "col": 2,
+      "dir": "across",
+      "def": "being one more than nine",
+      "zh": "num. 十, 十個"
+    }
+  ],
+  "bonus": ["ENS", "NET", "SEC", "SEN", "NEST", "NETS", "SECT", "TENS", "CENTS"]
 }

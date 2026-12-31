@@ -1,47 +1,47 @@
 {
-	"id": 199,
-	"letters": ["W", "L", "F", "N", "O"],
-	"words": [
-		{
-			"word": "FLOWN",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "travel through the air; be airborne",
-			"zh": "vi. 飛, 飛翔, 飄揚, 逃走（fly的過去分詞）"
-		},
-		{
-			"word": "NOW",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "at the present moment",
-			"zh": "adv. 現在, 剛才, 目前"
-		},
-		{
-			"word": "LOW",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "less than normal in degree or intensity or amount",
-			"zh": "a. 低的, 消沉的, 低等的, 淺的, 卑賤的"
-		},
-		{
-			"word": "WON",
-			"row": 0,
-			"col": 1,
-			"dir": "across",
-			"def": "be the winner in a contest or competition; be victorious",
-			"zh": "vt. 贏得, 打勝, 成功（win的過去式和過去分詞）"
-		},
-		{
-			"word": "OWN",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "belonging to or on behalf of a specified person (especially yourself); preceded by a possessive",
-			"zh": "a. 自己的, 嫡親的, 同胞的"
-		}
-	],
-	"bonus": ["FON", "OWL", "FLOW", "FOWL", "LOWN", "WOLF"]
+  "id": 199,
+  "letters": ["W", "L", "F", "N", "O"],
+  "words": [
+    {
+      "word": "FLOWN",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "travel through the air; be airborne",
+      "zh": "vi. 飛, 飛翔, 飄揚, 逃走（fly的過去分詞）"
+    },
+    {
+      "word": "NOW",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "at the present moment",
+      "zh": "adv. 現在, 剛才, 目前"
+    },
+    {
+      "word": "LOW",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "less than normal in degree or intensity or amount",
+      "zh": "a. 低的, 消沉的, 低等的, 淺的, 卑賤的"
+    },
+    {
+      "word": "WON",
+      "row": 0,
+      "col": 1,
+      "dir": "across",
+      "def": "be the winner in a contest or competition; be victorious",
+      "zh": "vt. 贏得, 打勝, 成功（win的過去式和過去分詞）"
+    },
+    {
+      "word": "OWN",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "belonging to or on behalf of a specified person (especially yourself); preceded by a possessive",
+      "zh": "a. 自己的, 嫡親的, 同胞的"
+    }
+  ],
+  "bonus": ["FON", "OWL", "FLOW", "FOWL", "LOWN", "WOLF"]
 }

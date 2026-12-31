@@ -1,59 +1,59 @@
 {
-	"id": 247,
-	"letters": ["E", "C", "O", "O", "D", "K"],
-	"words": [
-		{
-			"word": "COOKED",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "prepare a hot meal",
-			"zh": "vt. 烹調, 煮飯, 加熱（cook的過去式和過去分詞）"
-		},
-		{
-			"word": "COOK",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "prepare a hot meal",
-			"zh": "vt. 烹調, 煮飯, 加熱"
-		},
-		{
-			"word": "CODE",
-			"row": 2,
-			"col": 0,
-			"dir": "down",
-			"def": "a set of rules or principles or laws (especially written ones)",
-			"zh": "n. 程式碼, 密碼, 法規, 法典"
-		},
-		{
-			"word": "DECK",
-			"row": 2,
-			"col": 5,
-			"dir": "down",
-			"def": "any of various platforms built into a vessel",
-			"zh": "n. 甲板, (汽車後部的)行李倉"
-		},
-		{
-			"word": "DOC",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "a licensed medical practitioner",
-			"zh": "n. 醫生（doctor的口語）"
-		}
-	],
-	"bonus": [
-		"COD",
-		"COO",
-		"DOE",
-		"ODE",
-		"OKE",
-		"COED",
-		"COKE",
-		"DECO",
-		"DOCK",
-		"COKED",
-		"COOED"
-	]
+  "id": 247,
+  "letters": ["E", "C", "O", "O", "D", "K"],
+  "words": [
+    {
+      "word": "COOKED",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "prepare a hot meal",
+      "zh": "vt. 烹調, 煮飯, 加熱（cook的過去式和過去分詞）"
+    },
+    {
+      "word": "COOK",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "prepare a hot meal",
+      "zh": "vt. 烹調, 煮飯, 加熱"
+    },
+    {
+      "word": "CODE",
+      "row": 2,
+      "col": 0,
+      "dir": "down",
+      "def": "a set of rules or principles or laws (especially written ones)",
+      "zh": "n. 程式碼, 密碼, 法規, 法典"
+    },
+    {
+      "word": "DECK",
+      "row": 2,
+      "col": 5,
+      "dir": "down",
+      "def": "any of various platforms built into a vessel",
+      "zh": "n. 甲板, (汽車後部的)行李倉"
+    },
+    {
+      "word": "DOC",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "a licensed medical practitioner",
+      "zh": "n. 醫生（doctor的口語）"
+    }
+  ],
+  "bonus": [
+    "COD",
+    "COO",
+    "DOE",
+    "ODE",
+    "OKE",
+    "COED",
+    "COKE",
+    "DECO",
+    "DOCK",
+    "COKED",
+    "COOED"
+  ]
 }

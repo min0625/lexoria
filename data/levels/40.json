@@ -1,31 +1,31 @@
 {
-	"id": 40,
-	"letters": ["S", "K", "I", "N"],
-	"words": [
-		{
-			"word": "SINK",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "fall or descend to a lower place or level",
-			"zh": "vi. 下沉, 沉沒, 下陷, 減弱, 衰退, 消沉, 墮落, 滲透"
-		},
-		{
-			"word": "SKIN",
-			"row": 0,
-			"col": 1,
-			"dir": "down",
-			"def": "a natural protective body covering and site of the sense of touch",
-			"zh": "n. 皮膚, 皮"
-		},
-		{
-			"word": "SIN",
-			"row": 0,
-			"col": 1,
-			"dir": "across",
-			"def": "estrangement from god",
-			"zh": "n. 罪, 犯罪, 過失, 失禮"
-		}
-	],
-	"bonus": ["INK", "INS", "KIN", "SKI", "INKS", "KINS"]
+  "id": 40,
+  "letters": ["S", "K", "I", "N"],
+  "words": [
+    {
+      "word": "SINK",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "fall or descend to a lower place or level",
+      "zh": "vi. 下沉, 沉沒, 下陷, 減弱, 衰退, 消沉, 墮落, 滲透"
+    },
+    {
+      "word": "SKIN",
+      "row": 0,
+      "col": 1,
+      "dir": "down",
+      "def": "a natural protective body covering and site of the sense of touch",
+      "zh": "n. 皮膚, 皮"
+    },
+    {
+      "word": "SIN",
+      "row": 0,
+      "col": 1,
+      "dir": "across",
+      "def": "estrangement from god",
+      "zh": "n. 罪, 犯罪, 過失, 失禮"
+    }
+  ],
+  "bonus": ["INK", "INS", "KIN", "SKI", "INKS", "KINS"]
 }

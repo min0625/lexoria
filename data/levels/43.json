@@ -1,39 +1,39 @@
 {
-	"id": 43,
-	"letters": ["N", "I", "K", "L"],
-	"words": [
-		{
-			"word": "LINK",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "make a logical or causal connection",
-			"zh": "vt. 連結, 聯合, 挽住"
-		},
-		{
-			"word": "INK",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "a liquid used for printing or writing or drawing",
-			"zh": "n. 墨水, 墨汁"
-		},
-		{
-			"word": "KIN",
-			"row": 4,
-			"col": 1,
-			"dir": "across",
-			"def": "a person having kinship with another or others",
-			"zh": "n. 親戚, 同族, 血緣關係, 家族"
-		},
-		{
-			"word": "LIN",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "a waterfall, or the pool below it",
-			"zh": "n. 瀑布；瀑布下的水潭"
-		}
-	],
-	"bonus": ["ILK", "NIL", "KILN"]
+  "id": 43,
+  "letters": ["N", "I", "K", "L"],
+  "words": [
+    {
+      "word": "LINK",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "make a logical or causal connection",
+      "zh": "vt. 連結, 聯合, 挽住"
+    },
+    {
+      "word": "INK",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "a liquid used for printing or writing or drawing",
+      "zh": "n. 墨水, 墨汁"
+    },
+    {
+      "word": "KIN",
+      "row": 4,
+      "col": 1,
+      "dir": "across",
+      "def": "a person having kinship with another or others",
+      "zh": "n. 親戚, 同族, 血緣關係, 家族"
+    },
+    {
+      "word": "LIN",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "a waterfall, or the pool below it",
+      "zh": "n. 瀑布；瀑布下的水潭"
+    }
+  ],
+  "bonus": ["ILK", "NIL", "KILN"]
 }

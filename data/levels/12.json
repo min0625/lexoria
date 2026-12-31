@@ -1,23 +1,23 @@
 {
-	"id": 12,
-	"letters": ["G", "O", "D"],
-	"words": [
-		{
-			"word": "DOG",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a member of the genus Canis (probably descended from the common wolf) that has been domesticated by man since prehistoric times; occurs in many breeds",
-			"zh": "n. 狗, 壞蛋"
-		},
-		{
-			"word": "GOD",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "any supernatural being worshipped as controlling some part of the world or some aspect of life or who is the personification of a force",
-			"zh": "n. 上帝, 神像, 偶像"
-		}
-	],
-	"bonus": []
+  "id": 12,
+  "letters": ["G", "O", "D"],
+  "words": [
+    {
+      "word": "DOG",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a member of the genus Canis (probably descended from the common wolf) that has been domesticated by man since prehistoric times; occurs in many breeds",
+      "zh": "n. 狗, 壞蛋"
+    },
+    {
+      "word": "GOD",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "any supernatural being worshipped as controlling some part of the world or some aspect of life or who is the personification of a force",
+      "zh": "n. 上帝, 神像, 偶像"
+    }
+  ],
+  "bonus": []
 }

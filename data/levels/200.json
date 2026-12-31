@@ -1,39 +1,39 @@
 {
-	"id": 200,
-	"letters": ["T", "U", "K", "R", "N"],
-	"words": [
-		{
-			"word": "TRUNK",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "the main stem of a tree; usually covered with bark; the bole is usually the part that is commercially useful for lumber",
-			"zh": "n. 樹幹, 幹線, 軀幹, 主幹, 象鼻, 箱子"
-		},
-		{
-			"word": "TURN",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "change orientation or direction, also in the abstract sense",
-			"zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通"
-		},
-		{
-			"word": "NUT",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "usually large hard-shelled seed",
-			"zh": "n. 堅果, 核心, 螺帽"
-		},
-		{
-			"word": "RUN",
-			"row": 1,
-			"col": 2,
-			"dir": "across",
-			"def": "move fast by using one's feet, with one foot off the ground at any given time",
-			"zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
-		}
-	],
-	"bonus": ["RUT", "TUN", "URN", "KNUR", "RUNT", "TURK"]
+  "id": 200,
+  "letters": ["T", "U", "K", "R", "N"],
+  "words": [
+    {
+      "word": "TRUNK",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "the main stem of a tree; usually covered with bark; the bole is usually the part that is commercially useful for lumber",
+      "zh": "n. 樹幹, 幹線, 軀幹, 主幹, 象鼻, 箱子"
+    },
+    {
+      "word": "TURN",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "change orientation or direction, also in the abstract sense",
+      "zh": "vt. 使旋轉, 轉彎, 轉動, 使轉向, 驅趕, 阻擋, 兌換, 改寫, 使作對, 繞過, 使流通"
+    },
+    {
+      "word": "NUT",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "usually large hard-shelled seed",
+      "zh": "n. 堅果, 核心, 螺帽"
+    },
+    {
+      "word": "RUN",
+      "row": 1,
+      "col": 2,
+      "dir": "across",
+      "def": "move fast by using one's feet, with one foot off the ground at any given time",
+      "zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延"
+    }
+  ],
+  "bonus": ["RUT", "TUN", "URN", "KNUR", "RUNT", "TURK"]
 }

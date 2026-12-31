@@ -1,31 +1,31 @@
 {
-	"id": 55,
-	"letters": ["T", "E", "R", "N"],
-	"words": [
-		{
-			"word": "RENT",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a payment or series of payments made by the lessee to an owner for use of some property, facility, equipment, or service",
-			"zh": "n. 租金, 房租, 出租物, 裂縫, 破裂處, 分裂"
-		},
-		{
-			"word": "NET",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "remaining after all deductions",
-			"zh": "a. 淨的, 最終的"
-		},
-		{
-			"word": "TEN",
-			"row": 0,
-			"col": 1,
-			"dir": "across",
-			"def": "being one more than nine",
-			"zh": "num. 十, 十個"
-		}
-	],
-	"bonus": ["ERN", "RET", "TERN"]
+  "id": 55,
+  "letters": ["T", "E", "R", "N"],
+  "words": [
+    {
+      "word": "RENT",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a payment or series of payments made by the lessee to an owner for use of some property, facility, equipment, or service",
+      "zh": "n. 租金, 房租, 出租物, 裂縫, 破裂處, 分裂"
+    },
+    {
+      "word": "NET",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "remaining after all deductions",
+      "zh": "a. 淨的, 最終的"
+    },
+    {
+      "word": "TEN",
+      "row": 0,
+      "col": 1,
+      "dir": "across",
+      "def": "being one more than nine",
+      "zh": "num. 十, 十個"
+    }
+  ],
+  "bonus": ["ERN", "RET", "TERN"]
 }

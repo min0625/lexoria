@@ -1,39 +1,39 @@
 {
-	"id": 20,
-	"letters": ["A", "M", "N", "E"],
-	"words": [
-		{
-			"word": "NAME",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a language unit by which a person or thing is known",
-			"zh": "n. 名字, 名稱, 姓名, 名義, 名譽, 檔名"
-		},
-		{
-			"word": "MEAN",
-			"row": 1,
-			"col": 3,
-			"dir": "down",
-			"def": "mean or intend to express or convey",
-			"zh": "vt. 意謂, 想要, 意欲, 預定"
-		},
-		{
-			"word": "MEN",
-			"row": 4,
-			"col": 1,
-			"dir": "across",
-			"def": "an adult person who is male (as opposed to a woman)",
-			"zh": "n. 男人, 人類, 人（man的複數）"
-		},
-		{
-			"word": "MAN",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "an adult person who is male (as opposed to a woman)",
-			"zh": "n. 男人, 人類, 人"
-		}
-	],
-	"bonus": ["ANE", "MAE", "NAE", "NAM", "AMEN", "MANE", "NEMA"]
+  "id": 20,
+  "letters": ["A", "M", "N", "E"],
+  "words": [
+    {
+      "word": "NAME",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a language unit by which a person or thing is known",
+      "zh": "n. 名字, 名稱, 姓名, 名義, 名譽, 檔名"
+    },
+    {
+      "word": "MEAN",
+      "row": 1,
+      "col": 3,
+      "dir": "down",
+      "def": "mean or intend to express or convey",
+      "zh": "vt. 意謂, 想要, 意欲, 預定"
+    },
+    {
+      "word": "MEN",
+      "row": 4,
+      "col": 1,
+      "dir": "across",
+      "def": "an adult person who is male (as opposed to a woman)",
+      "zh": "n. 男人, 人類, 人（man的複數）"
+    },
+    {
+      "word": "MAN",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "an adult person who is male (as opposed to a woman)",
+      "zh": "n. 男人, 人類, 人"
+    }
+  ],
+  "bonus": ["ANE", "MAE", "NAE", "NAM", "AMEN", "MANE", "NEMA"]
 }

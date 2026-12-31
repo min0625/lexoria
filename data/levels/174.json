@@ -1,63 +1,63 @@
 {
-	"id": 174,
-	"letters": ["V", "O", "L", "D", "E"],
-	"words": [
-		{
-			"word": "LOVED",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "have a great affection or liking for",
-			"zh": "vt. 愛, 愛好, 愛慕（love的過去式和過去分詞）"
-		},
-		{
-			"word": "LOVE",
-			"row": 2,
-			"col": 2,
-			"dir": "down",
-			"def": "have a great affection or liking for",
-			"zh": "vt. 愛, 愛好, 愛慕"
-		},
-		{
-			"word": "OLD",
-			"row": 3,
-			"col": 0,
-			"dir": "down",
-			"def": "(used especially of persons) having lived for a relatively long time or attained a specific age",
-			"zh": "a. 老的, 舊的, 古老的, 年長的, 老練的"
-		},
-		{
-			"word": "LED",
-			"row": 2,
-			"col": 2,
-			"dir": "across",
-			"def": "take somebody somewhere",
-			"zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包（lead的過去式和過去分詞）"
-		},
-		{
-			"word": "DOE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "mature female of mammals of which the male is called `buck'",
-			"zh": "n. 母鹿, 雌兔"
-		}
-	],
-	"bonus": [
-		"DEL",
-		"DEV",
-		"DOL",
-		"ELD",
-		"LEV",
-		"ODE",
-		"OLE",
-		"VOE",
-		"DOLE",
-		"DOVE",
-		"LEVO",
-		"LODE",
-		"VELD",
-		"VOLE",
-		"VOLED"
-	]
+  "id": 174,
+  "letters": ["V", "O", "L", "D", "E"],
+  "words": [
+    {
+      "word": "LOVED",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "have a great affection or liking for",
+      "zh": "vt. 愛, 愛好, 愛慕（love的過去式和過去分詞）"
+    },
+    {
+      "word": "LOVE",
+      "row": 2,
+      "col": 2,
+      "dir": "down",
+      "def": "have a great affection or liking for",
+      "zh": "vt. 愛, 愛好, 愛慕"
+    },
+    {
+      "word": "OLD",
+      "row": 3,
+      "col": 0,
+      "dir": "down",
+      "def": "(used especially of persons) having lived for a relatively long time or attained a specific age",
+      "zh": "a. 老的, 舊的, 古老的, 年長的, 老練的"
+    },
+    {
+      "word": "LED",
+      "row": 2,
+      "col": 2,
+      "dir": "across",
+      "def": "take somebody somewhere",
+      "zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包（lead的過去式和過去分詞）"
+    },
+    {
+      "word": "DOE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "mature female of mammals of which the male is called `buck'",
+      "zh": "n. 母鹿, 雌兔"
+    }
+  ],
+  "bonus": [
+    "DEL",
+    "DEV",
+    "DOL",
+    "ELD",
+    "LEV",
+    "ODE",
+    "OLE",
+    "VOE",
+    "DOLE",
+    "DOVE",
+    "LEVO",
+    "LODE",
+    "VELD",
+    "VOLE",
+    "VOLED"
+  ]
 }

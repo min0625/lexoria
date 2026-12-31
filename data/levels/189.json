@@ -1,64 +1,64 @@
 {
-	"id": 189,
-	"letters": ["R", "E", "C", "S", "U"],
-	"words": [
-		{
-			"word": "CURSE",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "utter obscenities or profanities",
-			"zh": "vt. 詛咒, 咒罵"
-		},
-		{
-			"word": "SURE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "having or feeling no doubt or uncertainty; confident and assured",
-			"zh": "a. 確信, 必然的, 必定的"
-		},
-		{
-			"word": "USER",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a person who makes use of a thing; someone who uses or employs something",
-			"zh": "n. 使用者"
-		},
-		{
-			"word": "USE",
-			"row": 2,
-			"col": 0,
-			"dir": "down",
-			"def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
-			"zh": "vt. 使用, 利用, 運用, 耗費"
-		}
-	],
-	"bonus": [
-		"CUE",
-		"CUR",
-		"ECU",
-		"ERS",
-		"REC",
-		"RES",
-		"RUE",
-		"SEC",
-		"SER",
-		"SUE",
-		"CRUS",
-		"CUES",
-		"CURE",
-		"CURS",
-		"ECRU",
-		"ECUS",
-		"RECS",
-		"RUES",
-		"RUSE",
-		"SUER",
-		"CRUSE",
-		"CURES",
-		"ECRUS",
-		"SUCRE"
-	]
+  "id": 189,
+  "letters": ["R", "E", "C", "S", "U"],
+  "words": [
+    {
+      "word": "CURSE",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "utter obscenities or profanities",
+      "zh": "vt. 詛咒, 咒罵"
+    },
+    {
+      "word": "SURE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "having or feeling no doubt or uncertainty; confident and assured",
+      "zh": "a. 確信, 必然的, 必定的"
+    },
+    {
+      "word": "USER",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a person who makes use of a thing; someone who uses or employs something",
+      "zh": "n. 使用者"
+    },
+    {
+      "word": "USE",
+      "row": 2,
+      "col": 0,
+      "dir": "down",
+      "def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+      "zh": "vt. 使用, 利用, 運用, 耗費"
+    }
+  ],
+  "bonus": [
+    "CUE",
+    "CUR",
+    "ECU",
+    "ERS",
+    "REC",
+    "RES",
+    "RUE",
+    "SEC",
+    "SER",
+    "SUE",
+    "CRUS",
+    "CUES",
+    "CURE",
+    "CURS",
+    "ECRU",
+    "ECUS",
+    "RECS",
+    "RUES",
+    "RUSE",
+    "SUER",
+    "CRUSE",
+    "CURES",
+    "ECRUS",
+    "SUCRE"
+  ]
 }

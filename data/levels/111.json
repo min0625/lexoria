@@ -1,58 +1,58 @@
 {
-	"id": 111,
-	"letters": ["L", "I", "A", "D", "Y"],
-	"words": [
-		{
-			"word": "DAILY",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "every day; without missing a day",
-			"zh": "adv. 每日地, 日常地"
-		},
-		{
-			"word": "LADY",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "a polite name for any woman",
-			"zh": "n. 淑女, 夫人, 女士, 貴婦"
-		},
-		{
-			"word": "DAY",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "time for Earth to make a complete rotation on its axis",
-			"zh": "n. 天, 日子, 白天, 工作日"
-		},
-		{
-			"word": "AID",
-			"row": 0,
-			"col": 2,
-			"dir": "across",
-			"def": "give help or assistance; be of service",
-			"zh": "vt. 援助, 幫助, 有助於"
-		},
-		{
-			"word": "LAY",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放置, 鋪設, 產（卵）, 平息"
-		}
-	],
-	"bonus": [
-		"AIL",
-		"DAL",
-		"LAD",
-		"LID",
-		"YID",
-		"DIAL",
-		"IDLY",
-		"IDYL",
-		"LAID",
-		"YALD"
-	]
+  "id": 111,
+  "letters": ["L", "I", "A", "D", "Y"],
+  "words": [
+    {
+      "word": "DAILY",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "every day; without missing a day",
+      "zh": "adv. 每日地, 日常地"
+    },
+    {
+      "word": "LADY",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "a polite name for any woman",
+      "zh": "n. 淑女, 夫人, 女士, 貴婦"
+    },
+    {
+      "word": "DAY",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "time for Earth to make a complete rotation on its axis",
+      "zh": "n. 天, 日子, 白天, 工作日"
+    },
+    {
+      "word": "AID",
+      "row": 0,
+      "col": 2,
+      "dir": "across",
+      "def": "give help or assistance; be of service",
+      "zh": "vt. 援助, 幫助, 有助於"
+    },
+    {
+      "word": "LAY",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放置, 鋪設, 產（卵）, 平息"
+    }
+  ],
+  "bonus": [
+    "AIL",
+    "DAL",
+    "LAD",
+    "LID",
+    "YID",
+    "DIAL",
+    "IDLY",
+    "IDYL",
+    "LAID",
+    "YALD"
+  ]
 }

@@ -1,53 +1,53 @@
 {
-	"id": 122,
-	"letters": ["R", "C", "S", "O", "P"],
-	"words": [
-		{
-			"word": "CROPS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "the yield from plants in a single growing season",
-			"zh": "n. 農作物, 產量, 平頭（crop的複數）"
-		},
-		{
-			"word": "COPS",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "uncomplimentary terms for a policeman",
-			"zh": "n. 警官（cop的複數）"
-		},
-		{
-			"word": "PRO",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "an athlete who plays for pay",
-			"zh": "n. 職業選手, 專家（professional的口語）"
-		},
-		{
-			"word": "COP",
-			"row": 0,
-			"col": 3,
-			"dir": "across",
-			"def": "uncomplimentary terms for a policeman",
-			"zh": "n. 警官"
-		}
-	],
-	"bonus": [
-		"COR",
-		"COS",
-		"OPS",
-		"ORC",
-		"ORS",
-		"ROC",
-		"SOP",
-		"CROP",
-		"ORCS",
-		"PROS",
-		"ROCS",
-		"SCOP",
-		"CORPS"
-	]
+  "id": 122,
+  "letters": ["R", "C", "S", "O", "P"],
+  "words": [
+    {
+      "word": "CROPS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "the yield from plants in a single growing season",
+      "zh": "n. 農作物, 產量, 平頭（crop的複數）"
+    },
+    {
+      "word": "COPS",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "uncomplimentary terms for a policeman",
+      "zh": "n. 警官（cop的複數）"
+    },
+    {
+      "word": "PRO",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "an athlete who plays for pay",
+      "zh": "n. 職業選手, 專家（professional的口語）"
+    },
+    {
+      "word": "COP",
+      "row": 0,
+      "col": 3,
+      "dir": "across",
+      "def": "uncomplimentary terms for a policeman",
+      "zh": "n. 警官"
+    }
+  ],
+  "bonus": [
+    "COR",
+    "COS",
+    "OPS",
+    "ORC",
+    "ORS",
+    "ROC",
+    "SOP",
+    "CROP",
+    "ORCS",
+    "PROS",
+    "ROCS",
+    "SCOP",
+    "CORPS"
+  ]
 }

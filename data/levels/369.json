@@ -1,104 +1,104 @@
 {
-	"id": 369,
-	"letters": ["A", "S", "G", "S", "A", "E", "V"],
-	"words": [
-		{
-			"word": "SAVAGES",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "a member of an uncivilized people",
-			"zh": "n. 原始人, 粗魯人（savage的複數）"
-		},
-		{
-			"word": "SAVAGE",
-			"row": 2,
-			"col": 6,
-			"dir": "down",
-			"def": "(of persons or their actions) able or disposed to inflict pain or suffering",
-			"zh": "a. 未開化的, 野蠻的, 無禮的, 殘酷的, 原始的, 粗魯的, 未開發的"
-		},
-		{
-			"word": "SAVES",
-			"row": 4,
-			"col": 4,
-			"dir": "across",
-			"def": "save from ruin, destruction, or harm",
-			"zh": "vt. 解救, 挽救, 儲蓄, 儲存, 節省, 保留（save的第三人稱單數）"
-		},
-		{
-			"word": "SAVE",
-			"row": 1,
-			"col": 1,
-			"dir": "down",
-			"def": "save from ruin, destruction, or harm",
-			"zh": "vt. 解救, 挽救, 儲蓄, 儲存, 節省, 保留"
-		},
-		{
-			"word": "GAVE",
-			"row": 7,
-			"col": 3,
-			"dir": "across",
-			"def": "cause to have, in the abstract sense or physical sense",
-			"zh": "vt. 給, 授予, 供給, 產生, 發表, 付出, 獻出, 讓出（give的過去式）"
-		},
-		{
-			"word": "AGE",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "how long something has existed",
-			"zh": "n. 年齡, 老年, 成年, 壽命, 時代, 時期"
-		},
-		{
-			"word": "SEA",
-			"row": 0,
-			"col": 3,
-			"dir": "across",
-			"def": "a division of an ocean or a large body of salt water partially enclosed by land",
-			"zh": "n. 海, 海洋, 海浪, 大量"
-		},
-		{
-			"word": "GAS",
-			"row": 2,
-			"col": 4,
-			"dir": "down",
-			"def": "the state of matter distinguished from the solid and liquid states by: relatively low density and viscosity; relatively great expansion and contraction with changes in pressure and temperature; the ability to diffuse readily; and the spontaneous tendency to become distributed uniformly throughout any container",
-			"zh": "n. 氣體, 汽油, 瓦斯"
-		}
-	],
-	"bonus": [
-		"AAS",
-		"AGA",
-		"ASS",
-		"AVA",
-		"AVE",
-		"ESS",
-		"GAE",
-		"SAE",
-		"SAG",
-		"SEG",
-		"VAS",
-		"VEG",
-		"AGAS",
-		"AGES",
-		"ASEA",
-		"AVES",
-		"GAES",
-		"SAGA",
-		"SAGE",
-		"SAGS",
-		"SEAS",
-		"SEGS",
-		"VASA",
-		"VASE",
-		"AGAVE",
-		"AVGAS",
-		"GASES",
-		"SAGAS",
-		"SAGES",
-		"VASES",
-		"AGAVES",
-		"AVGASES"
-	]
+  "id": 369,
+  "letters": ["A", "S", "G", "S", "A", "E", "V"],
+  "words": [
+    {
+      "word": "SAVAGES",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "a member of an uncivilized people",
+      "zh": "n. 原始人, 粗魯人（savage的複數）"
+    },
+    {
+      "word": "SAVAGE",
+      "row": 2,
+      "col": 6,
+      "dir": "down",
+      "def": "(of persons or their actions) able or disposed to inflict pain or suffering",
+      "zh": "a. 未開化的, 野蠻的, 無禮的, 殘酷的, 原始的, 粗魯的, 未開發的"
+    },
+    {
+      "word": "SAVES",
+      "row": 4,
+      "col": 4,
+      "dir": "across",
+      "def": "save from ruin, destruction, or harm",
+      "zh": "vt. 解救, 挽救, 儲蓄, 儲存, 節省, 保留（save的第三人稱單數）"
+    },
+    {
+      "word": "SAVE",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "save from ruin, destruction, or harm",
+      "zh": "vt. 解救, 挽救, 儲蓄, 儲存, 節省, 保留"
+    },
+    {
+      "word": "GAVE",
+      "row": 7,
+      "col": 3,
+      "dir": "across",
+      "def": "cause to have, in the abstract sense or physical sense",
+      "zh": "vt. 給, 授予, 供給, 產生, 發表, 付出, 獻出, 讓出（give的過去式）"
+    },
+    {
+      "word": "AGE",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "how long something has existed",
+      "zh": "n. 年齡, 老年, 成年, 壽命, 時代, 時期"
+    },
+    {
+      "word": "SEA",
+      "row": 0,
+      "col": 3,
+      "dir": "across",
+      "def": "a division of an ocean or a large body of salt water partially enclosed by land",
+      "zh": "n. 海, 海洋, 海浪, 大量"
+    },
+    {
+      "word": "GAS",
+      "row": 2,
+      "col": 4,
+      "dir": "down",
+      "def": "the state of matter distinguished from the solid and liquid states by: relatively low density and viscosity; relatively great expansion and contraction with changes in pressure and temperature; the ability to diffuse readily; and the spontaneous tendency to become distributed uniformly throughout any container",
+      "zh": "n. 氣體, 汽油, 瓦斯"
+    }
+  ],
+  "bonus": [
+    "AAS",
+    "AGA",
+    "ASS",
+    "AVA",
+    "AVE",
+    "ESS",
+    "GAE",
+    "SAE",
+    "SAG",
+    "SEG",
+    "VAS",
+    "VEG",
+    "AGAS",
+    "AGES",
+    "ASEA",
+    "AVES",
+    "GAES",
+    "SAGA",
+    "SAGE",
+    "SAGS",
+    "SEAS",
+    "SEGS",
+    "VASA",
+    "VASE",
+    "AGAVE",
+    "AVGAS",
+    "GASES",
+    "SAGAS",
+    "SAGES",
+    "VASES",
+    "AGAVES",
+    "AVGASES"
+  ]
 }

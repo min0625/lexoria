@@ -1,74 +1,74 @@
 {
-	"id": 208,
-	"letters": ["W", "A", "A", "S", "I", "T"],
-	"words": [
-		{
-			"word": "AWAITS",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "look forward to the probable occurrence of",
-			"zh": "vt. 等候（await的第三人稱單數）"
-		},
-		{
-			"word": "WAIT",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "stay in one place and anticipate or expect something",
-			"zh": "vt. 等候, 期待, 延緩, 伺候, 推遲"
-		},
-		{
-			"word": "SAW",
-			"row": 1,
-			"col": 5,
-			"dir": "down",
-			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去式）"
-		},
-		{
-			"word": "ITS",
-			"row": 3,
-			"col": 1,
-			"dir": "across",
-			"def": "of or belonging to it",
-			"zh": "pron. 它的"
-		},
-		{
-			"word": "WAS",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的過去式）"
-		}
-	],
-	"bonus": [
-		"AAS",
-		"AIS",
-		"AIT",
-		"AWA",
-		"SAT",
-		"SIT",
-		"TAS",
-		"TAW",
-		"TIS",
-		"TWA",
-		"WAT",
-		"WIS",
-		"WIT",
-		"AITS",
-		"SATI",
-		"STAW",
-		"SWAT",
-		"TAWS",
-		"TWAS",
-		"WAST",
-		"WATS",
-		"WIST",
-		"WITS",
-		"AWAIT",
-		"WAIST",
-		"WAITS"
-	]
+  "id": 208,
+  "letters": ["W", "A", "A", "S", "I", "T"],
+  "words": [
+    {
+      "word": "AWAITS",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "look forward to the probable occurrence of",
+      "zh": "vt. 等候（await的第三人稱單數）"
+    },
+    {
+      "word": "WAIT",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "stay in one place and anticipate or expect something",
+      "zh": "vt. 等候, 期待, 延緩, 伺候, 推遲"
+    },
+    {
+      "word": "SAW",
+      "row": 1,
+      "col": 5,
+      "dir": "down",
+      "def": "perceive by sight or have the power to perceive by sight",
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去式）"
+    },
+    {
+      "word": "ITS",
+      "row": 3,
+      "col": 1,
+      "dir": "across",
+      "def": "of or belonging to it",
+      "zh": "pron. 它的"
+    },
+    {
+      "word": "WAS",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的過去式）"
+    }
+  ],
+  "bonus": [
+    "AAS",
+    "AIS",
+    "AIT",
+    "AWA",
+    "SAT",
+    "SIT",
+    "TAS",
+    "TAW",
+    "TIS",
+    "TWA",
+    "WAT",
+    "WIS",
+    "WIT",
+    "AITS",
+    "SATI",
+    "STAW",
+    "SWAT",
+    "TAWS",
+    "TWAS",
+    "WAST",
+    "WATS",
+    "WIST",
+    "WITS",
+    "AWAIT",
+    "WAIST",
+    "WAITS"
+  ]
 }

@@ -1,55 +1,55 @@
 {
-	"id": 140,
-	"letters": ["B", "E", "O", "R", "P"],
-	"words": [
-		{
-			"word": "PROBE",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "question or examine thoroughly and closely",
-			"zh": "v. 用探針探測, 調查, 探索"
-		},
-		{
-			"word": "ROB",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "take something away by force or without the consent of the owner",
-			"zh": "v. 搶奪, 搶掠, 剝奪"
-		},
-		{
-			"word": "PRO",
-			"row": 0,
-			"col": 2,
-			"dir": "across",
-			"def": "an athlete who plays for pay",
-			"zh": "n. 職業選手, 專家（professional的口語）"
-		},
-		{
-			"word": "REP",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "informal abbreviation of `representative'",
-			"zh": "n. 代表, 業務代表（representative的口語）"
-		}
-	],
-	"bonus": [
-		"BOP",
-		"BRO",
-		"OBE",
-		"OPE",
-		"ORB",
-		"ORE",
-		"PER",
-		"REB",
-		"ROE",
-		"BORE",
-		"PORE",
-		"REPO",
-		"ROBE",
-		"ROPE",
-		"REBOP"
-	]
+  "id": 140,
+  "letters": ["B", "E", "O", "R", "P"],
+  "words": [
+    {
+      "word": "PROBE",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "question or examine thoroughly and closely",
+      "zh": "v. 用探針探測, 調查, 探索"
+    },
+    {
+      "word": "ROB",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "take something away by force or without the consent of the owner",
+      "zh": "v. 搶奪, 搶掠, 剝奪"
+    },
+    {
+      "word": "PRO",
+      "row": 0,
+      "col": 2,
+      "dir": "across",
+      "def": "an athlete who plays for pay",
+      "zh": "n. 職業選手, 專家（professional的口語）"
+    },
+    {
+      "word": "REP",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "informal abbreviation of `representative'",
+      "zh": "n. 代表, 業務代表（representative的口語）"
+    }
+  ],
+  "bonus": [
+    "BOP",
+    "BRO",
+    "OBE",
+    "OPE",
+    "ORB",
+    "ORE",
+    "PER",
+    "REB",
+    "ROE",
+    "BORE",
+    "PORE",
+    "REPO",
+    "ROBE",
+    "ROPE",
+    "REBOP"
+  ]
 }

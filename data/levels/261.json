@@ -1,78 +1,78 @@
 {
-	"id": 261,
-	"letters": ["O", "S", "E", "Y", "N", "J"],
-	"words": [
-		{
-			"word": "ENJOYS",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "derive or receive pleasure from; get enjoyment from; take pleasure in",
-			"zh": "vt. 享受, 喜歡, 欣賞（enjoy的第三人稱單數）"
-		},
-		{
-			"word": "ENJOY",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "derive or receive pleasure from; get enjoyment from; take pleasure in",
-			"zh": "vt. 享受, 喜歡, 欣賞"
-		},
-		{
-			"word": "SON",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "a male human offspring",
-			"zh": "n. 兒子, 女婿, 子孫"
-		},
-		{
-			"word": "ONE",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "the smallest whole number or a numeral representing this number",
-			"zh": "num. 一, 一個"
-		},
-		{
-			"word": "YES",
-			"row": 3,
-			"col": 2,
-			"dir": "down",
-			"def": "an affirmative",
-			"zh": "n. 是, 同意"
-		}
-	],
-	"bonus": [
-		"ENS",
-		"EON",
-		"JOE",
-		"JOY",
-		"NOS",
-		"OES",
-		"ONS",
-		"OSE",
-		"SEN",
-		"SOY",
-		"SYN",
-		"YEN",
-		"YON",
-		"EONS",
-		"JEON",
-		"JOES",
-		"JOEY",
-		"JOYS",
-		"NOES",
-		"NOSE",
-		"NOSY",
-		"ONES",
-		"OYES",
-		"SNYE",
-		"SONE",
-		"SYNE",
-		"YENS",
-		"JOEYS",
-		"JONES",
-		"NOSEY"
-	]
+  "id": 261,
+  "letters": ["O", "S", "E", "Y", "N", "J"],
+  "words": [
+    {
+      "word": "ENJOYS",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "derive or receive pleasure from; get enjoyment from; take pleasure in",
+      "zh": "vt. 享受, 喜歡, 欣賞（enjoy的第三人稱單數）"
+    },
+    {
+      "word": "ENJOY",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "derive or receive pleasure from; get enjoyment from; take pleasure in",
+      "zh": "vt. 享受, 喜歡, 欣賞"
+    },
+    {
+      "word": "SON",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "a male human offspring",
+      "zh": "n. 兒子, 女婿, 子孫"
+    },
+    {
+      "word": "ONE",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "the smallest whole number or a numeral representing this number",
+      "zh": "num. 一, 一個"
+    },
+    {
+      "word": "YES",
+      "row": 3,
+      "col": 2,
+      "dir": "down",
+      "def": "an affirmative",
+      "zh": "n. 是, 同意"
+    }
+  ],
+  "bonus": [
+    "ENS",
+    "EON",
+    "JOE",
+    "JOY",
+    "NOS",
+    "OES",
+    "ONS",
+    "OSE",
+    "SEN",
+    "SOY",
+    "SYN",
+    "YEN",
+    "YON",
+    "EONS",
+    "JEON",
+    "JOES",
+    "JOEY",
+    "JOYS",
+    "NOES",
+    "NOSE",
+    "NOSY",
+    "ONES",
+    "OYES",
+    "SNYE",
+    "SONE",
+    "SYNE",
+    "YENS",
+    "JOEYS",
+    "JONES",
+    "NOSEY"
+  ]
 }

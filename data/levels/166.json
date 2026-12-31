@@ -1,67 +1,67 @@
 {
-	"id": 166,
-	"letters": ["A", "K", "E", "R", "B"],
-	"words": [
-		{
-			"word": "BRAKE",
-			"row": 3,
-			"col": 1,
-			"dir": "across",
-			"def": "a restraint used to slow or stop a vehicle",
-			"zh": "n. 剎車, 阻礙, 叢林"
-		},
-		{
-			"word": "BREAK",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "destroy the integrity of; usually by force; cause to separate into pieces or fragments",
-			"zh": "vt. 打破, 弄破, 弄壞, 破壞, 違反, 打斷, 削弱, 放棄"
-		},
-		{
-			"word": "BEAR",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "put up with something or somebody unpleasant",
-			"zh": "vt. 忍受, 支承, 產生, 懷有, 通過賣空使跌價"
-		},
-		{
-			"word": "ARE",
-			"row": 1,
-			"col": 5,
-			"dir": "down",
-			"def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
-			"zh": "v. 是, 表示, 在（be的變化形）"
-		},
-		{
-			"word": "BAR",
-			"row": 3,
-			"col": 1,
-			"dir": "down",
-			"def": "a room or establishment where alcoholic drinks are served over a counter",
-			"zh": "n. 條, 棒, 酒吧, 柵, 障礙物"
-		}
-	],
-	"bonus": [
-		"ARB",
-		"ARK",
-		"BRA",
-		"EAR",
-		"ERA",
-		"KAB",
-		"KAE",
-		"KEA",
-		"REB",
-		"BAKE",
-		"BARE",
-		"BARK",
-		"BEAK",
-		"BRAE",
-		"KBAR",
-		"KERB",
-		"RAKE",
-		"BAKER",
-		"KEBAR"
-	]
+  "id": 166,
+  "letters": ["A", "K", "E", "R", "B"],
+  "words": [
+    {
+      "word": "BRAKE",
+      "row": 3,
+      "col": 1,
+      "dir": "across",
+      "def": "a restraint used to slow or stop a vehicle",
+      "zh": "n. 剎車, 阻礙, 叢林"
+    },
+    {
+      "word": "BREAK",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "destroy the integrity of; usually by force; cause to separate into pieces or fragments",
+      "zh": "vt. 打破, 弄破, 弄壞, 破壞, 違反, 打斷, 削弱, 放棄"
+    },
+    {
+      "word": "BEAR",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "put up with something or somebody unpleasant",
+      "zh": "vt. 忍受, 支承, 產生, 懷有, 通過賣空使跌價"
+    },
+    {
+      "word": "ARE",
+      "row": 1,
+      "col": 5,
+      "dir": "down",
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
+    },
+    {
+      "word": "BAR",
+      "row": 3,
+      "col": 1,
+      "dir": "down",
+      "def": "a room or establishment where alcoholic drinks are served over a counter",
+      "zh": "n. 條, 棒, 酒吧, 柵, 障礙物"
+    }
+  ],
+  "bonus": [
+    "ARB",
+    "ARK",
+    "BRA",
+    "EAR",
+    "ERA",
+    "KAB",
+    "KAE",
+    "KEA",
+    "REB",
+    "BAKE",
+    "BARE",
+    "BARK",
+    "BEAK",
+    "BRAE",
+    "KBAR",
+    "KERB",
+    "RAKE",
+    "BAKER",
+    "KEBAR"
+  ]
 }

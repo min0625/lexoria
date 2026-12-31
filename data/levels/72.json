@@ -1,31 +1,31 @@
 {
-	"id": 72,
-	"letters": ["I", "E", "S", "L"],
-	"words": [
-		{
-			"word": "ISLE",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "a small island",
-			"zh": "n. 小島, 群島"
-		},
-		{
-			"word": "LIES",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "be located or situated somewhere; occupy a certain position",
-			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊（lie的第三人稱單數）"
-		},
-		{
-			"word": "LIE",
-			"row": 1,
-			"col": 2,
-			"dir": "down",
-			"def": "be located or situated somewhere; occupy a certain position",
-			"zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
-		}
-	],
-	"bonus": ["ELS", "LEI", "LIS", "SEI", "SEL", "LEIS"]
+  "id": 72,
+  "letters": ["I", "E", "S", "L"],
+  "words": [
+    {
+      "word": "ISLE",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "a small island",
+      "zh": "n. 小島, 群島"
+    },
+    {
+      "word": "LIES",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊（lie的第三人稱單數）"
+    },
+    {
+      "word": "LIE",
+      "row": 1,
+      "col": 2,
+      "dir": "down",
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
+    }
+  ],
+  "bonus": ["ELS", "LEI", "LIS", "SEI", "SEL", "LEIS"]
 }

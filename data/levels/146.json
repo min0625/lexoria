@@ -1,39 +1,39 @@
 {
-	"id": 146,
-	"letters": ["F", "T", "I", "F", "S"],
-	"words": [
-		{
-			"word": "STIFF",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "not moving or operating freely",
-			"zh": "a. 堅硬的, 嚴厲的, 呆板的, 生硬的, 剛強的, 強烈的, 粘的, 稠的, 艱難的"
-		},
-		{
-			"word": "ITS",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "of or belonging to it",
-			"zh": "pron. 它的"
-		},
-		{
-			"word": "SIT",
-			"row": 2,
-			"col": 2,
-			"dir": "across",
-			"def": "be seated",
-			"zh": "vi. 坐, 就座, 坐落"
-		},
-		{
-			"word": "FIT",
-			"row": 0,
-			"col": 4,
-			"dir": "down",
-			"def": "be agreeable or acceptable to",
-			"zh": "vt. 適合, 安裝, 使合身, 使適應, 使合格"
-		}
-	],
-	"bonus": ["IFF", "IFS", "TIS", "FIST", "FITS", "SIFT", "TIFF", "TIFFS"]
+  "id": 146,
+  "letters": ["F", "T", "I", "F", "S"],
+  "words": [
+    {
+      "word": "STIFF",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "not moving or operating freely",
+      "zh": "a. 堅硬的, 嚴厲的, 呆板的, 生硬的, 剛強的, 強烈的, 粘的, 稠的, 艱難的"
+    },
+    {
+      "word": "ITS",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "of or belonging to it",
+      "zh": "pron. 它的"
+    },
+    {
+      "word": "SIT",
+      "row": 2,
+      "col": 2,
+      "dir": "across",
+      "def": "be seated",
+      "zh": "vi. 坐, 就座, 坐落"
+    },
+    {
+      "word": "FIT",
+      "row": 0,
+      "col": 4,
+      "dir": "down",
+      "def": "be agreeable or acceptable to",
+      "zh": "vt. 適合, 安裝, 使合身, 使適應, 使合格"
+    }
+  ],
+  "bonus": ["IFF", "IFS", "TIS", "FIST", "FITS", "SIFT", "TIFF", "TIFFS"]
 }

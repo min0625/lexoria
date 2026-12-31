@@ -1,70 +1,70 @@
 {
-	"id": 297,
-	"letters": ["F", "R", "B", "D", "I", "O"],
-	"words": [
-		{
-			"word": "FORBID",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "command against",
-			"zh": "vt. 禁止, 不準, 妨礙"
-		},
-		{
-			"word": "BIRD",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings",
-			"zh": "n. 鳥, 羽毛球"
-		},
-		{
-			"word": "FORD",
-			"row": 2,
-			"col": 0,
-			"dir": "down",
-			"def": "a shallow area in a stream that can be forded",
-			"zh": "n. 淺灘, 福特汽車"
-		},
-		{
-			"word": "RID",
-			"row": 4,
-			"col": 3,
-			"dir": "across",
-			"def": "relieve from",
-			"zh": "vt. 免除, 以...清除, 使獲自由, 使擺脫"
-		},
-		{
-			"word": "BID",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "propose a payment",
-			"zh": "v. 命令, 吩咐, 請求, 表示, 宣佈, 投標"
-		}
-	],
-	"bonus": [
-		"BIO",
-		"BOD",
-		"BRO",
-		"DIB",
-		"DOR",
-		"FIB",
-		"FID",
-		"FIR",
-		"FOB",
-		"FOR",
-		"FRO",
-		"OBI",
-		"ORB",
-		"RIB",
-		"RIF",
-		"ROB",
-		"ROD",
-		"BRIO",
-		"DRIB",
-		"FIDO",
-		"FORB",
-		"FIORD"
-	]
+  "id": 297,
+  "letters": ["F", "R", "B", "D", "I", "O"],
+  "words": [
+    {
+      "word": "FORBID",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "command against",
+      "zh": "vt. 禁止, 不準, 妨礙"
+    },
+    {
+      "word": "BIRD",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings",
+      "zh": "n. 鳥, 羽毛球"
+    },
+    {
+      "word": "FORD",
+      "row": 2,
+      "col": 0,
+      "dir": "down",
+      "def": "a shallow area in a stream that can be forded",
+      "zh": "n. 淺灘, 福特汽車"
+    },
+    {
+      "word": "RID",
+      "row": 4,
+      "col": 3,
+      "dir": "across",
+      "def": "relieve from",
+      "zh": "vt. 免除, 以...清除, 使獲自由, 使擺脫"
+    },
+    {
+      "word": "BID",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "propose a payment",
+      "zh": "v. 命令, 吩咐, 請求, 表示, 宣佈, 投標"
+    }
+  ],
+  "bonus": [
+    "BIO",
+    "BOD",
+    "BRO",
+    "DIB",
+    "DOR",
+    "FIB",
+    "FID",
+    "FIR",
+    "FOB",
+    "FOR",
+    "FRO",
+    "OBI",
+    "ORB",
+    "RIB",
+    "RIF",
+    "ROB",
+    "ROD",
+    "BRIO",
+    "DRIB",
+    "FIDO",
+    "FORB",
+    "FIORD"
+  ]
 }

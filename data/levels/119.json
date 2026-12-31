@@ -1,70 +1,70 @@
 {
-	"id": 119,
-	"letters": ["E", "S", "O", "T", "L"],
-	"words": [
-		{
-			"word": "STOLE",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "take without the owner's consent",
-			"zh": "vt. 剽竊；偷偷地做；偷竊；vi. 竊取；偷偷地行動；[棒球]偷壘；n. [口]偷竊；便宜貨；偷壘；[籃球]斷球（steal的過去式）"
-		},
-		{
-			"word": "LOST",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "fail to keep or to maintain; cease to have, either physically or in an abstract sense",
-			"zh": "vt. 遺失, 損失, 丟失, 使失去, 錯過, 浪費, 迷失, 使迷路, 輸去, 使沉溺於（lose的過去式和過去分詞）"
-		},
-		{
-			"word": "LET",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "make it possible through a specific action or lack of action for something to happen",
-			"zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
-		},
-		{
-			"word": "LOT",
-			"row": 0,
-			"col": 0,
-			"dir": "across",
-			"def": "(often followed by `of') a large number or amount or extent",
-			"zh": "n. 運氣, 籤, 抽籤, 份額, 許多, 一堆"
-		},
-		{
-			"word": "SET",
-			"row": 4,
-			"col": 1,
-			"dir": "across",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		}
-	],
-	"bonus": [
-		"ELS",
-		"OES",
-		"OLE",
-		"OSE",
-		"SEL",
-		"SOL",
-		"SOT",
-		"TEL",
-		"TOE",
-		"LEST",
-		"LETS",
-		"LOSE",
-		"LOTS",
-		"OLES",
-		"SLOE",
-		"SLOT",
-		"SOLE",
-		"TELS",
-		"TOES",
-		"TOLE",
-		"TELOS",
-		"TOLES"
-	]
+  "id": 119,
+  "letters": ["E", "S", "O", "T", "L"],
+  "words": [
+    {
+      "word": "STOLE",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "take without the owner's consent",
+      "zh": "vt. 剽竊；偷偷地做；偷竊；vi. 竊取；偷偷地行動；[棒球]偷壘；n. [口]偷竊；便宜貨；偷壘；[籃球]斷球（steal的過去式）"
+    },
+    {
+      "word": "LOST",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "fail to keep or to maintain; cease to have, either physically or in an abstract sense",
+      "zh": "vt. 遺失, 損失, 丟失, 使失去, 錯過, 浪費, 迷失, 使迷路, 輸去, 使沉溺於（lose的過去式和過去分詞）"
+    },
+    {
+      "word": "LET",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "make it possible through a specific action or lack of action for something to happen",
+      "zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
+    },
+    {
+      "word": "LOT",
+      "row": 0,
+      "col": 0,
+      "dir": "across",
+      "def": "(often followed by `of') a large number or amount or extent",
+      "zh": "n. 運氣, 籤, 抽籤, 份額, 許多, 一堆"
+    },
+    {
+      "word": "SET",
+      "row": 4,
+      "col": 1,
+      "dir": "across",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    }
+  ],
+  "bonus": [
+    "ELS",
+    "OES",
+    "OLE",
+    "OSE",
+    "SEL",
+    "SOL",
+    "SOT",
+    "TEL",
+    "TOE",
+    "LEST",
+    "LETS",
+    "LOSE",
+    "LOTS",
+    "OLES",
+    "SLOE",
+    "SLOT",
+    "SOLE",
+    "TELS",
+    "TOES",
+    "TOLE",
+    "TELOS",
+    "TOLES"
+  ]
 }

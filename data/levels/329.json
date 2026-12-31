@@ -1,94 +1,94 @@
 {
-	"id": 329,
-	"letters": ["P", "S", "T", "X", "C", "E", "E"],
-	"words": [
-		{
-			"word": "EXPECTS",
-			"row": 5,
-			"col": 0,
-			"dir": "across",
-			"def": "regard something as probable or likely",
-			"zh": "vt. 預期, 盼望, 期待（expect的第三人稱單數）"
-		},
-		{
-			"word": "EXPECT",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "regard something as probable or likely",
-			"zh": "vt. 預期, 盼望, 期待"
-		},
-		{
-			"word": "EXCEPT",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "take exception to",
-			"zh": "vt. 除, 除外"
-		},
-		{
-			"word": "STEP",
-			"row": 7,
-			"col": 2,
-			"dir": "across",
-			"def": "any maneuver made as part of progress toward a goal",
-			"zh": "n. 步驟, 步, 步幅, 腳步聲, 踏級, 步伐, 短距離, 步態, 手段, 等級"
-		},
-		{
-			"word": "SET",
-			"row": 4,
-			"col": 0,
-			"dir": "down",
-			"def": "put into a certain place or abstract location",
-			"zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
-		},
-		{
-			"word": "SEE",
-			"row": 0,
-			"col": 0,
-			"dir": "down",
-			"def": "perceive by sight or have the power to perceive by sight",
-			"zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
-		},
-		{
-			"word": "PET",
-			"row": 0,
-			"col": 5,
-			"dir": "down",
-			"def": "a domesticated animal kept for companionship or amusement",
-			"zh": "n. 寵物, 受寵愛的人, 寵壞的孩子, 不悅, 生氣"
-		}
-	],
-	"bonus": [
-		"CEE",
-		"CEP",
-		"PEC",
-		"PEE",
-		"PES",
-		"SEC",
-		"SEX",
-		"TEE",
-		"CEES",
-		"CEPE",
-		"CEPS",
-		"CETE",
-		"EXEC",
-		"EXES",
-		"PECS",
-		"PEES",
-		"PEST",
-		"PETS",
-		"SECT",
-		"SEEP",
-		"SEPT",
-		"SEXT",
-		"SPEC",
-		"TEES",
-		"CEPES",
-		"CETES",
-		"EXECS",
-		"STEEP",
-		"EXSECT",
-		"EXCEPTS"
-	]
+  "id": 329,
+  "letters": ["P", "S", "T", "X", "C", "E", "E"],
+  "words": [
+    {
+      "word": "EXPECTS",
+      "row": 5,
+      "col": 0,
+      "dir": "across",
+      "def": "regard something as probable or likely",
+      "zh": "vt. 預期, 盼望, 期待（expect的第三人稱單數）"
+    },
+    {
+      "word": "EXPECT",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "regard something as probable or likely",
+      "zh": "vt. 預期, 盼望, 期待"
+    },
+    {
+      "word": "EXCEPT",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "take exception to",
+      "zh": "vt. 除, 除外"
+    },
+    {
+      "word": "STEP",
+      "row": 7,
+      "col": 2,
+      "dir": "across",
+      "def": "any maneuver made as part of progress toward a goal",
+      "zh": "n. 步驟, 步, 步幅, 腳步聲, 踏級, 步伐, 短距離, 步態, 手段, 等級"
+    },
+    {
+      "word": "SET",
+      "row": 4,
+      "col": 0,
+      "dir": "down",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
+    },
+    {
+      "word": "SEE",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "perceive by sight or have the power to perceive by sight",
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
+    },
+    {
+      "word": "PET",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "a domesticated animal kept for companionship or amusement",
+      "zh": "n. 寵物, 受寵愛的人, 寵壞的孩子, 不悅, 生氣"
+    }
+  ],
+  "bonus": [
+    "CEE",
+    "CEP",
+    "PEC",
+    "PEE",
+    "PES",
+    "SEC",
+    "SEX",
+    "TEE",
+    "CEES",
+    "CEPE",
+    "CEPS",
+    "CETE",
+    "EXEC",
+    "EXES",
+    "PECS",
+    "PEES",
+    "PEST",
+    "PETS",
+    "SECT",
+    "SEEP",
+    "SEPT",
+    "SEXT",
+    "SPEC",
+    "TEES",
+    "CEPES",
+    "CETES",
+    "EXECS",
+    "STEEP",
+    "EXSECT",
+    "EXCEPTS"
+  ]
 }

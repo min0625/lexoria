@@ -1,39 +1,39 @@
 {
-	"id": 38,
-	"letters": ["T", "I", "F", "S"],
-	"words": [
-		{
-			"word": "FITS",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "be agreeable or acceptable to",
-			"zh": "vt. 適合, 安裝, 使合身, 使適應, 使合格（fit的第三人稱單數）"
-		},
-		{
-			"word": "FIT",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "be agreeable or acceptable to",
-			"zh": "vt. 適合, 安裝, 使合身, 使適應, 使合格"
-		},
-		{
-			"word": "SIT",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "be seated",
-			"zh": "vi. 坐, 就座, 坐落"
-		},
-		{
-			"word": "ITS",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "of or belonging to it",
-			"zh": "pron. 它的"
-		}
-	],
-	"bonus": ["IFS", "TIS", "FIST", "SIFT"]
+  "id": 38,
+  "letters": ["T", "I", "F", "S"],
+  "words": [
+    {
+      "word": "FITS",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "be agreeable or acceptable to",
+      "zh": "vt. 適合, 安裝, 使合身, 使適應, 使合格（fit的第三人稱單數）"
+    },
+    {
+      "word": "FIT",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "be agreeable or acceptable to",
+      "zh": "vt. 適合, 安裝, 使合身, 使適應, 使合格"
+    },
+    {
+      "word": "SIT",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "be seated",
+      "zh": "vi. 坐, 就座, 坐落"
+    },
+    {
+      "word": "ITS",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "of or belonging to it",
+      "zh": "pron. 它的"
+    }
+  ],
+  "bonus": ["IFS", "TIS", "FIST", "SIFT"]
 }

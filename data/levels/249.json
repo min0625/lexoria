@@ -1,55 +1,55 @@
 {
-	"id": 249,
-	"letters": ["D", "P", "E", "O", "P", "P"],
-	"words": [
-		{
-			"word": "POPPED",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "make a sharp explosive noise",
-			"zh": "vt. 使發出爆裂聲, 開槍打, 突然伸出（pop的過去式和過去分詞）"
-		},
-		{
-			"word": "POPE",
-			"row": 0,
-			"col": 3,
-			"dir": "down",
-			"def": "the head of the Roman Catholic Church",
-			"zh": "n. 羅馬教皇, 主教"
-		},
-		{
-			"word": "DOPE",
-			"row": 0,
-			"col": 1,
-			"dir": "across",
-			"def": "street names for marijuana",
-			"zh": "n. 吸毒者, 笨蛋, 麻醉藥物, 粘稠物"
-		},
-		{
-			"word": "POP",
-			"row": 2,
-			"col": 0,
-			"dir": "down",
-			"def": "make a sharp explosive noise",
-			"zh": "vt. 使發出爆裂聲, 開槍打, 突然伸出"
-		},
-		{
-			"word": "POD",
-			"row": 4,
-			"col": 0,
-			"dir": "across",
-			"def": "the vessel that contains the seeds of a plant (not the seeds themselves)",
-			"zh": "n. 豆莢, (豆莢狀的)保護性外殼, 扁豆形礦體"
-		},
-		{
-			"word": "DOE",
-			"row": 2,
-			"col": 5,
-			"dir": "down",
-			"def": "mature female of mammals of which the male is called `buck'",
-			"zh": "n. 母鹿, 雌兔"
-		}
-	],
-	"bonus": ["ODE", "OPE", "PED", "PEP", "OPED", "PEPO"]
+  "id": 249,
+  "letters": ["D", "P", "E", "O", "P", "P"],
+  "words": [
+    {
+      "word": "POPPED",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "make a sharp explosive noise",
+      "zh": "vt. 使發出爆裂聲, 開槍打, 突然伸出（pop的過去式和過去分詞）"
+    },
+    {
+      "word": "POPE",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "the head of the Roman Catholic Church",
+      "zh": "n. 羅馬教皇, 主教"
+    },
+    {
+      "word": "DOPE",
+      "row": 0,
+      "col": 1,
+      "dir": "across",
+      "def": "street names for marijuana",
+      "zh": "n. 吸毒者, 笨蛋, 麻醉藥物, 粘稠物"
+    },
+    {
+      "word": "POP",
+      "row": 2,
+      "col": 0,
+      "dir": "down",
+      "def": "make a sharp explosive noise",
+      "zh": "vt. 使發出爆裂聲, 開槍打, 突然伸出"
+    },
+    {
+      "word": "POD",
+      "row": 4,
+      "col": 0,
+      "dir": "across",
+      "def": "the vessel that contains the seeds of a plant (not the seeds themselves)",
+      "zh": "n. 豆莢, (豆莢狀的)保護性外殼, 扁豆形礦體"
+    },
+    {
+      "word": "DOE",
+      "row": 2,
+      "col": 5,
+      "dir": "down",
+      "def": "mature female of mammals of which the male is called `buck'",
+      "zh": "n. 母鹿, 雌兔"
+    }
+  ],
+  "bonus": ["ODE", "OPE", "PED", "PEP", "OPED", "PEPO"]
 }

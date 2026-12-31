@@ -1,39 +1,39 @@
 {
-	"id": 82,
-	"letters": ["D", "N", "O", "E"],
-	"words": [
-		{
-			"word": "DONE",
-			"row": 2,
-			"col": 0,
-			"dir": "across",
-			"def": "engage in",
-			"zh": "v. 做, 進行, 完成（do的過去分詞）"
-		},
-		{
-			"word": "END",
-			"row": 2,
-			"col": 3,
-			"dir": "down",
-			"def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
-			"zh": "v. 結束, 終結, 終止"
-		},
-		{
-			"word": "ONE",
-			"row": 2,
-			"col": 1,
-			"dir": "down",
-			"def": "the smallest whole number or a numeral representing this number",
-			"zh": "num. 一, 一個"
-		},
-		{
-			"word": "DON",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "put clothing on one's body",
-			"zh": "vt. 穿上"
-		}
-	],
-	"bonus": ["DEN", "DOE", "EON", "NOD", "ODE", "NODE"]
+  "id": 82,
+  "letters": ["D", "N", "O", "E"],
+  "words": [
+    {
+      "word": "DONE",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
+      "def": "engage in",
+      "zh": "v. 做, 進行, 完成（do的過去分詞）"
+    },
+    {
+      "word": "END",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+      "zh": "v. 結束, 終結, 終止"
+    },
+    {
+      "word": "ONE",
+      "row": 2,
+      "col": 1,
+      "dir": "down",
+      "def": "the smallest whole number or a numeral representing this number",
+      "zh": "num. 一, 一個"
+    },
+    {
+      "word": "DON",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "put clothing on one's body",
+      "zh": "vt. 穿上"
+    }
+  ],
+  "bonus": ["DEN", "DOE", "EON", "NOD", "ODE", "NODE"]
 }

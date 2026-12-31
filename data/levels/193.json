@@ -1,53 +1,53 @@
 {
-	"id": 193,
-	"letters": ["W", "I", "R", "E", "T"],
-	"words": [
-		{
-			"word": "WRITE",
-			"row": 1,
-			"col": 0,
-			"dir": "across",
-			"def": "produce a literary work",
-			"zh": "vt. 書寫, 著述, 寫, 寫滿, 寫信給"
-		},
-		{
-			"word": "WIRE",
-			"row": 0,
-			"col": 2,
-			"dir": "down",
-			"def": "ligament made of metal and used to fasten things or make cages or fences etc",
-			"zh": "n. 電線, 電報, 電信, 鐵絲網, 金屬絲"
-		},
-		{
-			"word": "TIE",
-			"row": 3,
-			"col": 0,
-			"dir": "across",
-			"def": "fasten or secure with a rope, string, or cord",
-			"zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
-		},
-		{
-			"word": "WET",
-			"row": 1,
-			"col": 0,
-			"dir": "down",
-			"def": "covered or soaked with a liquid such as water",
-			"zh": "a. 溼的, 潮的, 搞錯的, 下雨的, 反對禁酒的"
-		}
-	],
-	"bonus": [
-		"IRE",
-		"REI",
-		"RET",
-		"TEW",
-		"WIT",
-		"RITE",
-		"TIER",
-		"TIRE",
-		"WEIR",
-		"WERT",
-		"WITE",
-		"WRIT",
-		"TWIER"
-	]
+  "id": 193,
+  "letters": ["W", "I", "R", "E", "T"],
+  "words": [
+    {
+      "word": "WRITE",
+      "row": 1,
+      "col": 0,
+      "dir": "across",
+      "def": "produce a literary work",
+      "zh": "vt. 書寫, 著述, 寫, 寫滿, 寫信給"
+    },
+    {
+      "word": "WIRE",
+      "row": 0,
+      "col": 2,
+      "dir": "down",
+      "def": "ligament made of metal and used to fasten things or make cages or fences etc",
+      "zh": "n. 電線, 電報, 電信, 鐵絲網, 金屬絲"
+    },
+    {
+      "word": "TIE",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "fasten or secure with a rope, string, or cord",
+      "zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
+    },
+    {
+      "word": "WET",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "covered or soaked with a liquid such as water",
+      "zh": "a. 溼的, 潮的, 搞錯的, 下雨的, 反對禁酒的"
+    }
+  ],
+  "bonus": [
+    "IRE",
+    "REI",
+    "RET",
+    "TEW",
+    "WIT",
+    "RITE",
+    "TIER",
+    "TIRE",
+    "WEIR",
+    "WERT",
+    "WITE",
+    "WRIT",
+    "TWIER"
+  ]
 }
