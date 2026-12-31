@@ -1,19 +1,19 @@
 {
-	"name": "Ubuntu",
-	"image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-	"features": {
-		"ghcr.io/devcontainers-extra/features/mise:1": {}
-	},
-	"postCreateCommand": "bash .devcontainer/post_create.sh",
-	"customizations": {
-		"vscode": {
-			// Keep in sync with .vscode/extensions.json.
-			"extensions": [
-				"biomejs.biome",
-				"hverlin.mise-vscode",
-				"oven.bun-vscode",
-				"tamasfe.even-better-toml"
-			]
-		}
-	}
+  "name": "Ubuntu",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers-extra/features/mise:1": {}
+  },
+  "postCreateCommand": "bash .devcontainer/post_create.sh",
+  "customizations": {
+    "vscode": {
+      // Keep in sync with .vscode/extensions.json.
+      "extensions": [
+        "biomejs.biome",
+        "hverlin.mise-vscode",
+        "oven.bun-vscode",
+        "tamasfe.even-better-toml"
+      ]
+    }
+  }
 }
