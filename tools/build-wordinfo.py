@@ -111,7 +111,8 @@ def pick_zh(w, pos, base):
 
 
 # NLTK 切 gloss 時會把例句的出處與標點殘留在釋義尾巴（"roused to anger; - Mark Twain"、"...; e.g.,"）
-GLOSS_TAIL_RE = re.compile(r"(?:\s*;\s*(?:-\s*[A-Z][^;]*|or|e\.g\.,)?)+$|,$")
+# 每段空白只有一種吃法，不然連續的 "; ; ;" 會指數級回溯
+GLOSS_TAIL_RE = re.compile(r"\s*(?:;\s*(?:-\s*[A-Z][^;]*|(?:or|e\.g\.,)\s*)?)+$|,$")
 
 cc = OpenCC("s2twp")
 info = {}
