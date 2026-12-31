@@ -1,9 +1,26 @@
-# Local configuration files
-*.local.*
-*.local/
-*.local
-
+# Dependencies
 node_modules/
+
+# Logs
+logs/
+*.log
+
+# Environment variables (keep the example file)
+.env
+.env.*
+!.env.example
+
+# Local overrides
+*.local
+*.local.*
+
+# Caches
+.cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
 
 # Downloaded generator inputs (bun run fetch-data)
 tools/data/

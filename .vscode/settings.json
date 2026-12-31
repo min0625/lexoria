@@ -1,0 +1,11 @@
+{
+  "[javascript][javascriptreact][typescript][typescriptreact][json][jsonc][html][css][scss][yaml][xml]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "biomejs.biome",
+    "editor.tabSize": 2,
+    "editor.detectIndentation": false,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.biome": "explicit"
+    }
+  }
+}

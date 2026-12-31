@@ -1,0 +1,10 @@
+{
+  // Keep in sync with .devcontainer/devcontainer.json, which does not need remote-containers.
+  "recommendations": [
+    "ms-vscode-remote.remote-containers",
+    "biomejs.biome",
+    "hverlin.mise-vscode",
+    "oven.bun-vscode",
+    "tamasfe.even-better-toml"
+  ]
+}
