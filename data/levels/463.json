@@ -8,22 +8,22 @@
       "col": 0,
       "dir": "across",
       "def": "having great (or a certain) extent from one side to the other",
-      "zh": "a. 廣大的；一片的比較級"
+      "zh": "a. 寬廣的, 遼闊的, 廣大的, 顯著的（broad的比較級）"
     },
     {
       "word": "ORDER",
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "(often plural) a command given by a superior (e.g., a military or law enforcement officer) that must be obeyed",
-      "zh": "n. 次序, 規則, 命令"
+      "def": "give instructions to or direct somebody to do something with authority",
+      "zh": "vi. 命令, 定貨"
     },
     {
       "word": "READ",
       "row": 4,
       "col": 2,
       "dir": "across",
-      "def": "something that is read",
+      "def": "interpret something that is written or printed",
       "zh": "v. 讀, 閱讀, 理解"
     },
     {
@@ -31,7 +31,7 @@
       "row": 2,
       "col": 5,
       "dir": "down",
-      "def": "red color or pigment; the chromatic color resembling the hue of blood",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
       "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
     },
     {
@@ -39,7 +39,7 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "that which is below standard or expectations as of ethics or decency",
+      "def": "having undesirable or negative qualities",
       "zh": "a. 壞的"
     },
     {
@@ -47,8 +47,8 @@
       "row": 2,
       "col": 4,
       "dir": "across",
-      "def": "a unit of surface area equal to 100 square meters",
-      "zh": "be的現在時複數或第二人稱單數"
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
     }
   ],
   "bonus": [

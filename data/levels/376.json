@@ -23,16 +23,16 @@
       "row": 0,
       "col": 0,
       "dir": "across",
-      "def": "a unit of surface area equal to 100 square meters",
-      "zh": "be的現在時複數或第二人稱單數"
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
     },
     {
       "word": "SET",
       "row": 1,
       "col": 3,
       "dir": "down",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     },
     {
       "word": "ART",

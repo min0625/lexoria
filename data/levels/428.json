@@ -7,16 +7,16 @@
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "all of the living human inhabitants of the earth",
-      "zh": "n. 人類（human的複數形式）"
+      "def": "any living or extinct member of the family Hominidae characterized by superior intelligence, articulate speech, and erect carriage",
+      "zh": "n. 人, 人類（human的複數）"
     },
     {
       "word": "HUMAN",
       "row": 0,
       "col": 4,
       "dir": "down",
-      "def": "any living or extinct member of the family Hominidae characterized by superior intelligence, articulate speech, and erect carriage",
-      "zh": "n. 人, 人類"
+      "def": "characteristic of humanity",
+      "zh": "a. 人類的, 似人類的, 人性的, 有同情心的"
     },
     {
       "word": "MAN",
@@ -31,8 +31,8 @@
       "row": 0,
       "col": 4,
       "dir": "across",
-      "def": "(astronomy) the angular distance of a celestial point measured westward along the celestial equator from the zenith crossing; the right ascension for an observer at a particular location and time of day",
-      "zh": "have的第三人稱單數現在式"
+      "def": "have or possess, either in a concrete or an abstract sense",
+      "zh": "vt. 有, 懷有, 拿, 進行（have的第三人稱單數）"
     },
     {
       "word": "SUN",

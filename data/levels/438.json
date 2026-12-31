@@ -8,31 +8,31 @@
       "col": 0,
       "dir": "across",
       "def": "a unit of length equal to 1,760 yards or 5,280 feet; exactly 1609.344 meters",
-      "zh": "n. 英里（1英里約合1609米, mile的複數形式）"
+      "zh": "n. 英里, 很大距離（mile的複數）"
     },
     {
       "word": "SMILE",
       "row": 1,
       "col": 0,
       "dir": "down",
-      "def": "a facial expression characterized by turning up the corners of the mouth; usually shows pleasure or amusement",
-      "zh": "n. 微笑, 喜色, 笑容"
+      "def": "change one's facial expression by spreading the lips, often to signal pleasure",
+      "zh": "vi. 微笑, 覺得好笑"
     },
     {
       "word": "LIES",
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "a statement that deviates from or perverts the truth",
-      "zh": "v. 躺臥（lie的第三人稱單數形式）"
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊（lie的第三人稱單數）"
     },
     {
       "word": "LIE",
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "a statement that deviates from or perverts the truth",
-      "zh": "n. 謊言, 假象, 位置"
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
     }
   ],
   "bonus": [

@@ -8,7 +8,7 @@
       "col": 0,
       "dir": "across",
       "def": "make by combining materials and parts",
-      "zh": "build的過去式和過去分詞"
+      "zh": "v. 建立, 建築（build的過去式和過去分詞）"
     },
     {
       "word": "BIT",
@@ -23,8 +23,8 @@
       "row": 0,
       "col": 4,
       "dir": "down",
-      "def": "and nothing more",
-      "zh": "prep. 除了"
+      "def": "used to introduce something that contrasts with what has just been said",
+      "zh": "conj. 但是, 然而"
     },
     {
       "word": "TUB",
@@ -39,8 +39,8 @@
       "row": 2,
       "col": 3,
       "dir": "down",
-      "def": "the humanistic study of a body of literature",
-      "zh": "light的過去式和過去分詞"
+      "def": "make lighter or brighter",
+      "zh": "vt. 點燃, 照亮（light的過去式和過去分詞）"
     }
   ],
   "bonus": ["LIB", "TIL", "TUI", "LITU"]

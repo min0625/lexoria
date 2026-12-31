@@ -23,16 +23,16 @@
       "row": 1,
       "col": 3,
       "dir": "down",
-      "def": "neckwear consisting of a long narrow piece of material worn (mostly by men) under a collar and tied in knot at the front",
-      "zh": "n. 帶子, 線, 鞋帶, 領帶, 領結, 關係, 束縛, 平局, 不分勝負"
+      "def": "fasten or secure with a rope, string, or cord",
+      "zh": "vt. 繫, 打結, 綁, 約束, 與...打成平手"
     },
     {
       "word": "HIT",
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "(baseball) a successful stroke in an athletic contest (especially in baseball)",
-      "zh": "n. 打擊, 打, 衝撞, 諷刺"
+      "def": "cause to move by striking",
+      "zh": "vt. 打, 打擊, 碰撞, 打中, 襲擊, 偶然碰上"
     },
     {
       "word": "BIT",
@@ -47,8 +47,8 @@
       "row": 0,
       "col": 5,
       "dir": "across",
-      "def": "the money risked on a gamble",
-      "zh": "n. 打賭, 賭注"
+      "def": "maintain with or as if with a bet",
+      "zh": "v. 打賭"
     }
   ],
   "bonus": [

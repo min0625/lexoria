@@ -8,7 +8,7 @@
       "col": 0,
       "dir": "across",
       "def": "the state of affairs that a plan is intended to achieve and that (when achieved) terminates behavior intended to achieve it",
-      "zh": "n. 目標, 目的；進球, 射中次數"
+      "zh": "n. 目標, 終點, 得分, 球門, 守門員（goal的複數）"
     },
     {
       "word": "GOAL",
@@ -31,7 +31,7 @@
       "row": 1,
       "col": 0,
       "dir": "down",
-      "def": "gone by; or in the past",
+      "def": "in the past",
       "zh": "adv. 以前"
     }
   ],

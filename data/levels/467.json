@@ -23,7 +23,7 @@
       "row": 1,
       "col": 2,
       "dir": "down",
-      "def": "the option to sell a given stock (or stock index or commodity future) at a given price before a given date",
+      "def": "put into a certain place or abstract location",
       "zh": "vt. 放, 擺, 安置, 移動, 發射, 投擲, 寫上, 表達, 使從事, 使受到, 驅使, 賦予"
     },
     {
@@ -31,16 +31,16 @@
       "row": 3,
       "col": 0,
       "dir": "down",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     },
     {
       "word": "USE",
       "row": 3,
       "col": 3,
       "dir": "down",
-      "def": "the act of using",
-      "zh": "n. 使用, 習慣, 使用價值, 用法, 使用權"
+      "def": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+      "zh": "vt. 使用, 利用, 運用, 耗費"
     }
   ],
   "bonus": [

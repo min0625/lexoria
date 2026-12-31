@@ -15,8 +15,8 @@
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "something (as property) held by one party (the trustee) for the benefit of another (the beneficiary)",
-      "zh": "n. 信任, 信賴, 相信, 受託, 職責, 信心, 托拉斯"
+      "def": "have confidence or faith in",
+      "zh": "vt. 信賴, 信任, 相信, 盼望, 賒賣給"
     },
     {
       "word": "SORT",
@@ -31,15 +31,15 @@
       "row": 4,
       "col": 1,
       "dir": "across",
-      "def": "(baseball) a failure by a batter or runner to reach a base safely in baseball",
-      "zh": "a. 外面的, 熄滅的, 結束的"
+      "def": "away from home",
+      "zh": "adv. 在外, 熄滅, 出現"
     },
     {
       "word": "ITS",
       "row": 0,
       "col": 0,
       "dir": "down",
-      "def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+      "def": "of or belonging to it",
       "zh": "pron. 它的"
     },
     {

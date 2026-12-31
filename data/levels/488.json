@@ -15,15 +15,15 @@
       "row": 0,
       "col": 6,
       "dir": "down",
-      "def": "soft fine feathers",
-      "zh": "a. 向下的"
+      "def": "spatially or metaphorically from a higher to a lower level or position",
+      "zh": "adv. 下, 下去, 降下"
     },
     {
       "word": "NOW",
       "row": 1,
       "col": 4,
       "dir": "down",
-      "def": "the momentary present",
+      "def": "at the present moment",
       "zh": "adv. 現在, 剛才, 目前"
     },
     {
@@ -31,7 +31,7 @@
       "row": 3,
       "col": 4,
       "dir": "across",
-      "def": "a victory (as in a race or other competition)",
+      "def": "be the winner in a contest or competition; be victorious",
       "zh": "vt. 贏得, 打勝, 成功"
     },
     {
@@ -39,16 +39,16 @@
       "row": 1,
       "col": 2,
       "dir": "down",
-      "def": "the basic unit of money in South Korea",
-      "zh": "win的過去式和過去分詞"
+      "def": "be the winner in a contest or competition; be victorious",
+      "zh": "vt. 贏得, 打勝, 成功（win的過去式和過去分詞）"
     },
     {
       "word": "OWN",
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "have ownership or possession of",
-      "zh": "n. 自己的"
+      "def": "belonging to or on behalf of a specified person (especially yourself); preceded by a possessive",
+      "zh": "a. 自己的, 嫡親的, 同胞的"
     }
   ],
   "bonus": [

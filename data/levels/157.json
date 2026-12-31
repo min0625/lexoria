@@ -11,32 +11,31 @@
       "zh": "n. 碎片, 殘餘物, 些微, 片斷, 鐵屑, 吵架"
     },
     {
-      "word": "CRAP",
-      "row": 1,
-      "col": 1,
+      "word": "CAP",
+      "row": 0,
+      "col": 3,
       "dir": "down",
-      "def": "obscene terms for feces",
-      "zh": "n. 廢物, 廢話"
+      "def": "a tight-fitting headdress",
+      "zh": "n. 蓋子, 帽子"
     },
     {
       "word": "CAR",
-      "row": 0,
-      "col": 3,
+      "row": 1,
+      "col": 1,
       "dir": "down",
       "def": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
       "zh": "n. 汽車, 客車"
     },
     {
-      "word": "CAP",
+      "word": "ARC",
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "a tight-fitting headdress",
-      "zh": "n. 蓋子, 帽子"
+      "def": "a continuous portion of a circle; something curved in shape",
+      "zh": "n. 弧, 弧形, 弓形, 弧光"
     }
   ],
   "bonus": [
-    "ARC",
     "ARS",
     "ASP",
     "PAC",
@@ -51,6 +50,7 @@
     "CAPS",
     "CARP",
     "CARS",
+    "CRAP",
     "PACS",
     "PARS",
     "RAPS",

@@ -7,8 +7,8 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "a newspaper that is published every day",
-      "zh": "a. 每日的, 日常的"
+      "def": "every day; without missing a day",
+      "zh": "adv. 每日地, 日常地"
     },
     {
       "word": "LADY",
@@ -31,16 +31,16 @@
       "row": 0,
       "col": 2,
       "dir": "across",
-      "def": "a resource",
-      "zh": "n. 幫助, 外援, 助手"
+      "def": "give help or assistance; be of service",
+      "zh": "vt. 援助, 幫助, 有助於"
     },
     {
       "word": "LAY",
       "row": 2,
       "col": 3,
       "dir": "down",
-      "def": "a narrative song with a recurrent refrain",
-      "zh": "vt. 放置, 產, 鋪設, 佈置, 提出, 平息"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放置, 鋪設, 產（卵）, 平息"
     }
   ],
   "bonus": [

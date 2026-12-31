@@ -16,7 +16,7 @@
       "col": 5,
       "dir": "down",
       "def": "a formation of people or things one beside another",
-      "zh": "n. 臺詞"
+      "zh": "n. 列, 線, 繩, 電線, 線路, 路線, 航線, 作業線, 界線, 戰線, 外形, 排, 家系（line的複數）"
     },
     {
       "word": "LINE",
@@ -31,7 +31,7 @@
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "the activity of persuading someone to buy",
+      "def": "exchange or deliver for money or its equivalent",
       "zh": "vt. 賣, 背叛, 銷售, 出賣"
     },
     {
@@ -39,16 +39,16 @@
       "row": 0,
       "col": 0,
       "dir": "across",
-      "def": "(comparative of `little' usually used with mass nouns) a quantifier meaning not as great in amount or degree",
-      "zh": "n. 較少, 較小"
+      "def": "used to form the comparative of some adjectives and adverbs",
+      "zh": "adv. 較少, 較小, 較差"
     },
     {
       "word": "LIE",
       "row": 0,
       "col": 0,
       "dir": "down",
-      "def": "a statement that deviates from or perverts the truth",
-      "zh": "n. 謊言, 假象, 位置"
+      "def": "be located or situated somewhere; occupy a certain position",
+      "zh": "vi. 躺著, 說謊, 位於, 展現, 存在, 停泊"
     }
   ],
   "bonus": [

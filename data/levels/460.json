@@ -7,8 +7,8 @@
       "row": 5,
       "col": 0,
       "dir": "across",
-      "def": "the act of arranging in a graduated series",
-      "zh": "n. 魚鱗, 鱗片排列, 去鱗, 鱗片剝落, 攀登進攻, 按比例測量, 按比例縮放"
+      "def": "measure by or as if by a scale",
+      "zh": "vt. 依比例決定, 攀登, 測量, 繪製, 刮鱗, 使生垢, 過秤（scale的現在分詞）"
     },
     {
       "word": "SIGNAL",
@@ -23,8 +23,8 @@
       "row": 5,
       "col": 6,
       "dir": "down",
-      "def": "a quantity that is added",
-      "zh": "n. 增益, 獲得, 利潤, 收穫, 增加"
+      "def": "obtain",
+      "zh": "vt. 得到, 增進, 賺到"
     },
     {
       "word": "SIGN",
@@ -39,8 +39,8 @@
       "row": 3,
       "col": 1,
       "dir": "across",
-      "def": "airtight sealed metal container for food or drink or paint etc.",
-      "zh": "vt. 裝罐"
+      "def": "be able to; have the permission to",
+      "zh": "aux. 能, 會, 可以；n. 罐頭"
     },
     {
       "word": "GAS",

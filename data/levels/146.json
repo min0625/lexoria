@@ -7,7 +7,7 @@
       "row": 0,
       "col": 0,
       "dir": "across",
-      "def": "an ordinary man",
+      "def": "not moving or operating freely",
       "zh": "a. 堅硬的, 嚴厲的, 呆板的, 生硬的, 剛強的, 強烈的, 粘的, 稠的, 艱難的"
     },
     {
@@ -15,7 +15,7 @@
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+      "def": "of or belonging to it",
       "zh": "pron. 它的"
     },
     {
@@ -31,8 +31,8 @@
       "row": 0,
       "col": 4,
       "dir": "down",
-      "def": "a display of bad temper",
-      "zh": "n. 適宜, 合身, 發作, 痙攣"
+      "def": "be agreeable or acceptable to",
+      "zh": "vt. 適合, 安裝, 使合身, 使適應, 使合格"
     }
   ],
   "bonus": ["IFF", "IFS", "TIS", "FIST", "FITS", "SIFT", "TIFF", "TIFFS"]

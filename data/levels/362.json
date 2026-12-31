@@ -15,8 +15,8 @@
       "row": 2,
       "col": 4,
       "dir": "down",
-      "def": "airtight sealed metal container for food or drink or paint etc.",
-      "zh": "vt. 裝罐"
+      "def": "be able to; have the permission to",
+      "zh": "aux. 能, 會, 可以；n. 罐頭"
     },
     {
       "word": "ANY",
@@ -32,7 +32,7 @@
       "col": 1,
       "dir": "down",
       "def": "move fast by using one's feet, with one foot off the ground at any given time",
-      "zh": "run的過去式"
+      "zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延（run的過去式）"
     },
     {
       "word": "RAY",
@@ -55,8 +55,8 @@
       "row": 0,
       "col": 3,
       "dir": "across",
-      "def": "a loud utterance; often in protest or opposition",
-      "zh": "n. 叫聲, 哭聲, 大叫"
+      "def": "shed tears because of sadness, rage, or pain",
+      "zh": "vi. 哭, 叫, 喊"
     }
   ],
   "bonus": [

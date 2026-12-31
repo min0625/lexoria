@@ -15,8 +15,8 @@
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "(comparative of `little' usually used with mass nouns) a quantifier meaning not as great in amount or degree",
-      "zh": "n. 較少, 較小"
+      "def": "used to form the comparative of some adjectives and adverbs",
+      "zh": "adv. 較少, 較小, 較差"
     },
     {
       "word": "LOSS",
@@ -40,7 +40,7 @@
       "col": 1,
       "dir": "down",
       "def": "the smallest whole number or a numeral representing this number",
-      "zh": "n. 一(個)"
+      "zh": "num. 一, 一個"
     },
     {
       "word": "SON",

@@ -7,7 +7,7 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "terms referring to the Judeo-Christian God",
+      "def": "emanating from God",
       "zh": "a. 神的, 神聖的, 非凡的"
     },
     {
@@ -23,7 +23,7 @@
       "row": 2,
       "col": 0,
       "dir": "down",
-      "def": "a cheap disreputable nightclub or dance hall",
+      "def": "a headlong plunge into water",
       "zh": "n. 潛水, 跳水"
     },
     {
@@ -39,15 +39,15 @@
       "row": 0,
       "col": 2,
       "dir": "across",
-      "def": "either extremity of something that has length",
-      "zh": "n. 結束, 終點, 目標, 末端, 梢, 死亡, 殘餘"
+      "def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+      "zh": "v. 結束, 終結, 終止"
     },
     {
       "word": "DIE",
       "row": 5,
       "col": 2,
       "dir": "across",
-      "def": "a small cube with 1 to 6 spots on the six faces; used in gambling to generate random numbers",
+      "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
       "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
     }
   ],

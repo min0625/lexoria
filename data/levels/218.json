@@ -7,7 +7,7 @@
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "a device that can be used to control a machine or apparatus from a distance",
+      "def": "located far away spatially",
       "zh": "a. 遙遠的, 偏僻的, 疏遠的, 微少的"
     },
     {
@@ -23,16 +23,16 @@
       "row": 1,
       "col": 0,
       "dir": "down",
-      "def": "English statesman who opposed Henry VIII's divorce from Catherine of Aragon and was imprisoned and beheaded; recalled for his concept of Utopia, the ideal state",
-      "zh": "n. 更多"
+      "def": "used to form the comparative of some adjectives and adverbs",
+      "zh": "adv. 多, 更多, 進一步"
     },
     {
       "word": "MEET",
       "row": 1,
       "col": 0,
       "dir": "across",
-      "def": "a meeting at which a number of athletic contests are held",
-      "zh": "n. 會, 集會"
+      "def": "come together",
+      "zh": "vt. 遇見, 引見, 認識, 滿足, 對付"
     },
     {
       "word": "MET",
@@ -40,7 +40,7 @@
       "col": 5,
       "dir": "down",
       "def": "come together",
-      "zh": "meet的過去式和過去分詞"
+      "zh": "vt. 遇見, 引見, 認識, 滿足, 對付（meet的過去式和過去分詞）"
     }
   ],
   "bonus": [

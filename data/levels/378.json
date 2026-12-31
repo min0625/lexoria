@@ -8,14 +8,14 @@
       "col": 2,
       "dir": "across",
       "def": "any day except Sunday (and sometimes except Saturday)",
-      "zh": "n. 週日, 平日"
+      "zh": "n. 平日（週一至週五）"
     },
     {
       "word": "WAKE",
       "row": 0,
       "col": 5,
       "dir": "down",
-      "def": "the consequences of an event (especially a catastrophic event)",
+      "def": "be awake, be alert, be there",
       "zh": "vt. 叫醒, 激發"
     },
     {

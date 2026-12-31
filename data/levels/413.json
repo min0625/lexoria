@@ -15,31 +15,31 @@
       "row": 0,
       "col": 0,
       "dir": "down",
-      "def": "something inferior in quality or condition or effect",
-      "zh": "n. 更壞的事, 更惡劣的事, 敗局"
+      "def": "having undesirable or negative qualities",
+      "zh": "a. 壞的（bad的比較級）"
     },
     {
       "word": "SHOW",
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "the act of publicly exhibiting or entertaining",
-      "zh": "n. 顯示, 表現, 展覽, 賣弄, 炫耀, 外觀, 演出, 洋相"
+      "def": "give an exhibition of to an interested audience",
+      "zh": "vt. 表示, 顯示, 展現, 陳列, 演出, 表明, 指出, 帶領"
     },
     {
       "word": "ROSE",
       "row": 3,
       "col": 5,
       "dir": "down",
-      "def": "any of many shrubs of the genus Rosa that bear roses",
-      "zh": "n. 玫瑰, 薔薇, 玫瑰色"
+      "def": "move upward",
+      "zh": "vi. 升起, 起身, 起立, 上升, 上漲, 增長, 高聳, 起義, 浮現（rise的過去式）"
     },
     {
       "word": "WHO",
       "row": 1,
       "col": 2,
       "dir": "across",
-      "def": "a United Nations agency to coordinate international health activities and to help governments improve health services",
+      "def": "what or which person or people",
       "zh": "pron. 誰"
     }
   ],

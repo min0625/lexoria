@@ -8,23 +8,23 @@
       "col": 0,
       "dir": "across",
       "def": "a visual representation of the relations between certain quantities plotted with reference to a set of axes",
-      "zh": "n. 圖形, 圖表；曲線圖（graph的複數）"
+      "zh": "n. 曲線圖, 圖表, 圖形（graph的複數）"
     },
     {
       "word": "SHARP",
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "a musical notation indicating one half step higher than the note named",
-      "zh": "n. 半升音調, 利刃, 騙子"
+      "def": "(of something seen or heard) clearly defined",
+      "zh": "a. 鋒利的, 明顯的, 敏銳的, 急劇的, 尖刻的, 嚴厲的, 刺耳的, 精明的"
     },
     {
       "word": "HAS",
       "row": 2,
       "col": 4,
       "dir": "down",
-      "def": "(astronomy) the angular distance of a celestial point measured westward along the celestial equator from the zenith crossing; the right ascension for an observer at a particular location and time of day",
-      "zh": "have的第三人稱單數現在式"
+      "def": "have or possess, either in a concrete or an abstract sense",
+      "zh": "vt. 有, 懷有, 拿, 進行（have的第三人稱單數）"
     },
     {
       "word": "ASH",

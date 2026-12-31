@@ -7,16 +7,16 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "an unforeseen development",
-      "zh": "v. 扭, 搓, 纏繞( twist的第三人稱單數 ); 歪曲; 轉動; 扭轉"
+      "def": "to move in a twisting or contorted motion, (especially when struggling)",
+      "zh": "vt. 擰, 扭, 捻, 編織, 使扭轉, 纏繞, 盤繞, 歪曲, 使轉動, 使苦惱, 使混亂, 使旋轉（twist的第三人稱單數）"
     },
     {
       "word": "TWIST",
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "an unforeseen development",
-      "zh": "n. 一扭, 扭曲, 曲折, 歪曲, 螺旋狀, 新手法"
+      "def": "to move in a twisting or contorted motion, (especially when struggling)",
+      "zh": "vt. 擰, 扭, 捻, 編織, 使扭轉, 纏繞, 盤繞, 歪曲, 使轉動, 使苦惱, 使混亂, 使旋轉"
     },
     {
       "word": "SITS",
@@ -24,14 +24,14 @@
       "col": 0,
       "dir": "across",
       "def": "be seated",
-      "zh": "v. 坐（sit的第三人稱單數形式）"
+      "zh": "vi. 坐, 就座, 坐落（sit的第三人稱單數）"
     },
     {
       "word": "ITS",
       "row": 4,
       "col": 1,
       "dir": "across",
-      "def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+      "def": "of or belonging to it",
       "zh": "pron. 它的"
     },
     {

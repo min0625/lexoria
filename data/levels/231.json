@@ -23,7 +23,7 @@
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "the activity of persuading someone to buy",
+      "def": "exchange or deliver for money or its equivalent",
       "zh": "vt. 賣, 背叛, 銷售, 出賣"
     },
     {
@@ -31,15 +31,15 @@
       "row": 1,
       "col": 6,
       "dir": "down",
-      "def": "a widely distributed system consisting of all the cells able to ingest bacteria or colloidal particles etc, except for certain white blood cells",
-      "zh": "[計] 遠端輸入服務"
+      "def": "the syllable naming the second (supertonic) note of any major scale in solmization",
+      "zh": "n. 全音階的第二音（re的複數）"
     },
     {
       "word": "SEE",
       "row": 3,
       "col": 6,
       "dir": "across",
-      "def": "the seat within a bishop's diocese where his cathedral is located",
+      "def": "perceive by sight or have the power to perceive by sight",
       "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
     },
     {
@@ -47,7 +47,7 @@
       "row": 1,
       "col": 8,
       "dir": "down",
-      "def": "United States filmmaker whose works explore the richness of black culture in America (born in 1957)",
+      "def": "the side of something that is sheltered from the wind",
       "zh": "n. 背風處, 避風處, 下風處, 保護, 庇護"
     }
   ],

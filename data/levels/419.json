@@ -31,7 +31,7 @@
       "row": 0,
       "col": 5,
       "dir": "down",
-      "def": "the chance to speak",
+      "def": "express in words",
       "zh": "vt. 說, 講, 念, 說明, 指明"
     },
     {
@@ -40,7 +40,7 @@
       "col": 0,
       "dir": "down",
       "def": "an affirmative",
-      "zh": "adv. 是"
+      "zh": "n. 是, 同意"
     },
     {
       "word": "ASK",

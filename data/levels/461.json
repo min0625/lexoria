@@ -8,7 +8,7 @@
       "col": 2,
       "dir": "across",
       "def": "be in accord; be in agreement",
-      "zh": "v. 同意, 贊同( agree的第三人稱單數 ); [語法學]（在性、數、人稱或格方面）一致; 相同; 和睦相處"
+      "zh": "vi. 同意, 贊成, 應允, 適合（agree的第三人稱單數）"
     },
     {
       "word": "GAS",
@@ -39,7 +39,7 @@
       "row": 1,
       "col": 0,
       "dir": "across",
-      "def": "the seat within a bishop's diocese where his cathedral is located",
+      "def": "perceive by sight or have the power to perceive by sight",
       "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
     },
     {
@@ -47,8 +47,8 @@
       "row": 1,
       "col": 7,
       "dir": "across",
-      "def": "a unit of surface area equal to 100 square meters",
-      "zh": "be的現在時複數或第二人稱單數"
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
     }
   ],
   "bonus": [

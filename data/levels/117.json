@@ -7,8 +7,8 @@
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "water at boiling temperature diffused in the atmosphere",
-      "zh": "n. 蒸汽, 精力"
+      "def": "travel by means of steam power",
+      "zh": "vi. 蒸發, 行駛, 發怒"
     },
     {
       "word": "TEAM",
@@ -23,7 +23,7 @@
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "a member of an indigenous nomadic people living in northern Scandinavia and herding reindeer",
+      "def": "same in identity",
       "zh": "a. 相同的, 同樣的"
     },
     {
@@ -31,8 +31,8 @@
       "row": 0,
       "col": 2,
       "dir": "across",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     }
   ],
   "bonus": [

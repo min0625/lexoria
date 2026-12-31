@@ -7,23 +7,23 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "a team of professional baseball players who play and travel together",
-      "zh": "n. （撲克牌）梅花；俱樂部；社團（club的複數）"
+      "def": "a formal association of people with similar interests",
+      "zh": "n. 俱樂部, 木棍, 球棒（club的複數）"
     },
     {
       "word": "CUBS",
       "row": 1,
       "col": 2,
       "dir": "down",
-      "def": "an awkward and inexperienced youth",
-      "zh": "n. 幼童軍"
+      "def": "the young of certain carnivorous mammals such as the bear or wolf or lion",
+      "zh": "n. 幼獸, 年輕人（cub的複數）"
     },
     {
       "word": "CLUB",
       "row": 2,
       "col": 0,
       "dir": "down",
-      "def": "a team of professional baseball players who play and travel together",
+      "def": "a formal association of people with similar interests",
       "zh": "n. 俱樂部, 木棍, 球棒"
     },
     {
@@ -39,8 +39,8 @@
       "row": 4,
       "col": 2,
       "dir": "across",
-      "def": "a large sandwich made of a long crusty roll split lengthwise and filled with meats and cheese (and tomato and onion and lettuce and condiments); different names are used in different sections of the United States",
-      "zh": "n. 補充人員, 部下, 潛水艇, 膠層, 訂戶, 傻子"
+      "def": "be a substitute",
+      "zh": "vt. 替代, 轉包"
     }
   ],
   "bonus": ["CUB", "SLUB"]

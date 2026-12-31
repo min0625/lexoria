@@ -7,31 +7,31 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "a dramatic work intended for performance by actors on a stage",
-      "zh": "n. 戲劇集；戲劇（play的複數）"
+      "def": "participate in games or sport",
+      "zh": "v. 玩, 遊戲, 假裝, 開玩笑, 比賽, 扮演, 演奏, 演戲, 傳搖曳, (使)跳動（play的第三人稱單數）"
     },
     {
       "word": "PLAY",
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "a dramatic work intended for performance by actors on a stage",
-      "zh": "n. 遊戲, 遊玩, 玩笑, 運動, 比賽, 賭博, 跳動, 表演, 劇本"
+      "def": "participate in games or sport",
+      "zh": "v. 玩, 遊戲, 假裝, 開玩笑, 比賽, 扮演, 演奏, 演戲, 傳搖曳, (使)跳動"
     },
     {
       "word": "PAY",
       "row": 2,
       "col": 0,
       "dir": "down",
-      "def": "something that remunerates",
-      "zh": "n. 薪資, 付款, 補償"
+      "def": "give money, usually in exchange for goods or services",
+      "zh": "vt. 支付, 付清, 補償, 償還, 對...有利, 為...塗防水物"
     },
     {
       "word": "SAY",
       "row": 2,
       "col": 4,
       "dir": "down",
-      "def": "the chance to speak",
+      "def": "express in words",
       "zh": "vt. 說, 講, 念, 說明, 指明"
     }
   ],

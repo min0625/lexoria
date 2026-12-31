@@ -8,14 +8,14 @@
       "col": 0,
       "dir": "across",
       "def": "travel through the air; be airborne",
-      "zh": "fly的過去分詞"
+      "zh": "vi. 飛, 飛翔, 飄揚, 逃走（fly的過去分詞）"
     },
     {
       "word": "NOW",
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "the momentary present",
+      "def": "at the present moment",
       "zh": "adv. 現在, 剛才, 目前"
     },
     {
@@ -23,24 +23,24 @@
       "row": 2,
       "col": 1,
       "dir": "down",
-      "def": "an air mass of lower pressure; often brings precipitation",
-      "zh": "n. 低點, 低價, 低, 牛叫聲"
+      "def": "less than normal in degree or intensity or amount",
+      "zh": "a. 低的, 消沉的, 低等的, 淺的, 卑賤的"
     },
     {
       "word": "WON",
       "row": 0,
       "col": 1,
       "dir": "across",
-      "def": "the basic unit of money in South Korea",
-      "zh": "win的過去式和過去分詞"
+      "def": "be the winner in a contest or competition; be victorious",
+      "zh": "vt. 贏得, 打勝, 成功（win的過去式和過去分詞）"
     },
     {
       "word": "OWN",
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "have ownership or possession of",
-      "zh": "n. 自己的"
+      "def": "belonging to or on behalf of a specified person (especially yourself); preceded by a possessive",
+      "zh": "a. 自己的, 嫡親的, 同胞的"
     }
   ],
   "bonus": ["FON", "OWL", "FLOW", "FOWL", "LOWN", "WOLF"]

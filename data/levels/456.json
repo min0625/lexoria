@@ -16,7 +16,7 @@
       "col": 1,
       "dir": "down",
       "def": "any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails",
-      "zh": "pl. 老鼠"
+      "zh": "n. 老鼠, 膽小羞怯的人, 滑鼠（mouse的複數）"
     },
     {
       "word": "SEMI",
@@ -24,15 +24,15 @@
       "col": 5,
       "dir": "down",
       "def": "one of the two competitions in the next to the last round of an elimination tournament",
-      "zh": "[計] 半"
+      "zh": "n. 準決賽；半掛式卡車"
     },
     {
       "word": "MISS",
       "row": 0,
       "col": 3,
       "dir": "across",
-      "def": "a young woman",
-      "zh": "n. 失誤, 避免, 失敗, 小姐"
+      "def": "fail to perceive or to catch with the senses or the mind",
+      "zh": "vt. 未得到, 未達到, 未聽到, 未覺察, 逃脫, 遺漏, 錯過, 思念"
     },
     {
       "word": "MESS",
@@ -56,7 +56,7 @@
       "col": 0,
       "dir": "down",
       "def": "1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites",
-      "zh": "[計] 秒, 輔助"
+      "zh": "n. 秒（second的口語縮寫）"
     }
   ],
   "bonus": [

@@ -7,8 +7,8 @@
       "row": 1,
       "col": 1,
       "dir": "across",
-      "def": "something that should remain hidden from others (especially information that is not to be passed on)",
-      "zh": "n. 秘密, 機密, 秘訣, 秘方"
+      "def": "not open or public; kept private or not revealed",
+      "zh": "a. 秘密的, 極機密的, 隱蔽的, 暗中的, 神秘的, 偏僻的"
     },
     {
       "word": "TREES",
@@ -16,7 +16,7 @@
       "col": 4,
       "dir": "down",
       "def": "a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown; includes both gymnosperms and angiosperms",
-      "zh": "n. 樹木；喬木；樹狀結構（tree的複數）"
+      "zh": "n. 樹, 木料, 樹狀物（tree的複數）"
     },
     {
       "word": "TREE",
@@ -39,7 +39,7 @@
       "row": 4,
       "col": 4,
       "dir": "across",
-      "def": "the seat within a bishop's diocese where his cathedral is located",
+      "def": "perceive by sight or have the power to perceive by sight",
       "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
     },
     {
@@ -47,8 +47,8 @@
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     }
   ],
   "bonus": [

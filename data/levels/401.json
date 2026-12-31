@@ -8,15 +8,15 @@
       "col": 2,
       "dir": "across",
       "def": "someone who is licensed to operate an aircraft in flight",
-      "zh": "n. 飛行員；嚮導；試播節目；自動駕駛儀（pilot的複數）"
+      "zh": "n. 飛行員, 領航員, 航船者, 導向器, 駕駛儀, 嚮導, 領導人（pilot的複數）"
     },
     {
       "word": "STOP",
       "row": 0,
       "col": 6,
       "dir": "down",
-      "def": "the event of something ending",
-      "zh": "n. 停止, 車站, 逗留, 填塞, 障礙, (風琴的)音栓"
+      "def": "come to a halt, stop moving",
+      "zh": "vi. 停止, 被塞住"
     },
     {
       "word": "POST",
@@ -47,7 +47,7 @@
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+      "def": "of or belonging to it",
       "zh": "pron. 它的"
     }
   ],

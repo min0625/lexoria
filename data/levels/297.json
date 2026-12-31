@@ -1,65 +1,70 @@
 {
   "id": 297,
-  "letters": ["I", "N", "V", "G", "A", "A"],
+  "letters": ["F", "R", "B", "D", "I", "O"],
   "words": [
     {
-      "word": "VAGINA",
+      "word": "FORBID",
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "the lower part of the female reproductive tract; a moist canal in female mammals extending from the labia minora to the uterus",
-      "zh": "n. 陰道, 鞘, 葉鞘"
+      "def": "command against",
+      "zh": "vt. 禁止, 不準, 妨礙"
     },
     {
-      "word": "AGAIN",
+      "word": "BIRD",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings",
+      "zh": "n. 鳥, 羽毛球"
+    },
+    {
+      "word": "FORD",
+      "row": 2,
+      "col": 0,
+      "dir": "down",
+      "def": "a shallow area in a stream that can be forded",
+      "zh": "n. 淺灘, 福特汽車"
+    },
+    {
+      "word": "RID",
+      "row": 4,
+      "col": 3,
+      "dir": "across",
+      "def": "relieve from",
+      "zh": "vt. 免除, 以...清除, 使獲自由, 使擺脫"
+    },
+    {
+      "word": "BID",
       "row": 0,
       "col": 5,
       "dir": "down",
-      "def": "anew",
-      "zh": "adv. 再一次, 又, 到原處"
-    },
-    {
-      "word": "GAIN",
-      "row": 0,
-      "col": 3,
-      "dir": "down",
-      "def": "a quantity that is added",
-      "zh": "n. 增益, 獲得, 利潤, 收穫, 增加"
-    },
-    {
-      "word": "ANA",
-      "row": 2,
-      "col": 1,
-      "dir": "down",
-      "def": "mother of the ancient Irish gods; sometimes identified with Danu",
-      "zh": "n. 言論集, 語錄, 軼事"
-    },
-    {
-      "word": "VAN",
-      "row": 4,
-      "col": 0,
-      "dir": "across",
-      "def": "any creative group active in the innovation and application of new concepts and techniques in a given field (especially in the arts)",
-      "zh": "n. 貨車, 篷車, 先鋒, 前驅, 前衛"
+      "def": "propose a payment",
+      "zh": "v. 命令, 吩咐, 請求, 表示, 宣佈, 投標"
     }
   ],
   "bonus": [
-    "AGA",
-    "AIN",
-    "ANI",
-    "AVA",
-    "GAN",
-    "GIN",
-    "NAG",
-    "VIA",
-    "VIG",
-    "AGIN",
-    "ANGA",
-    "VAGI",
-    "VAIN",
-    "VANG",
-    "VIGA",
-    "VINA",
-    "AVIAN"
+    "BIO",
+    "BOD",
+    "BRO",
+    "DIB",
+    "DOR",
+    "FIB",
+    "FID",
+    "FIR",
+    "FOB",
+    "FOR",
+    "FRO",
+    "OBI",
+    "ORB",
+    "RIB",
+    "RIF",
+    "ROB",
+    "ROD",
+    "BRIO",
+    "DRIB",
+    "FIDO",
+    "FORB",
+    "FIORD"
   ]
 }

@@ -7,7 +7,7 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "a United States term for Blacks that is now considered offensive",
+      "def": "having color or a certain color; sometimes used in combination",
       "zh": "a. 染色的"
     },
     {
@@ -15,15 +15,15 @@
       "row": 1,
       "col": 1,
       "dir": "down",
-      "def": "the quality of being at a refreshingly low temperature",
-      "zh": "n. 涼爽, 涼爽的空氣"
+      "def": "neither warm nor very cold; giving relief from heat",
+      "zh": "a. 涼爽的, 冷淡的, 冷靜的"
     },
     {
       "word": "LORD",
       "row": 4,
       "col": 1,
       "dir": "across",
-      "def": "terms referring to the Judeo-Christian God",
+      "def": "a person who has general authority over others",
       "zh": "n. 統治者, 閣下, 上帝"
     },
     {
@@ -39,23 +39,23 @@
       "row": 0,
       "col": 6,
       "dir": "down",
-      "def": "past times (especially in the phrase `in days of old')",
-      "zh": "n. 以前, 往昔"
+      "def": "(used especially of persons) having lived for a relatively long time or attained a specific age",
+      "zh": "a. 老的, 舊的, 古老的, 年長的, 老練的"
     },
     {
       "word": "LED",
       "row": 7,
       "col": 2,
       "dir": "across",
-      "def": "diode such that light emitted at a p-n junction is proportional to the bias current; color depends on the material used",
-      "zh": "lead的過去式和過去分詞"
+      "def": "take somebody somewhere",
+      "zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包（lead的過去式和過去分詞）"
     },
     {
       "word": "RED",
       "row": 2,
       "col": 4,
       "dir": "down",
-      "def": "red color or pigment; the chromatic color resembling the hue of blood",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
       "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
     }
   ],

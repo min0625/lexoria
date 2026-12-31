@@ -8,7 +8,7 @@
       "col": 0,
       "dir": "across",
       "def": "demand payment",
-      "zh": "vt. 安排（bill的過去式與過去分詞形式）"
+      "zh": "vt. 開帳單, (用招貼)宣佈（bill的過去式和過去分詞）"
     },
     {
       "word": "BILL",
@@ -23,8 +23,8 @@
       "row": 2,
       "col": 3,
       "dir": "down",
-      "def": "diode such that light emitted at a p-n junction is proportional to the bias current; color depends on the material used",
-      "zh": "lead的過去式和過去分詞"
+      "def": "take somebody somewhere",
+      "zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包（lead的過去式和過去分詞）"
     },
     {
       "word": "BED",
@@ -39,7 +39,7 @@
       "row": 4,
       "col": 3,
       "dir": "across",
-      "def": "a small cube with 1 to 6 spots on the six faces; used in gambling to generate random numbers",
+      "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
       "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
     }
   ],

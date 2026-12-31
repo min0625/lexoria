@@ -7,7 +7,7 @@
       "row": 0,
       "col": 0,
       "dir": "across",
-      "def": "measure by or as if by a scale",
+      "def": "having the body covered or partially covered with thin horny plates, as some fish and reptiles",
       "zh": "a. 有鱗(斑)的, 瓦片迭蓋的, 櫛比鱗次的"
     },
     {
@@ -23,24 +23,24 @@
       "row": 0,
       "col": 5,
       "dir": "down",
-      "def": "a particular instance of buying or selling",
-      "zh": "n. 交易, 協定, 數量, 買賣, 松木板"
+      "def": "take action with respect to (someone or something)",
+      "zh": "vi. 處理, 應付, 做生意"
     },
     {
       "word": "LEAD",
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "an advantage held by a competitor in a race",
-      "zh": "n. 鉛, 鉛條, 領導, 超前量, 領引, 榜樣, 主角, 導線"
+      "def": "take somebody somewhere",
+      "zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包"
     },
     {
       "word": "LED",
       "row": 3,
       "col": 5,
       "dir": "across",
-      "def": "diode such that light emitted at a p-n junction is proportional to the bias current; color depends on the material used",
-      "zh": "lead的過去式和過去分詞"
+      "def": "take somebody somewhere",
+      "zh": "vt. 引導, 帶領, 領導, 指揮, 致使, 加鉛於, 用鉛包（lead的過去式和過去分詞）"
     }
   ],
   "bonus": [

@@ -7,8 +7,8 @@
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "act of writing in code or cipher",
-      "zh": "n. 譯碼"
+      "def": "attach a code to",
+      "zh": "vt. 把...編碼（code的現在分詞）"
     },
     {
       "word": "DOING",
@@ -16,7 +16,7 @@
       "col": 4,
       "dir": "down",
       "def": "engage in",
-      "zh": "n. 行為, 活動"
+      "zh": "v. 做, 進行, 完成（do的現在分詞）"
     },
     {
       "word": "DOC",
@@ -24,7 +24,7 @@
       "col": 0,
       "dir": "down",
       "def": "a licensed medical practitioner",
-      "zh": "[計] 通訊部, 數字輸出控制, 文件"
+      "zh": "n. 醫生（doctor的口語）"
     },
     {
       "word": "DOG",
@@ -39,7 +39,7 @@
       "row": 1,
       "col": 2,
       "dir": "down",
-      "def": "the supernatural being conceived as the perfect and omnipotent and omniscient originator and ruler of the universe; the object of worship in monotheistic religions",
+      "def": "any supernatural being worshipped as controlling some part of the world or some aspect of life or who is the personification of a force",
       "zh": "n. 上帝, 神像, 偶像"
     },
     {
@@ -47,8 +47,8 @@
       "row": 0,
       "col": 4,
       "dir": "across",
-      "def": "a Spanish gentleman or nobleman",
-      "zh": "n. 西班牙貴族(或紳士), 先生, 閣下"
+      "def": "put clothing on one's body",
+      "zh": "vt. 穿上"
     }
   ],
   "bonus": [

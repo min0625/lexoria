@@ -4,44 +4,44 @@
   "words": [
     {
       "word": "SIXTH",
-      "row": 0,
+      "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "position six in a countable series of things",
+      "def": "coming next after the fifth and just before the seventh in position",
       "zh": "num. 第六, 六分之一"
     },
     {
-      "word": "SHIT",
-      "row": 0,
-      "col": 0,
+      "word": "HIT",
+      "row": 2,
+      "col": 4,
       "dir": "down",
-      "def": "obscene terms for feces",
-      "zh": "vi. 拉屎"
+      "def": "cause to move by striking",
+      "zh": "vt. 打, 打擊, 碰撞, 打中, 襲擊, 偶然碰上"
     },
     {
       "word": "ITS",
-      "row": 2,
+      "row": 0,
       "col": 0,
-      "dir": "across",
-      "def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+      "dir": "down",
+      "def": "of or belonging to it",
       "zh": "pron. 它的"
     },
     {
-      "word": "HIT",
-      "row": 0,
-      "col": 4,
-      "dir": "down",
-      "def": "(baseball) a successful stroke in an athletic contest (especially in baseball)",
-      "zh": "n. 打擊, 打, 衝撞, 諷刺"
-    },
-    {
       "word": "SIX",
-      "row": 2,
+      "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "the cardinal number that is the sum of five and one",
+      "def": "denoting a quantity consisting of six items or units",
       "zh": "num. 六, 六個"
+    },
+    {
+      "word": "SIT",
+      "row": 4,
+      "col": 2,
+      "dir": "across",
+      "def": "be seated",
+      "zh": "vi. 坐, 就座, 坐落"
     }
   ],
-  "bonus": ["HIS", "SIT", "TIS", "XIS", "HIST", "HITS", "SITH", "THIS"]
+  "bonus": ["HIS", "TIS", "XIS", "HIST", "HITS", "SHIT", "SITH", "THIS"]
 }

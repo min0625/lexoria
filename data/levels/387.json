@@ -31,16 +31,16 @@
       "row": 1,
       "col": 5,
       "dir": "down",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     },
     {
       "word": "CAN",
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "airtight sealed metal container for food or drink or paint etc.",
-      "zh": "vt. 裝罐"
+      "def": "be able to; have the permission to",
+      "zh": "aux. 能, 會, 可以；n. 罐頭"
     }
   ],
   "bonus": [

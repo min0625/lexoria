@@ -23,7 +23,7 @@
       "row": 1,
       "col": 1,
       "dir": "down",
-      "def": "something that is read",
+      "def": "interpret something that is written or printed",
       "zh": "v. 讀, 閱讀, 理解"
     },
     {
@@ -31,16 +31,16 @@
       "row": 3,
       "col": 4,
       "dir": "down",
-      "def": "either extremity of something that has length",
-      "zh": "n. 結束, 終點, 目標, 末端, 梢, 死亡, 殘餘"
+      "def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+      "zh": "v. 結束, 終結, 終止"
     },
     {
       "word": "ARE",
       "row": 1,
       "col": 3,
       "dir": "across",
-      "def": "a unit of surface area equal to 100 square meters",
-      "zh": "be的現在時複數或第二人稱單數"
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
     },
     {
       "word": "HAD",
@@ -48,7 +48,7 @@
       "col": 2,
       "dir": "across",
       "def": "have or possess, either in a concrete or an abstract sense",
-      "zh": "have的過去式和過去分詞"
+      "zh": "vt. 有, 懷有, 拿, 進行（have的過去式和過去分詞）"
     }
   ],
   "bonus": [

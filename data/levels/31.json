@@ -15,8 +15,8 @@
       "row": 0,
       "col": 1,
       "dir": "down",
-      "def": "studies intended to provide general knowledge and intellectual skills (rather than occupational or professional skills)",
-      "zh": "n. 文科"
+      "def": "the products of human creativity; works of art collectively",
+      "zh": "n. 藝術, 人文科學, 技術, 巧妙, 詭計, 美術（art的複數）"
     },
     {
       "word": "ART",
@@ -31,8 +31,8 @@
       "row": 0,
       "col": 0,
       "dir": "across",
-      "def": "the seventh and last day of the week; observed as the Sabbath by Jews and some Christians",
-      "zh": "n. 飽和度"
+      "def": "be seated",
+      "zh": "vi. 坐, 就座, 坐落（sit的過去式和過去分詞）"
     }
   ],
   "bonus": ["ARS", "RAS", "RAT", "TAR", "TAS", "RATS", "TARS", "TSAR"]

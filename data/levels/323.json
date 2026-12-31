@@ -8,7 +8,7 @@
       "col": 0,
       "dir": "across",
       "def": "consider or hold as true",
-      "zh": "n. 合格品；良漿"
+      "zh": "vt. 接受, 承認, 同意, 相信, 贊成, 承擔, 承兌, 採納, 接納, 容忍（accept的第三人稱單數）"
     },
     {
       "word": "SPACE",
@@ -39,16 +39,16 @@
       "row": 2,
       "col": 2,
       "dir": "across",
-      "def": "the cardinal compass point that is at 90 degrees",
-      "zh": "n. 東方, 東"
+      "def": "situated in or facing or moving toward the east",
+      "zh": "a. 東方的, 向東的"
     },
     {
       "word": "SET",
       "row": 6,
       "col": 4,
       "dir": "across",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     },
     {
       "word": "ACT",

@@ -4,49 +4,49 @@
   "words": [
     {
       "word": "SPIKES",
-      "row": 1,
-      "col": 1,
+      "row": 5,
+      "col": 0,
       "dir": "across",
-      "def": "a transient variation in voltage or current",
-      "zh": "n. 釘鞋（spike的複數）"
+      "def": "a long, thin, sharp-pointed piece of metal or wood",
+      "zh": "n. 長釘, 鞋釘, 釘狀物, 尖峰狀物, 穗（spike的複數）"
+    },
+    {
+      "word": "SPIKE",
+      "row": 2,
+      "col": 3,
+      "dir": "down",
+      "def": "a long, thin, sharp-pointed piece of metal or wood",
+      "zh": "n. 長釘, 鞋釘, 釘狀物, 尖峰狀物, 穗"
     },
     {
       "word": "SKIP",
-      "row": 1,
-      "col": 1,
-      "dir": "down",
-      "def": "a gait in which steps and hops alternate",
-      "zh": "n. 跳躍, 跳讀"
-    },
-    {
-      "word": "PISS",
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "liquid excretory product",
-      "zh": "vi. 小便, 下大雨, 抱怨"
+      "def": "bypass",
+      "zh": "vi. 跳越, 跳讀, 跳繩, 遺漏, 跳級"
     },
     {
       "word": "KISS",
       "row": 0,
-      "col": 3,
+      "col": 0,
       "dir": "down",
-      "def": "the act of caressing with the lips (or an instance thereof)",
-      "zh": "n. 吻"
+      "def": "touch with the lips or press the lips (against someone's mouth or other body part) as an expression of love, greeting, etc.",
+      "zh": "vt. 吻"
     },
     {
       "word": "SKI",
-      "row": 1,
-      "col": 6,
-      "dir": "down",
+      "row": 2,
+      "col": 3,
+      "dir": "across",
       "def": "narrow wood or metal or plastic runners used in pairs for gliding over snow",
       "zh": "n. 滑雪橇"
     },
     {
       "word": "PIE",
-      "row": 3,
+      "row": 1,
       "col": 5,
-      "dir": "across",
+      "dir": "down",
       "def": "dish baked in pastry-lined pan often with a pastry top",
       "zh": "n. 餡餅, 財富, 總額, 貪汙受賄, 雜亂, 喜鵲"
     }
@@ -66,6 +66,7 @@
     "KIPS",
     "PIES",
     "PIKE",
+    "PISS",
     "PSIS",
     "SEIS",
     "SIKE",
@@ -82,7 +83,6 @@
     "SKIES",
     "SKIPS",
     "SPIES",
-    "SPIKE",
     "SPIKS"
   ]
 }

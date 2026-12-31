@@ -1,39 +1,39 @@
 {
   "id": 159,
-  "letters": ["S", "S", "U", "Y", "P"],
+  "letters": ["N", "O", "S", "I", "J"],
   "words": [
     {
-      "word": "PUSSY",
+      "word": "JOINS",
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "obscene terms for female genitals",
-      "zh": "n.〈非正式〉貓咪；〈侮辱〉女陰；〈侮辱〉娘娘腔"
+      "def": "become part of; become a member of a group or organization",
+      "zh": "vi. 參加, 結合, 加入（join的第三人稱單數）"
     },
     {
-      "word": "SPY",
-      "row": 0,
+      "word": "JOIN",
+      "row": 1,
+      "col": 1,
+      "dir": "down",
+      "def": "become part of; become a member of a group or organization",
+      "zh": "vi. 參加, 結合, 加入"
+    },
+    {
+      "word": "SIN",
+      "row": 2,
       "col": 4,
       "dir": "down",
-      "def": "(military) a secret agent hired by a state to obtain information about its enemies or by a business to obtain industrial secrets from competitors",
-      "zh": "n. 間諜, 偵探, 偵察"
+      "def": "estrangement from god",
+      "zh": "n. 罪, 犯罪, 過失, 失禮"
     },
     {
-      "word": "UPS",
+      "word": "SON",
       "row": 0,
-      "col": 2,
+      "col": 3,
       "dir": "down",
-      "def": "raise",
-      "zh": "不間斷電源"
-    },
-    {
-      "word": "SUP",
-      "row": 0,
-      "col": 0,
-      "dir": "down",
-      "def": "a small amount of liquid food",
-      "zh": "n. 一口"
+      "def": "a male human offspring",
+      "zh": "n. 兒子, 女婿, 子孫"
     }
   ],
-  "bonus": ["PUS", "YUP", "PUSS", "SUPS", "YUPS"]
+  "bonus": ["INS", "ION", "JIN", "NOS", "ONS", "IONS", "JINS"]
 }

@@ -4,42 +4,42 @@
   "words": [
     {
       "word": "ANNUAL",
-      "row": 2,
-      "col": 2,
-      "dir": "across",
-      "def": "(botany) a plant that completes its entire life cycle within the space of a year",
-      "zh": "n. 年刊, 年報"
-    },
-    {
-      "word": "ANAL",
-      "row": 0,
-      "col": 2,
-      "dir": "down",
-      "def": "of or related to the anus",
-      "zh": "a. 肛門的, 肛門附近的"
-    },
-    {
-      "word": "ANNA",
-      "row": 0,
-      "col": 4,
-      "dir": "down",
-      "def": "a former copper coin of Pakistan and India",
-      "zh": "n. 安娜（女子名）"
-    },
-    {
-      "word": "NUN",
       "row": 1,
       "col": 0,
       "dir": "across",
+      "def": "completing its life cycle within a year",
+      "zh": "a. 每年的, 一年一次的, 全年的, 一年生的"
+    },
+    {
+      "word": "LUNA",
+      "row": 0,
+      "col": 3,
+      "dir": "down",
+      "def": "(Roman mythology) the goddess of the Moon; counterpart of Greek Selene",
+      "zh": "n. 盧娜(月神), 月"
+    },
+    {
+      "word": "ANNA",
+      "row": 3,
+      "col": 0,
+      "dir": "across",
+      "def": "a former copper coin of Pakistan and India",
+      "zh": "n. 安那（印度、巴基斯坦的舊輔幣）"
+    },
+    {
+      "word": "NUN",
+      "row": 3,
+      "col": 1,
+      "dir": "down",
       "def": "a woman religious",
       "zh": "n. 修女, 尼姑"
     },
     {
       "word": "ANA",
-      "row": 0,
-      "col": 2,
-      "dir": "across",
-      "def": "mother of the ancient Irish gods; sometimes identified with Danu",
+      "row": 1,
+      "col": 0,
+      "dir": "down",
+      "def": "a collection of anecdotes about a person or place",
       "zh": "n. 言論集, 語錄, 軼事"
     }
   ],
@@ -48,7 +48,7 @@
     "ALA",
     "NAN",
     "ALAN",
-    "LUNA",
+    "ANAL",
     "NAAN",
     "NANA",
     "ULAN",

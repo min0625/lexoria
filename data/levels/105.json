@@ -7,15 +7,15 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "group of aircraft operating together under the same ownership",
-      "zh": "n. 艦隊, 港灣, 小河"
+      "def": "group of warships or vehicles operating together under the same ownership or command",
+      "zh": "n. 艦隊, 船隊, 車隊"
     },
     {
       "word": "FEEL",
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "an intuitive awareness;  or",
+      "def": "undergo an emotional sensation or be in a particular state of mind",
       "zh": "vt. 感覺, 覺得, 觸控, 以為"
     },
     {
@@ -23,15 +23,15 @@
       "row": 0,
       "col": 0,
       "dir": "down",
-      "def": "location near or direction toward the left side; i.e. the side to the north when a person or object faces east",
-      "zh": "a. 左邊的, 左傾的, 左側的, 左派的"
+      "def": "go away from a place",
+      "zh": "vt. 離開, 剩下, 遺忘, 委託, 丟棄（leave的過去式和過去分詞）"
     },
     {
       "word": "LET",
       "row": 0,
       "col": 4,
       "dir": "down",
-      "def": "a brutal terrorist group active in Kashmir; fights against India with the goal of restoring Islamic rule of India",
+      "def": "make it possible through a specific action or lack of action for something to happen",
       "zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
     }
   ],

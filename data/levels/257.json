@@ -15,24 +15,24 @@
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "any very large body of (salt) water",
-      "zh": "n. 主要部分, 幹線, 體力, 力量, 主群組"
+      "def": "most important element",
+      "zh": "a. 主要的, 重要的, 全力的"
     },
     {
       "word": "GAIN",
       "row": 2,
       "col": 5,
       "dir": "down",
-      "def": "a quantity that is added",
-      "zh": "n. 增益, 獲得, 利潤, 收穫, 增加"
+      "def": "obtain",
+      "zh": "vt. 得到, 增進, 賺到"
     },
     {
       "word": "ANTI",
       "row": 2,
       "col": 1,
       "dir": "down",
-      "def": "a person who is opposed (to an action or policy or practice etc.)",
-      "zh": "n. 反對者, 反對論者"
+      "def": "not in favor of (an action or proposal etc.)",
+      "zh": "a. 反對的"
     },
     {
       "word": "MAN",

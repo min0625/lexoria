@@ -23,7 +23,7 @@
       "row": 3,
       "col": 2,
       "dir": "across",
-      "def": "you advance to the next round in a tournament without playing an opponent",
+      "def": "a farewell remark",
       "zh": "interj. 再會, 回頭見"
     },
     {
@@ -31,8 +31,8 @@
       "row": 0,
       "col": 1,
       "dir": "down",
-      "def": "the month following April and preceding June",
-      "zh": "n. 五月"
+      "def": "used to express possibility or permission",
+      "zh": "aux. 可能, 可以；n. 五月（May）"
     }
   ],
   "bonus": [

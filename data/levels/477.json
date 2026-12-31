@@ -15,16 +15,16 @@
       "row": 1,
       "col": 1,
       "dir": "down",
-      "def": "the temporal end; the concluding time",
-      "zh": "n. 結束, 完結"
+      "def": "at or within a short distance in space or time or having elements near each other",
+      "zh": "a. 靠近的, 親近的, 親密的, 嚴密的, 關閉的, 狹窄的, 秘密的"
     },
     {
       "word": "LOST",
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "people who are destined to die soon",
-      "zh": "a. 失去的, 遺失的, 迷惑的"
+      "def": "fail to keep or to maintain; cease to have, either physically or in an abstract sense",
+      "zh": "vt. 遺失, 損失, 丟失, 使失去, 錯過, 浪費, 迷失, 使迷路, 輸去, 使沉溺於（lose的過去式和過去分詞）"
     },
     {
       "word": "COST",
@@ -39,7 +39,7 @@
       "row": 5,
       "col": 0,
       "dir": "across",
-      "def": "a brutal terrorist group active in Kashmir; fights against India with the goal of restoring Islamic rule of India",
+      "def": "make it possible through a specific action or lack of action for something to happen",
       "zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
     },
     {
@@ -47,8 +47,8 @@
       "row": 1,
       "col": 7,
       "dir": "down",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     },
     {
       "word": "LOT",

@@ -7,7 +7,7 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "make less intense",
+      "def": "having a broad or rounded end",
       "zh": "a. 鈍的, 坦率的, 麻痺的"
     },
     {
@@ -31,8 +31,8 @@
       "row": 0,
       "col": 4,
       "dir": "down",
-      "def": "and nothing more",
-      "zh": "prep. 除了"
+      "def": "used to introduce something that contrasts with what has just been said",
+      "zh": "conj. 但是, 然而"
     }
   ],
   "bonus": ["BUN", "NUB", "TUN", "BUNT", "LUNT"]

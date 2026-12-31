@@ -7,7 +7,7 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "an abstract idea of that which is due to a person or governmental body by law or tradition or nature; ; - Eleanor Roosevelt",
+      "def": "an abstract idea of that which is due to a person or governmental body by law or tradition or nature",
       "zh": "n. 權利, 右邊, 正義, 右派, 公正"
     },
     {
@@ -31,8 +31,8 @@
       "row": 2,
       "col": 3,
       "dir": "down",
-      "def": "(baseball) a successful stroke in an athletic contest (especially in baseball)",
-      "zh": "n. 打擊, 打, 衝撞, 諷刺"
+      "def": "cause to move by striking",
+      "zh": "vt. 打, 打擊, 碰撞, 打中, 襲擊, 偶然碰上"
     }
   ],
   "bonus": ["GHI", "GIT", "GIRT", "THIR", "TRIG", "GIRTH", "GRITH"]

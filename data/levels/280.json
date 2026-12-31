@@ -23,7 +23,7 @@
       "row": 0,
       "col": 5,
       "dir": "down",
-      "def": "a branch of the Tai languages",
+      "def": "used to express joy or approval",
       "zh": "int. 哇（因高興而歡呼）"
     },
     {
@@ -31,8 +31,8 @@
       "row": 0,
       "col": 3,
       "dir": "across",
-      "def": "something that remunerates",
-      "zh": "n. 薪資, 付款, 補償"
+      "def": "give money, usually in exchange for goods or services",
+      "zh": "vt. 支付, 付清, 補償, 償還, 對...有利, 為...塗防水物"
     },
     {
       "word": "DAY",

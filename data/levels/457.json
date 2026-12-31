@@ -15,8 +15,8 @@
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "a late time of life",
-      "zh": "n. 年代；歲月；年；年齡"
+      "def": "a period of time containing 365 (or 366) days",
+      "zh": "n. 年, 年度, 年齡（year的複數）"
     },
     {
       "word": "YEAR",
@@ -31,7 +31,7 @@
       "row": 2,
       "col": 1,
       "dir": "across",
-      "def": "the chance to speak",
+      "def": "express in words",
       "zh": "vt. 說, 講, 念, 說明, 指明"
     },
     {
@@ -39,16 +39,16 @@
       "row": 4,
       "col": 1,
       "dir": "down",
-      "def": "a unit of surface area equal to 100 square meters",
-      "zh": "be的現在時複數或第二人稱單數"
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
     },
     {
       "word": "MAY",
       "row": 2,
       "col": 6,
       "dir": "down",
-      "def": "the month following April and preceding June",
-      "zh": "n. 五月"
+      "def": "used to express possibility or permission",
+      "zh": "aux. 可能, 可以；n. 五月（May）"
     }
   ],
   "bonus": [

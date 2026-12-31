@@ -8,14 +8,14 @@
       "col": 0,
       "dir": "across",
       "def": "a native of Latin America",
-      "zh": "(Latino 的複數) n.拉丁美洲人"
+      "zh": "n. 拉丁美洲人（latino的複數）"
     },
     {
       "word": "LAST",
       "row": 1,
       "col": 2,
       "dir": "down",
-      "def": "the temporal end; the concluding time",
+      "def": "immediately past",
       "zh": "a. 最後的, 末尾的, 最近的"
     },
     {
@@ -31,8 +31,8 @@
       "row": 4,
       "col": 0,
       "dir": "down",
-      "def": "people who are destined to die soon",
-      "zh": "a. 失去的, 遺失的, 迷惑的"
+      "def": "fail to keep or to maintain; cease to have, either physically or in an abstract sense",
+      "zh": "vt. 遺失, 損失, 丟失, 使失去, 錯過, 浪費, 迷失, 使迷路, 輸去, 使沉溺於（lose的過去式和過去分詞）"
     },
     {
       "word": "NOT",
@@ -63,7 +63,7 @@
       "row": 0,
       "col": 4,
       "dir": "down",
-      "def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+      "def": "of or belonging to it",
       "zh": "pron. 它的"
     }
   ],

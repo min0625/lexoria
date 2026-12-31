@@ -16,15 +16,15 @@
       "col": 2,
       "dir": "down",
       "def": "give pleasure to or be pleasing to",
-      "zh": "adv. 請"
+      "zh": "vt. 使高興, 合...的心意, 取悅"
     },
     {
       "word": "SLEEP",
       "row": 2,
       "col": 4,
       "dir": "down",
-      "def": "a natural and periodic state of rest during which consciousness of the world is suspended",
-      "zh": "n. 睡眠, 靜止, 昏迷, 麻木, 長眠, 冬眠"
+      "def": "be asleep",
+      "zh": "vi. 睡覺, 睡眠, 靜止"
     },
     {
       "word": "SALE",
@@ -47,7 +47,7 @@
       "row": 2,
       "col": 4,
       "dir": "across",
-      "def": "the seat within a bishop's diocese where his cathedral is located",
+      "def": "perceive by sight or have the power to perceive by sight",
       "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
     }
   ],

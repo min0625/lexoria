@@ -8,22 +8,22 @@
       "col": 0,
       "dir": "across",
       "def": "operate or control a vehicle",
-      "zh": "a. 有緊迫感的"
+      "zh": "vt. 開車, 驅使, 推動, 駕駛（drive的過去分詞）"
     },
     {
       "word": "DRIVE",
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "the act of applying force to propel something",
-      "zh": "n. 駕車, 快車道, 推進力, 驅動, 動力, 擊球, 驅動器"
+      "def": "operate or control a vehicle",
+      "zh": "vt. 開車, 驅使, 推動, 駕駛"
     },
     {
       "word": "RED",
       "row": 4,
       "col": 1,
       "dir": "across",
-      "def": "red color or pigment; the chromatic color resembling the hue of blood",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
       "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
     },
     {
@@ -31,7 +31,7 @@
       "row": 0,
       "col": 4,
       "dir": "down",
-      "def": "a small cube with 1 to 6 spots on the six faces; used in gambling to generate random numbers",
+      "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
       "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
     },
     {
@@ -39,8 +39,8 @@
       "row": 0,
       "col": 0,
       "dir": "across",
-      "def": "either extremity of something that has length",
-      "zh": "n. 結束, 終點, 目標, 末端, 梢, 死亡, 殘餘"
+      "def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+      "zh": "v. 結束, 終結, 終止"
     }
   ],
   "bonus": [

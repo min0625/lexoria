@@ -15,7 +15,7 @@
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "a weightlift in which the barbell is lifted to shoulder height and then jerked overhead",
+      "def": "free from dirt or impurities; or having clean habits",
       "zh": "a. 乾淨的, 清白的, 簡潔的"
     },
     {
@@ -31,8 +31,8 @@
       "row": 4,
       "col": 1,
       "dir": "across",
-      "def": "airtight sealed metal container for food or drink or paint etc.",
-      "zh": "vt. 裝罐"
+      "def": "be able to; have the permission to",
+      "zh": "aux. 能, 會, 可以；n. 罐頭"
     }
   ],
   "bonus": [

@@ -7,8 +7,8 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "underpants worn by women",
-      "zh": "n. 褲子, 長褲, 短襯褲, 女式運動短褲"
+      "def": "a garment extending from the waist to the knee or ankle, covering each leg separately",
+      "zh": "n. 褲子, 長褲"
     },
     {
       "word": "PAST",
@@ -31,16 +31,16 @@
       "row": 2,
       "col": 4,
       "dir": "down",
-      "def": "the seventh and last day of the week; observed as the Sabbath by Jews and some Christians",
-      "zh": "n. 飽和度"
+      "def": "be seated",
+      "zh": "vi. 坐, 就座, 坐落（sit的過去式和過去分詞）"
     },
     {
       "word": "TAP",
       "row": 0,
       "col": 0,
       "dir": "across",
-      "def": "the sound made by a gentle blow",
-      "zh": "n. 輕打, 水龍頭"
+      "def": "strike lightly",
+      "zh": "vt. 輕打, 輕敲, 敲打出, 選擇, 裝上嘴子, 使流出, 開發, 分接, 向...乞討"
     }
   ],
   "bonus": [

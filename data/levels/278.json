@@ -7,8 +7,8 @@
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "something regarded as a normative example",
-      "zh": "n. 常態, 標準, 正常, 普通"
+      "def": "conforming with or constituting a norm or standard or level or type or social norm; not abnormal",
+      "zh": "a. 正常的, 正規的, 標準的, 師範的, 正態的"
     },
     {
       "word": "LOAN",
@@ -40,7 +40,7 @@
       "col": 4,
       "dir": "down",
       "def": "move fast by using one's feet, with one foot off the ground at any given time",
-      "zh": "run的過去式"
+      "zh": "vi. 跑, 奔跑, 跑步, 賽跑, 競賽, 行駛, 運轉, 進行, 蔓延（run的過去式）"
     }
   ],
   "bonus": [

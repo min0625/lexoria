@@ -7,7 +7,7 @@
       "row": 0,
       "col": 1,
       "dir": "across",
-      "def": "the total number counted",
+      "def": "determine the number or amount of",
       "zh": "vt. 計算, 視為"
     },
     {
@@ -23,16 +23,16 @@
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "(baseball) a failure by a batter or runner to reach a base safely in baseball",
-      "zh": "a. 外面的, 熄滅的, 結束的"
+      "def": "away from home",
+      "zh": "adv. 在外, 熄滅, 出現"
     },
     {
       "word": "CUT",
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "a share of the profits",
-      "zh": "n. 切口, 割傷, 降低, 切, 割, 砍, 削, 傷口, 削減, 縮短, 刪節, 通路"
+      "def": "separate with or as if with an instrument",
+      "zh": "vt. 切, 割, 減少, 刺痛, 開闢, 雕刻, 刪節, 縮短, 停止, 排斥, 切斷, 關, 顯出"
     },
     {
       "word": "TON",

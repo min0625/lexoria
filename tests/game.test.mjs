@@ -478,6 +478,15 @@ test("fitVertically：放得下就開在錨點下方，放不下才翻上去", (
 
 // ---- 關卡資料驗證器（設計文件 §5 步驟 6）：任何一關不合法就讓測試失敗 ----
 
+const blockedTargets = new Set(
+  JSON.parse(
+    readFileSync(
+      new URL("../tools/blocked-targets.json", import.meta.url),
+      "utf8",
+    ),
+  ),
+);
+
 test("data/levels/：每關通過完整驗證", () => {
   for (const level of levels) {
     const ctx = `level ${level.id}`;
@@ -492,6 +501,13 @@ test("data/levels/：每關通過完整驗證", () => {
     );
     for (const b of level.bonus)
       assert.ok(!targets.includes(b), `${ctx}: ${b} 同時是目標與 bonus`);
+
+    // 目標字不拼出來就過不了關，所以粗俗字只能是 bonus（§5 步驟 3）
+    for (const w of targets)
+      assert.ok(
+        !blockedTargets.has(w.toLowerCase()),
+        `${ctx}: ${w} 不能當目標字`,
+      );
 
     // 每個字都能由轉盤字母組成（含重複字母數量）
     const count = (arr) =>

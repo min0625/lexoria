@@ -8,7 +8,7 @@
       "col": 0,
       "dir": "across",
       "def": "regard something as probable or likely",
-      "zh": "v. 期望( expect的第三人稱單數 ); 預料; 要求; 認為（某事）會發生"
+      "zh": "vt. 預期, 盼望, 期待（expect的第三人稱單數）"
     },
     {
       "word": "EXPECT",
@@ -20,43 +20,43 @@
     },
     {
       "word": "EXCEPT",
-      "row": 0,
-      "col": 5,
-      "dir": "down",
+      "row": 2,
+      "col": 0,
+      "dir": "across",
       "def": "take exception to",
       "zh": "vt. 除, 除外"
     },
     {
       "word": "STEP",
-      "row": 3,
-      "col": 0,
-      "dir": "down",
+      "row": 7,
+      "col": 2,
+      "dir": "across",
       "def": "any maneuver made as part of progress toward a goal",
       "zh": "n. 步驟, 步, 步幅, 腳步聲, 踏級, 步伐, 短距離, 步態, 手段, 等級"
     },
     {
-      "word": "SEX",
-      "row": 0,
-      "col": 4,
-      "dir": "across",
-      "def": "activities associated with sexual intercourse",
-      "zh": "n. 性別, 性慾"
+      "word": "SET",
+      "row": 4,
+      "col": 0,
+      "dir": "down",
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     },
     {
       "word": "SEE",
-      "row": 2,
-      "col": 1,
-      "dir": "across",
-      "def": "the seat within a bishop's diocese where his cathedral is located",
+      "row": 0,
+      "col": 0,
+      "dir": "down",
+      "def": "perceive by sight or have the power to perceive by sight",
       "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
     },
     {
-      "word": "SET",
-      "row": 7,
-      "col": 1,
-      "dir": "across",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "word": "PET",
+      "row": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "a domesticated animal kept for companionship or amusement",
+      "zh": "n. 寵物, 受寵愛的人, 寵壞的孩子, 不悅, 生氣"
     }
   ],
   "bonus": [
@@ -65,8 +65,8 @@
     "PEC",
     "PEE",
     "PES",
-    "PET",
     "SEC",
+    "SEX",
     "TEE",
     "CEES",
     "CEPE",

@@ -7,15 +7,15 @@
       "row": 1,
       "col": 0,
       "dir": "across",
-      "def": "a purple color or pigment",
-      "zh": "n. 紫色, 帝位"
+      "def": "of a color intermediate between red and blue",
+      "zh": "a. 紫色的, 帝王的, 華而不實的"
     },
     {
       "word": "UPPER",
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "the higher of two berths",
+      "def": "higher in place or position",
       "zh": "a. 上面的, 較高的, 上級的, 上院的, 穿在外面的, 北部的, 地表的, 後期的"
     },
     {
@@ -40,7 +40,7 @@
       "col": 5,
       "dir": "down",
       "def": "informal abbreviation of `representative'",
-      "zh": "n. 稜紋平布, 浪蕩子, 名聲"
+      "zh": "n. 代表, 業務代表（representative的口語）"
     }
   ],
   "bonus": [

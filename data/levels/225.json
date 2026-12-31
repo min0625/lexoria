@@ -8,7 +8,7 @@
       "col": 0,
       "dir": "across",
       "def": "immerse briefly into a liquid so as to wet, coat, or saturate",
-      "zh": "v. 浸( dip的過去式和過去分詞 ); （把燭芯浸在融蠟裡）製造（蠟燭）; 把（汽車前燈）的遠光調為近光; 洗藥水浴"
+      "zh": "v. 浸, 降下, 把(手、勺等)伸入, 舀取（dip的過去式和過去分詞）"
     },
     {
       "word": "DIED",
@@ -16,7 +16,7 @@
       "col": 0,
       "dir": "down",
       "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
-      "zh": "v. 死亡, 消逝（die的過去式和過去分詞）"
+      "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望（die的過去式和過去分詞）"
     },
     {
       "word": "PIPE",
@@ -31,7 +31,7 @@
       "row": 5,
       "col": 0,
       "dir": "across",
-      "def": "a small cube with 1 to 6 spots on the six faces; used in gambling to generate random numbers",
+      "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
       "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
     },
     {
@@ -40,7 +40,7 @@
       "col": 5,
       "dir": "down",
       "def": "engage in",
-      "zh": "do的過去式"
+      "zh": "v. 做, 進行, 完成（do的過去式）"
     }
   ],
   "bonus": ["DIP", "PED", "PEP", "PIE", "PIP", "PIED", "PIPED"]

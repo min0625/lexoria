@@ -15,32 +15,32 @@
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "an assertion of a right (as to money or property)",
-      "zh": "n. 要求, 要求權, 斷言, 權利"
+      "def": "assert or affirm strongly; state to be true or existing",
+      "zh": "vt. 要求, 認領, 主張"
     },
     {
       "word": "MAIL",
       "row": 1,
       "col": 0,
       "dir": "across",
-      "def": "the bags of letters and packages that are transported by the postal service",
-      "zh": "n. 郵件, 郵政, 郵遞, 盔甲"
+      "def": "send via the postal service",
+      "zh": "vt. 郵寄, 給...穿盔甲"
     },
     {
       "word": "MAX",
       "row": 0,
       "col": 1,
       "dir": "down",
-      "def": "street names for gamma hydroxybutyrate",
-      "zh": "[計] 最大"
+      "def": "the greatest possible amount or degree",
+      "zh": "n. 最大值（maximum的縮寫）"
     },
     {
       "word": "MIX",
       "row": 2,
       "col": 5,
       "dir": "down",
-      "def": "a commercially prepared mixture of dry ingredients",
-      "zh": "n. 混合物, 混亂, 糊塗"
+      "def": "mix together different elements",
+      "zh": "vt. 使混合, 弄混, 使結合, 混淆"
     }
   ],
   "bonus": [

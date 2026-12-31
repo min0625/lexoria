@@ -8,31 +8,31 @@
       "col": 1,
       "dir": "across",
       "def": "make it possible through a specific action or lack of action for something to happen",
-      "zh": "a. 允許, 容許的"
+      "zh": "vt. 允許, 同意給予, 承認（allow的過去式和過去分詞）"
     },
     {
       "word": "WELL",
       "row": 0,
       "col": 5,
       "dir": "down",
-      "def": "a deep hole or shaft dug or drilled to obtain water or oil or gas or brine",
-      "zh": "n. 井, 泉水, 源泉, 好"
+      "def": "(often used as a combining form) in a good or proper or satisfactory manner or to a high standard (`good' is a nonstandard dialectal variant for `well')",
+      "zh": "adv. 很好地, 適當地, 好意地, 很, 完全"
     },
     {
       "word": "OLD",
       "row": 2,
       "col": 4,
       "dir": "across",
-      "def": "past times (especially in the phrase `in days of old')",
-      "zh": "n. 以前, 往昔"
+      "def": "(used especially of persons) having lived for a relatively long time or attained a specific age",
+      "zh": "a. 老的, 舊的, 古老的, 年長的, 老練的"
     },
     {
       "word": "LOW",
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "an air mass of lower pressure; often brings precipitation",
-      "zh": "n. 低點, 低價, 低, 牛叫聲"
+      "def": "less than normal in degree or intensity or amount",
+      "zh": "a. 低的, 消沉的, 低等的, 淺的, 卑賤的"
     },
     {
       "word": "LAW",

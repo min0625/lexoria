@@ -8,23 +8,23 @@
       "col": 0,
       "dir": "across",
       "def": "(used especially of persons) having lived for a relatively long time or attained a specific age",
-      "zh": "a. 最舊的；最老的（old的最高階）"
+      "zh": "a. 老的, 舊的, 古老的, 年長的, 老練的（old的最高級）"
     },
     {
       "word": "DOES",
       "row": 1,
       "col": 0,
       "dir": "down",
-      "def": "the federal department responsible for maintaining a national energy policy of the United States; created in 1977",
-      "zh": "v. 做；工作；有用（do的第三人稱單數形式）"
+      "def": "engage in",
+      "zh": "v. 做, 進行, 完成（do的第三人稱單數）"
     },
     {
       "word": "OLD",
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "past times (especially in the phrase `in days of old')",
-      "zh": "n. 以前, 往昔"
+      "def": "(used especially of persons) having lived for a relatively long time or attained a specific age",
+      "zh": "a. 老的, 舊的, 古老的, 年長的, 老練的"
     },
     {
       "word": "LOT",
@@ -39,7 +39,7 @@
       "row": 0,
       "col": 5,
       "dir": "down",
-      "def": "a brutal terrorist group active in Kashmir; fights against India with the goal of restoring Islamic rule of India",
+      "def": "make it possible through a specific action or lack of action for something to happen",
       "zh": "vt. 讓, 假設, 出租, 排放, 妨礙"
     }
   ],

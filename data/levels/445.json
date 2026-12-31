@@ -15,7 +15,7 @@
       "row": 2,
       "col": 0,
       "dir": "down",
-      "def": "the cardinal number that is the sum of eight and one",
+      "def": "denoting a quantity consisting of one more than eight and one less than ten",
       "zh": "num. 九, 九個"
     },
     {
@@ -31,7 +31,7 @@
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "a canonical hour that is the ninth hour of the day counting from sunrise",
+      "def": "not at all or in no way",
       "zh": "adv. 一點也不, 毫不"
     },
     {
@@ -40,15 +40,15 @@
       "col": 6,
       "dir": "down",
       "def": "the smallest whole number or a numeral representing this number",
-      "zh": "n. 一(個)"
+      "zh": "num. 一, 一個"
     },
     {
       "word": "MEN",
       "row": 2,
       "col": 2,
       "dir": "down",
-      "def": "the force of workers available",
-      "zh": "pl. man的複數"
+      "def": "an adult person who is male (as opposed to a woman)",
+      "zh": "n. 男人, 人類, 人（man的複數）"
     }
   ],
   "bonus": [

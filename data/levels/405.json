@@ -23,16 +23,16 @@
       "row": 3,
       "col": 2,
       "dir": "across",
-      "def": "100 senti equal 1 kroon in Estonia",
-      "zh": "send的過去式和過去分詞"
+      "def": "cause to go somewhere",
+      "zh": "vt. 傳送, 使進入, 寄, 派遣, 發射, 使陷於（send的過去式和過去分詞）"
     },
     {
       "word": "EAST",
       "row": 1,
       "col": 2,
       "dir": "down",
-      "def": "the cardinal compass point that is at 90 degrees",
-      "zh": "n. 東方, 東"
+      "def": "situated in or facing or moving toward the east",
+      "zh": "a. 東方的, 向東的"
     },
     {
       "word": "STEP",
@@ -47,8 +47,8 @@
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     }
   ],
   "bonus": [

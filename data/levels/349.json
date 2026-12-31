@@ -8,22 +8,22 @@
       "col": 0,
       "dir": "across",
       "def": "put into a rage; make violently angry",
-      "zh": "v. 使暴怒( enrage的過去式和過去分詞 ); 歜; 激憤"
+      "zh": "vt. 激怒, 使暴怒（enrage的過去式和過去分詞）"
     },
     {
       "word": "NEED",
       "row": 0,
       "col": 5,
       "dir": "down",
-      "def": "a condition requiring relief",
-      "zh": "n. 需要, 必須, 缺乏"
+      "def": "require as useful, just, or proper",
+      "zh": "vt. 需要, 必需"
     },
     {
       "word": "READ",
       "row": 3,
       "col": 2,
       "dir": "across",
-      "def": "something that is read",
+      "def": "interpret something that is written or printed",
       "zh": "v. 讀, 閱讀, 理解"
     },
     {
@@ -39,7 +39,7 @@
       "row": 3,
       "col": 2,
       "dir": "down",
-      "def": "red color or pigment; the chromatic color resembling the hue of blood",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
       "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
     },
     {
@@ -47,16 +47,16 @@
       "row": 1,
       "col": 0,
       "dir": "down",
-      "def": "either extremity of something that has length",
-      "zh": "n. 結束, 終點, 目標, 末端, 梢, 死亡, 殘餘"
+      "def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+      "zh": "v. 結束, 終結, 終止"
     },
     {
       "word": "ARE",
       "row": 3,
       "col": 4,
       "dir": "down",
-      "def": "a unit of surface area equal to 100 square meters",
-      "zh": "be的現在時複數或第二人稱單數"
+      "def": "have the quality of being; (copula, used with an adjective or a predicate noun)",
+      "zh": "v. 是, 表示, 在（be的變化形）"
     }
   ],
   "bonus": [

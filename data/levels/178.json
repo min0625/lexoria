@@ -15,15 +15,15 @@
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "a journey in a vehicle (usually an automobile)",
-      "zh": "n. 騎馬, 乘坐, 乘車, 搭便車"
+      "def": "sit and travel on the back of animal, usually while controlling its motions",
+      "zh": "vt. 騎, 乘坐, 壓迫, 控制"
     },
     {
       "word": "RED",
       "row": 2,
       "col": 0,
       "dir": "down",
-      "def": "red color or pigment; the chromatic color resembling the hue of blood",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
       "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
     },
     {
@@ -31,7 +31,7 @@
       "row": 0,
       "col": 4,
       "dir": "down",
-      "def": "a small cube with 1 to 6 spots on the six faces; used in gambling to generate random numbers",
+      "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
       "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
     },
     {

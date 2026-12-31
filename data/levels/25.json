@@ -23,15 +23,15 @@
       "row": 2,
       "col": 0,
       "dir": "down",
-      "def": "a resource",
-      "zh": "n. 幫助, 外援, 助手"
+      "def": "give help or assistance; be of service",
+      "zh": "vt. 援助, 幫助, 有助於"
     },
     {
       "word": "DIE",
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "a small cube with 1 to 6 spots on the six faces; used in gambling to generate random numbers",
+      "def": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
       "zh": "vi. 死亡, 消逝, 平息, 熄滅, 漠然, 渴望"
     }
   ],

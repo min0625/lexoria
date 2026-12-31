@@ -4,65 +4,66 @@
   "words": [
     {
       "word": "MASSIVE",
-      "row": 0,
+      "row": 5,
       "col": 0,
       "dir": "across",
       "def": "imposing in size or bulk or solidity",
       "zh": "a. 大而重的, 寬大的, 宏偉的"
     },
     {
-      "word": "SAME",
-      "row": 0,
+      "word": "MISS",
+      "row": 3,
       "col": 3,
       "dir": "down",
-      "def": "a member of an indigenous nomadic people living in northern Scandinavia and herding reindeer",
-      "zh": "a. 相同的, 同樣的"
+      "def": "fail to perceive or to catch with the senses or the mind",
+      "zh": "vt. 未得到, 未達到, 未聽到, 未覺察, 逃脫, 遺漏, 錯過, 思念"
     },
     {
       "word": "SAVE",
       "row": 3,
-      "col": 0,
+      "col": 5,
+      "dir": "down",
+      "def": "save from ruin, destruction, or harm",
+      "zh": "vt. 解救, 挽救, 儲蓄, 儲存, 節省, 保留"
+    },
+    {
+      "word": "SAME",
+      "row": 4,
+      "col": 1,
+      "dir": "down",
+      "def": "same in identity",
+      "zh": "a. 相同的, 同樣的"
+    },
+    {
+      "word": "MESS",
+      "row": 3,
+      "col": 3,
       "dir": "across",
-      "def": "(sports) the act of preventing the opposition from scoring",
-      "zh": "n. 救球"
+      "def": "a state of confusion and disorderliness",
+      "zh": "n. 食堂, 伙食, 用膳, 一份食品, 混亂, 亂七八糟, 困境"
     },
     {
       "word": "MASS",
-      "row": 2,
-      "col": 3,
-      "dir": "across",
+      "row": 0,
+      "col": 6,
+      "dir": "down",
       "def": "the property of a body that causes it to have weight in a gravitational field",
       "zh": "n. 塊, 大多數, 質量, 大量, 群眾, 彌撒"
     },
     {
-      "word": "MISS",
-      "row": 0,
-      "col": 0,
-      "dir": "down",
-      "def": "a young woman",
-      "zh": "n. 失誤, 避免, 失敗, 小姐"
-    },
-    {
       "word": "SEA",
-      "row": 2,
-      "col": 6,
-      "dir": "down",
+      "row": 1,
+      "col": 4,
+      "dir": "across",
       "def": "a division of an ocean or a large body of salt water partially enclosed by land",
       "zh": "n. 海, 海洋, 海浪, 大量"
-    },
-    {
-      "word": "ASS",
-      "row": 4,
-      "col": 6,
-      "dir": "across",
-      "def": "the fleshy part of the human body that you sit on",
-      "zh": "n. 驢, 傻瓜, 笨蛋, 屁股"
     }
   ],
   "bonus": [
     "AIM",
     "AIS",
     "AMI",
+    "ASS",
     "AVE",
     "EMS",
     "ESS",
@@ -86,7 +87,6 @@
     "ISMS",
     "MAES",
     "MESA",
-    "MESS",
     "MISE",
     "SEAM",
     "SEAS",

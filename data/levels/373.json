@@ -7,7 +7,7 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "a very old person",
+      "def": "belonging to times long past especially of the historical period before the fall of the Western Roman Empire",
       "zh": "a. 古代的, 古老的, 年老的, 舊的"
     },
     {
@@ -15,15 +15,15 @@
       "row": 0,
       "col": 6,
       "dir": "down",
-      "def": "a person who is opposed (to an action or policy or practice etc.)",
-      "zh": "n. 反對者, 反對論者"
+      "def": "not in favor of (an action or proposal etc.)",
+      "zh": "a. 反對的"
     },
     {
       "word": "NICE",
       "row": 1,
       "col": 6,
       "dir": "across",
-      "def": "a city in southeastern France on the Mediterranean; the leading resort on the French Riviera",
+      "def": "pleasant or pleasing or agreeable in nature or appearance",
       "zh": "a. 美好的, 和藹的, 正派的, 做得好的, 精密的, 細微的, 挑剔的, 謹慎的"
     },
     {
@@ -31,8 +31,8 @@
       "row": 1,
       "col": 0,
       "dir": "down",
-      "def": "airtight sealed metal container for food or drink or paint etc.",
-      "zh": "vt. 裝罐"
+      "def": "be able to; have the permission to",
+      "zh": "aux. 能, 會, 可以；n. 罐頭"
     },
     {
       "word": "EAT",
@@ -55,7 +55,7 @@
       "row": 1,
       "col": 4,
       "dir": "down",
-      "def": "the cardinal number that is the sum of nine and one; the base of the decimal system",
+      "def": "being one more than nine",
       "zh": "num. 十, 十個"
     },
     {

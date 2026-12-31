@@ -7,8 +7,8 @@
       "row": 2,
       "col": 0,
       "dir": "across",
-      "def": "a headlike protuberance on an organ or structure",
-      "zh": "[醫] 頭"
+      "def": "heads (used in `per capita', meaning for each person)",
+      "zh": "n. 頭（caput的複數）；per capita 每人"
     },
     {
       "word": "TIP",
@@ -47,8 +47,8 @@
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "the sound made by a gentle blow",
-      "zh": "n. 輕打, 水龍頭"
+      "def": "strike lightly",
+      "zh": "vt. 輕打, 輕敲, 敲打出, 選擇, 裝上嘴子, 使流出, 開發, 分接, 向...乞討"
     }
   ],
   "bonus": [

@@ -8,7 +8,7 @@
       "col": 0,
       "dir": "across",
       "def": "characterized by or producing sound of great volume or intensity",
-      "zh": "adv. 大聲一點"
+      "zh": "a. 大聲的, 不斷的, 喧吵的（loud的比較級）"
     },
     {
       "word": "ROLE",
@@ -23,23 +23,23 @@
       "row": 0,
       "col": 4,
       "dir": "down",
-      "def": "that which is deserved or owed",
-      "zh": "n. 應得的東西, 應付款"
+      "def": "owed and payable immediately or on demand",
+      "zh": "a. 到期的, 應得的, 應付的, 約定的"
     },
     {
       "word": "OLD",
       "row": 0,
       "col": 2,
       "dir": "across",
-      "def": "past times (especially in the phrase `in days of old')",
-      "zh": "n. 以前, 往昔"
+      "def": "(used especially of persons) having lived for a relatively long time or attained a specific age",
+      "zh": "a. 老的, 舊的, 古老的, 年長的, 老練的"
     },
     {
       "word": "RED",
       "row": 2,
       "col": 5,
       "dir": "down",
-      "def": "red color or pigment; the chromatic color resembling the hue of blood",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
       "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
     }
   ],

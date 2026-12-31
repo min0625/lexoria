@@ -8,7 +8,7 @@
       "col": 0,
       "dir": "across",
       "def": "an ability that has been acquired by training",
-      "zh": "n. 技術；技能；技巧（skill的複數形式）"
+      "zh": "n. 技術, 技巧, 技能, 熟練, 熟練工人（skill的複數）"
     },
     {
       "word": "SKILL",
@@ -23,32 +23,32 @@
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "the act of terminating a life",
-      "zh": "n. 殺戮；殺敵數；殲敵數（kill的複數形式）"
+      "def": "cause to die; put to death, usually intentionally or knowingly",
+      "zh": "vt. 殺, 破壞, 消滅, 使終止, 抵消, 否決（kill的第三人稱單數）"
     },
     {
       "word": "KISS",
       "row": 0,
       "col": 0,
       "dir": "down",
-      "def": "the act of caressing with the lips (or an instance thereof)",
-      "zh": "n. 吻"
+      "def": "touch with the lips or press the lips (against someone's mouth or other body part) as an expression of love, greeting, etc.",
+      "zh": "vt. 吻"
     },
     {
       "word": "KILL",
       "row": 3,
       "col": 1,
       "dir": "down",
-      "def": "the act of terminating a life",
-      "zh": "n. 殺, 殺戮, 小河"
+      "def": "cause to die; put to death, usually intentionally or knowingly",
+      "zh": "vt. 殺, 破壞, 消滅, 使終止, 抵消, 否決"
     },
     {
       "word": "ILL",
       "row": 6,
       "col": 3,
       "dir": "across",
-      "def": "an often persistent bodily disorder or disease; a cause for complaining",
-      "zh": "n. 疾病, 壞事, 罪惡, 災難"
+      "def": "affected by an impairment of normal physical or mental function",
+      "zh": "a. 生病的, 邪惡的, 不吉利的, 敵意的, 不良的, 不順利的"
     }
   ],
   "bonus": [

@@ -7,23 +7,23 @@
       "row": 1,
       "col": 0,
       "dir": "across",
-      "def": "a meeting at which a number of athletic contests are held",
-      "zh": "v. 相遇( meet的第三人稱單數 ); 相識; 開會; 接觸（某物）"
+      "def": "come together",
+      "zh": "vt. 遇見, 引見, 認識, 滿足, 對付（meet的第三人稱單數）"
     },
     {
       "word": "MEET",
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "a meeting at which a number of athletic contests are held",
-      "zh": "n. 會, 集會"
+      "def": "come together",
+      "zh": "vt. 遇見, 引見, 認識, 滿足, 對付"
     },
     {
       "word": "SEE",
       "row": 1,
       "col": 4,
       "dir": "down",
-      "def": "the seat within a bishop's diocese where his cathedral is located",
+      "def": "perceive by sight or have the power to perceive by sight",
       "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
     },
     {
@@ -31,8 +31,8 @@
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "a group of things of the same kind that belong together and are so used",
-      "zh": "n. 日落, 同夥, 組合, 集合, 裝置"
+      "def": "put into a certain place or abstract location",
+      "zh": "vt. 放, 安置, 放置, 設定, 使凝結, 點燃, 確定, 點綴, 使就位, 樹立, 分配, 調整"
     }
   ],
   "bonus": [

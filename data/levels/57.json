@@ -8,23 +8,23 @@
       "col": 0,
       "dir": "across",
       "def": "put into a certain place or abstract location",
-      "zh": "lay的過去式和過去分詞"
+      "zh": "vt. 放置, 產, 鋪設, 佈置, 提出, 平息（lay的過去式和過去分詞）"
     },
     {
       "word": "DIAL",
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "the face of a timepiece; graduated to show the hours",
-      "zh": "n. 刻度盤, 鐘面, 轉盤"
+      "def": "operate a dial to select a telephone number",
+      "zh": "v. 撥"
     },
     {
       "word": "AID",
       "row": 0,
       "col": 1,
       "dir": "down",
-      "def": "a resource",
-      "zh": "n. 幫助, 外援, 助手"
+      "def": "give help or assistance; be of service",
+      "zh": "vt. 援助, 幫助, 有助於"
     }
   ],
   "bonus": ["AIL", "DAL", "LAD", "LID"]

@@ -7,24 +7,24 @@
       "row": 3,
       "col": 0,
       "dir": "across",
-      "def": "advanced in complexity or elaboration",
-      "zh": "[經] 上揚"
+      "def": "greater than normal in degree or intensity or amount",
+      "zh": "a. 高的, 高階的, 主要的, 高尚的, 高原的, 高音的, 昂貴的, 傲慢的（high的比較級）"
     },
     {
       "word": "HIRE",
       "row": 2,
       "col": 1,
       "dir": "down",
-      "def": "a newly hired employee",
-      "zh": "n. 租金, 租用, 僱用"
+      "def": "engage or hire for work",
+      "zh": "vt. 僱請, 出租"
     },
     {
       "word": "HIGH",
       "row": 0,
       "col": 3,
       "dir": "down",
-      "def": "a lofty level or position or degree",
-      "zh": "n. 高度, 高處"
+      "def": "greater than normal in degree or intensity or amount",
+      "zh": "a. 高的, 高階的, 主要的, 高尚的, 高原的, 高音的, 昂貴的, 傲慢的"
     },
     {
       "word": "HEIR",

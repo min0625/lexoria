@@ -8,7 +8,7 @@
       "col": 0,
       "dir": "across",
       "def": "change location; move, travel, or proceed, also metaphorically",
-      "zh": "v. 移動, 移動到；感動（move的過去式, 過去分詞）"
+      "zh": "vt. 移動, 開動, 感動, 搬(家)（move的過去式和過去分詞）"
     },
     {
       "word": "DEMO",
@@ -23,8 +23,8 @@
       "row": 0,
       "col": 2,
       "dir": "down",
-      "def": "the act of deciding to do something",
-      "zh": "n. 移動, 遷居, 步驟"
+      "def": "change location; move, travel, or proceed, also metaphorically",
+      "zh": "vt. 移動, 開動, 感動, 搬(家)"
     },
     {
       "word": "MODE",

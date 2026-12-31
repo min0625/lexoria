@@ -7,16 +7,16 @@
       "row": 2,
       "col": 1,
       "dir": "across",
-      "def": "a substance similar to stucco but exclusively applied to masonry walls",
-      "zh": "v. 使( render的第三人稱單數 ); 放棄; 表達; 提供（幫助等）"
+      "def": "cause to become",
+      "zh": "vt. 回報, 給於, 付給, 彙報, 提出, 捨棄, 反映, 表示, 表演, 致使, 執行, 實施（render的第三人稱單數）"
     },
     {
       "word": "NEEDS",
       "row": 0,
       "col": 5,
       "dir": "down",
-      "def": "a condition requiring relief",
-      "zh": "adv. （只與must連用）必須地"
+      "def": "require as useful, just, or proper",
+      "zh": "vt. 需要, 必需（need的第三人稱單數）"
     },
     {
       "word": "SEEN",
@@ -24,30 +24,30 @@
       "col": 7,
       "dir": "down",
       "def": "perceive by sight or have the power to perceive by sight",
-      "zh": "see的過去分詞"
+      "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意（see的過去分詞）"
     },
     {
       "word": "NEED",
       "row": 1,
       "col": 2,
       "dir": "down",
-      "def": "a condition requiring relief",
-      "zh": "n. 需要, 必須, 缺乏"
+      "def": "require as useful, just, or proper",
+      "zh": "vt. 需要, 必需"
     },
     {
       "word": "END",
       "row": 4,
       "col": 0,
       "dir": "across",
-      "def": "either extremity of something that has length",
-      "zh": "n. 結束, 終點, 目標, 末端, 梢, 死亡, 殘餘"
+      "def": "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical",
+      "zh": "v. 結束, 終結, 終止"
     },
     {
       "word": "SEE",
       "row": 4,
       "col": 5,
       "dir": "across",
-      "def": "the seat within a bishop's diocese where his cathedral is located",
+      "def": "perceive by sight or have the power to perceive by sight",
       "zh": "vt. 看見, 檢視, 參觀, 遊覽, 理解, 知道, 同意"
     },
     {
@@ -55,7 +55,7 @@
       "row": 3,
       "col": 0,
       "dir": "down",
-      "def": "red color or pigment; the chromatic color resembling the hue of blood",
+      "def": "of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies",
       "zh": "a. 紅的, 紅色的, 紅腫的, 流血的"
     }
   ],

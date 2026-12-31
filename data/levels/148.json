@@ -15,8 +15,8 @@
       "row": 0,
       "col": 0,
       "dir": "down",
-      "def": "people who are sick",
-      "zh": "n. 病人"
+      "def": "affected by an impairment of normal physical or mental function",
+      "zh": "a. 不舒服, 有病的, 噁心的, 厭惡的, 渴望的, 病態的"
     },
     {
       "word": "KIT",
@@ -39,7 +39,7 @@
       "row": 2,
       "col": 3,
       "dir": "down",
-      "def": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+      "def": "of or belonging to it",
       "zh": "pron. 它的"
     }
   ],
