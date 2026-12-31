@@ -6,7 +6,17 @@
 		"useIgnoreFile": true
 	},
 	"files": {
-		"includes": ["**", "!skills-lock.json"]
+		"includes": [
+			"**",
+			"!.devcontainer/devcontainer-lock.json",
+			"!.serena",
+			"!skills-lock.json"
+		]
+	},
+	"markdown": {
+		"formatter": {
+			"enabled": false
+		}
 	},
 	"html": {
 		"formatter": {

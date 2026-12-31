@@ -6,10 +6,12 @@ Wordscapes 風格的英文單字拼圖遊戲：從字母轉盤滑選字母拼出
 
 ## 快速開始
 
-建議裝 [mise](https://mise.jdx.dev/)：`mise install` 會照 [mise.toml](mise.toml) 裝好 bun、prek（釘版本）與 uv（取 latest）——CI 用 `jdx/mise-action` 讀同一份，**工具**版本只有這一個來源（hook 版本另計，釘在 `.pre-commit-config.yaml` 的 `rev:`）。只裝 [Bun](https://bun.sh/) 也跑得動下面的指令，但拿不到 prek，就沒有 git hook。指令一律走 `bun run`：
+最省事的是 Dev Container：用 VS Code 開啟專案後選 **Reopen in Container**，工具、相依套件與 git hook 都會裝好，只剩 `gh auth login` 要自己跑（選用）。
+
+不用容器的話，建議裝 [mise](https://mise.jdx.dev/)：`mise trust && mise install` 會照 [mise.toml](mise.toml) 裝好 bun、prek 與 uv，並以 [mise.lock](mise.lock) 核對下載內容——CI 用 `jdx/mise-action` 讀同一份，**工具**版本只有這一個來源（hook 版本另計，釘在 `.pre-commit-config.yaml` 的 `rev:`）。升級工具時改 `mise.toml`、跑 `mise lock`，兩個檔案一起提交。只裝 [Bun](https://bun.sh/) 也跑得動下面的指令，但拿不到 prek，就沒有 git hook。指令一律走 `bun run`：
 
 ```sh
-bun install      # 安裝 devDependencies（Biome）
+bun install      # 安裝 devDependencies（Biome、serve）
 bun run serve    # 開發伺服器 http://localhost:8080（ES modules 需經 http，直接開 index.html 不行）
 bun run test     # 單元測試
 bun run lint     # Biome 靜態檢查 + 格式檢查，warning 也會擋（bun run fix 可自動修正）
@@ -18,9 +20,11 @@ bun run check    # lint + test，prek 那個 local hook（本地與 CI 都跑它
 
 跑單一測試：`bun test --test-name-pattern='<名稱>' tests/game.test.mjs`。沒有 build step。
 
-檢查一律經 [prek](https://prek.j178.dev/)：每個 clone 跑一次 `bun install` 與 `prek install` 裝好相依套件與 git hook（devcontainer 的 `post_create.sh` 已代勞），之後每次 commit 會自動跑 [.pre-commit-config.yaml](.pre-commit-config.yaml) 裡的 hook（upstream 的檔案檢查、`gitleaks` 祕密掃描，加上跑 `bun run check` 的那一個）。手動全跑 `prek run --all-files`，要跳過用 `git commit --no-verify`。PR Check 跑的也是 `prek run --all-files`，所以往後加的 hook 不必再改 workflow——但 `gitleaks` 只擋得住 commit：它的 entry 寫死 `--staged`，CI 沒有 staged 內容、掃的是空 diff 一定綠（原因與升級路徑見 CLAUDE.md，那裡也列了同一類「有跑但沒在量」的其他 hook）。
+檢查一律經 [prek](https://prek.j178.dev/)：每個 clone 跑一次 `bun install` 與 `prek install` 裝好相依套件與 git hook（devcontainer 的 `post_create.sh` 已代勞），之後每次 commit 會自動跑 [.pre-commit-config.yaml](.pre-commit-config.yaml) 裡的 hook（upstream 的檔案檢查、`gitleaks` 祕密掃描，加上跑 `bun run check` 的那一個）。手動全跑 `prek run --all-files`，要跳過用 `git commit --no-verify`。CI 的 Check 跑的也是 `prek run --all-files`，所以往後加的 hook 不必再改 workflow——但 `gitleaks` 只擋得住 commit：它的 entry 寫死 `--staged`，CI 沒有 staged 內容、掃的是空 diff 一定綠（原因與升級路徑見 CLAUDE.md，那裡也列了同一類「有跑但沒在量」的其他 hook）。
 
-另外 `pr-check.yml` 的 job `name:` 就是 ruleset 裡 required status check 的 context，**不能隨手改名**，否則 main 的 PR 會等一個永遠不會回報的檢查。
+GitHub Actions 釘在確切的 tag，並由 `.github/workflows/actions.lock` 鎖到 commit：改了任何 `uses:` 就跑 `gh actions-lock` 重新產生，否則 `verify-lockfile.yml` 會擋。Dependabot 每月開更新 PR，但不含 `mise.toml`。
+
+另外 `check.yml` 的 job `name:` 就是 ruleset 裡 required status check 的 context，**不能隨手改名**，否則 main 的 PR 會等一個永遠不會回報的檢查。
 
 ## 關卡資料
 
